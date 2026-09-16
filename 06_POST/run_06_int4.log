@@ -1,0 +1,422 @@
+*** Using c compiler gcc instead of cc ...
+                         Chronologic VCS (TM)
+         Version T-2022.06_Full64 -- Mon Feb 23 21:29:23 2026
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file '../00_TESTBED/testbed.v'
+Parsing design file '../05_APR/Netlist/core_apr.v'
+Parsing library file '/home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/Verilog/tsmc13_neg.v'
+Top Level Modules:
+       testbed
+
+Warning-[AOUP] Attempt to override undefined parameter
+../00_TESTBED/testbed.v, 426
+  Attempting to override undefined parameter "M", will ignore it.
+
+
+Warning-[AOUP] Attempt to override undefined parameter
+../00_TESTBED/testbed.v, 426
+  Attempting to override undefined parameter "K", will ignore it.
+
+
+Warning-[AOUP] Attempt to override undefined parameter
+../00_TESTBED/testbed.v, 426
+  Attempting to override undefined parameter "N", will ignore it.
+
+
+Warning-[AOUP] Attempt to override undefined parameter
+../00_TESTBED/testbed.v, 426
+  Attempting to override undefined parameter "VS_int4", will ignore it.
+
+
+Warning-[AOUP] Attempt to override undefined parameter
+../00_TESTBED/testbed.v, 426
+  Attempting to override undefined parameter "VS_int8", will ignore it.
+
+
+Warning-[AOUP] Attempt to override undefined parameter
+../00_TESTBED/testbed.v, 426
+  Attempting to override undefined parameter "VL", will ignore it.
+
+
+Warning-[AOUP] Attempt to override undefined parameter
+../00_TESTBED/testbed.v, 426
+  Attempting to override undefined parameter "AD", will ignore it.
+
+
+Warning-[AOUP] Attempt to override undefined parameter
+../00_TESTBED/testbed.v, 426
+  Attempting to override undefined parameter "WIDTH_int4", will ignore it.
+
+
+Warning-[AOUP] Attempt to override undefined parameter
+../00_TESTBED/testbed.v, 426
+  Attempting to override undefined parameter "WIDTH_int8", will ignore it.
+
+
+Warning-[AOUP] Attempt to override undefined parameter
+../00_TESTBED/testbed.v, 426
+  Attempting to override undefined parameter "GLOBAL_MAX", will ignore it.
+
+
+Warning-[AOUP] Attempt to override undefined parameter
+../00_TESTBED/testbed.v, 426
+  Attempting to override undefined parameter "LUT_SIZE", will ignore it.
+
+TimeScale is 1 ns / 1 ps
+
+Warning-[TFIPC] Too few instance port connections
+../05_APR/Netlist/core_apr.v, 1339646
+scale_VL16_AD16, "ADDFHX2 U2834( .A (n7510),  .B (n7509),  .CI (n7508),  .S (n117));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../05_APR/Netlist/core_apr.v, 1340032
+scale_VL16_AD16, "ADDFHX2 U2932( .A (n12105),  .B (n12104),  .CI (n12103),  .S (n120));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+   ***   $sdf_annotate() version 1.2R
+   ***    SDF file: "../05_APR/Netlist/core_apr.sdf"
+   ***    Annotation scope: testbed.u_core
+   ***    No MTM selection argument specified
+   ***    No SCALE FACTORS argument specified
+   ***    No SCALE TYPE argument specified
+   ***    MTM selection defaulted to "TOOL_CONTROL":
+               (+maxdelays compiled, MAXIMUM delays selected)
+   ***    SCALE FACTORS defaulted to "1.0:1.0:1.0":
+   ***    SCALE TYPE defaulted to: "FROM_MTM"
+   ***    Turnoff delay: "FROM_FILE"
+   ***    Approximation (mipd) policy: "MAXIMUM"
+
+   ***    SDF annotation begin: Mon Feb 23 21:30:48 2026
+
+
+SDF Info: +pulse_r/100, +pulse_e/100 in effect
+
+Warning-[SDFCOM_CFIIS] Cannot find instance in scope
+../05_APR/Netlist/core_apr.sdf, 57
+module: core, "instance: testbed.u_core"
+  SDF Warning: Cannot find instance u_mac.DIODE_6 in scope testbed.u_core
+
+
+Warning-[SDFCOM_CFIIS] Cannot find instance in scope
+../05_APR/Netlist/core_apr.sdf, 183
+module: core, "instance: testbed.u_core"
+  SDF Warning: Cannot find instance u_mac.DIODE_43 in scope testbed.u_core
+
+
+Warning-[SDFCOM_CFIIS] Cannot find instance in scope
+../05_APR/Netlist/core_apr.sdf, 186
+module: core, "instance: testbed.u_core"
+  SDF Warning: Cannot find instance u_mac.DIODE_42 in scope testbed.u_core
+
+
+Warning-[SDFCOM_CFIIS] Cannot find instance in scope
+../05_APR/Netlist/core_apr.sdf, 188
+module: core, "instance: testbed.u_core"
+  SDF Warning: Cannot find instance u_mac.DIODE_22 in scope testbed.u_core
+
+
+Warning-[SDFCOM_CFIIS] Cannot find instance in scope
+../05_APR/Netlist/core_apr.sdf, 190
+module: core, "instance: testbed.u_core"
+  SDF Warning: Cannot find instance u_mac.DIODE_39 in scope testbed.u_core
+
+
+Warning-[SDFCOM_CFIIS] Cannot find instance in scope
+../05_APR/Netlist/core_apr.sdf, 192
+module: core, "instance: testbed.u_core"
+  SDF Warning: Cannot find instance u_mac.DIODE_18 in scope testbed.u_core
+
+
+Warning-[SDFCOM_CFIIS] Cannot find instance in scope
+../05_APR/Netlist/core_apr.sdf, 194
+module: core, "instance: testbed.u_core"
+  SDF Warning: Cannot find instance u_mac.DIODE_23 in scope testbed.u_core
+
+
+Warning-[SDFCOM_CFIIS] Cannot find instance in scope
+../05_APR/Netlist/core_apr.sdf, 196
+module: core, "instance: testbed.u_core"
+  SDF Warning: Cannot find instance u_mac.DIODE_24 in scope testbed.u_core
+
+
+Warning-[SDFCOM_CFIIS] Cannot find instance in scope
+../05_APR/Netlist/core_apr.sdf, 199
+module: core, "instance: testbed.u_core"
+  SDF Warning: Cannot find instance u_mac.DIODE_21 in scope testbed.u_core
+
+All future warnings not reported; use +sdfverbose to report them.
+
+Warning-[SDFCOM_CFIIS] Cannot find instance in scope
+../05_APR/Netlist/core_apr.sdf, 201
+module: core, "instance: testbed.u_core"
+  SDF Warning: Cannot find instance u_mac.DIODE_40 in scope testbed.u_core
+
+
+          Total errors: 0
+          Total warnings: 8389
+   ***    SDF annotation completed: Mon Feb 23 21:31:26 2026
+
+
+Notice: Ports coerced to inout, use -notice for details
+Starting vcs inline pass...
+291 modules and 3 UDPs read.
+recompiling module testbed
+	However, due to incremental compilation, only 1 module needs to be compiled. 
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+ld -shared  -Bsymbolic   -o .//../simv.daidir//_cuarc0.so objs/amcQw_d.o 
+rm -f _cuarc0.so
+if [ -x ../simv ]; then chmod a-x ../simv; fi
+g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir -Wl,-rpath=/usr/cad/synopsys/vcs/2022.06/linux64/lib -L/usr/cad/synopsys/vcs/2022.06/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1     _11651_archive_1.so _prev_archive_1.so _cuarc0.so objs/udps/U7Vwg.o objs/udps/CjLsY.o objs/udps/exIG1.o  SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o           -lvirsim -lerrorinf -lsnpsmalloc -lvfs    -lvcsnew -lsimprofile -luclinative /usr/cad/synopsys/vcs/2022.06/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   /usr/cad/synopsys/vcs/2022.06/linux64/lib/vcs_save_restore_new.o /usr/cad/synopsys/verdi/2019.06/share/PLI/VCS/LINUX64/pli.a -ldl  -lc -lm -lpthread -ldl 
+../simv up to date
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06_Full64; Runtime version T-2022.06_Full64;  Feb 23 21:34 2026
+Doing SDF annotation ...... Done
+*Verdi* Loading libsscore_vcs201906.so
+FSDB Dumper for VCS, Release Verdi_P-2019.06, Linux x86_64/64bit, 05/26/2019
+(C) 1996 - 2019 by Synopsys, Inc.
+***********************************************************************
+*  ERROR -                                                            *
+*  The simulator version is newer than the FSDB dumper version which  *
+*  may cause abnormal behavior, please contact Synopsys support for   *
+*  assistance.                                                        *
+***********************************************************************
+*Verdi* : Create FSDB file 'core_int4.fsdb'
+*Verdi* : Begin traversing the scope (testbed), layer (0).
+*Verdi* : End of traversing.
+
+Warning-[STASKW_CO1] Cannot open file
+  The file '' could not be opened. No such file or directory.
+  Please ensure that the file exists with proper permissions.
+
+
+Warning-[STASKW_RMCOF] Cannot open file
+../00_TESTBED/testbed.v, 218
+  Cannot open file '' passed as argument to $readmem.
+  Please verify that the first argument to $readmem is a file that exists with
+  proper permissions.
+
+
+Warning-[STASKW_CO1] Cannot open file
+  The file '' could not be opened. No such file or directory.
+  Please ensure that the file exists with proper permissions.
+
+
+Warning-[STASKW_RMCOF] Cannot open file
+../00_TESTBED/testbed.v, 219
+  Cannot open file '' passed as argument to $readmem.
+  Please verify that the first argument to $readmem is a file that exists with
+  proper permissions.
+
+
+Warning-[STASKW_CO1] Cannot open file
+  The file '../00_TESTBED/test_vectors_int4/C_vector_max_uQ7_9.txt' could not 
+  be opened. No such file or directory.
+  Please ensure that the file exists with proper permissions.
+
+
+Warning-[STASKW_RMCOF] Cannot open file
+../00_TESTBED/testbed.v, 226
+  Cannot open file '../00_TESTBED/test_vectors_int4/C_vector_max_uQ7_9.txt' 
+  passed as argument to $readmem.
+  Please verify that the first argument to $readmem is a file that exists with
+  proper permissions.
+
+
+Warning-[STASKW_CO1] Cannot open file
+  The file '' could not be opened. No such file or directory.
+  Please ensure that the file exists with proper permissions.
+
+
+Warning-[STASKW_RMCOF] Cannot open file
+../00_TESTBED/testbed.v, 228
+  Cannot open file '' passed as argument to $readmem.
+  Please verify that the first argument to $readmem is a file that exists with
+  proper permissions.
+
+=========================================
+Loaded Data Check:
+=========================================
+Matrix A (INT4): (左上4x4子矩陣)
+          0          -4           0           0 
+         -2           0          -2           0 
+         -2           0           0           0 
+          1           0           3           0 
+Matrix B (INT4):  (左上4x4子矩陣)
+          0           0           0          -4 
+          3           0           0           0 
+          0          -1           0           0 
+          0           1          -1           0 
+Matrix A Scales: (左上4x4子矩陣)
+  x   x   x   x 
+  x   x   x   x 
+  x   x   x   x 
+  x   x   x   x 
+
+Matrix B Scales: (左上4x4子矩陣)
+  x   x   x   x 
+  x   x   x   x 
+  x   x   x   x 
+  x   x   x   x 
+
+Matrix C_24bit Golden: (左上4x4子矩陣)
+         -1          -9          14           7 
+         13         -47          24          -9 
+          0         -17          32         -29 
+         -6          -3          19           7 
+
+AB_scale Global: 23873
+Matrix C_scaled Golden: (左上4x4子矩陣)
+       -23873       -214857        334222        167111 
+       310349      -1122031        572952       -214857 
+            0       -405841        763936       -692317 
+      -143238        -71619        453587        167111 
+
+Biases: (前4個)
+        -53 
+         18 
+         13 
+        -51 
+
+Matrix C_biased Golden: (左上4x4子矩陣)
+      -132417       -177993        360846         62663 
+       201805      -1085167        599576       -319305 
+      -108544       -368977        790560       -796765 
+      -251782        -34755        480211         62663 
+
+Matrix C_truncated Golden: (左上4x4子矩陣)
+      -1035       -1391        2819         489 
+       1576       -8478        4684       -2495 
+       -848       -2883        6176       -6225 
+      -1968        -272        3751         489 
+
+Matrix C_vectormax Golden: (左上4x2子矩陣)
+    x     x 
+    x     x 
+    x     x 
+    x     x 
+
+Matrix C_quantized Golden: (左上4x4子矩陣)
+          0           0           1           0 
+          0          -2           1          -1 
+          0          -1           1          -1 
+          0           0           1           0 
+
+Matrix C_quantized_scale_factor Golden: (左上4x2子矩陣)
+  x   x 
+  x   x 
+  x   x 
+  x   x 
+
+Matrix C_softmax Golden: (左上4x4子矩陣)
+    0     0     8     0 
+    0     0     7     0 
+    0     0   126     0 
+    0     0     0     0 
+
+=========================================
+= Simulation Cycle time: 6.250000 ns    =
+= Simulation Max Cycle: 5000 cycles     =
+= Mode: 01                            =
+=========================================
+*Verdi* FSDB: For performance reasons, the Memory Size Limit has been increased to 128M.
+
+"/home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/Verilog/tsmc13_neg.v", 18114: Timing violation in testbed.u_core.u_softmax.softmax_core_inst.DP_OP_1177J5_126_5965_i_clk_r_REG61824_S13
+    $setuphold( posedge CK &&& (flag == 1'b1):10035829, negedge D:10035592, limits: (260,0) );
+
+=========================================
+Input data Complete!
+=========================================
+ACC Collection Complete!
+=========================================
+Scaled Collection Complete!
+=========================================
+Biased Collection Complete!
+=========================================
+Truncated Collection Complete!
+=========================================
+C quantize Collection Complete!
+=========================================
+C softmax Collection Complete!
+=========================================
+
+ACC Result Check:
+=========================================
+=      ACC results are correct! :)      =
+=         (INT4 Mode)                   =
+=========================================
+
+Scaled Result Check:
+=========================================
+=   Scaled results are correct! :)      =
+=         (INT4 Mode)                   =
+=========================================
+
+Biased Result Check:
+=========================================
+= Biased(ReLU) results are correct! :)  =
+=         (INT4 Mode)                   =
+=========================================
+
+Truncated Result Check:
+=========================================
+= Truncated results are correct! :)     =
+=         (INT4 Mode)                   =
+=========================================
+
+Quantized Result Check:
+=========================================
+= Quantized results are correct! :)     =
+= Total Err: 0 out of 16384 elements   =
+= Err rate : 0.0000 %                   =
+=         (INT4 Mode)                   =
+=========================================
+
+Softmax Result Check:
+=========================================
+= Softmax results are correct! :)       =
+= Total Err: 7 out of 4289 elements     =
+= Err rate : 0.1632 %                   =
+= Non-zero golden elements: 4289        =
+= huge errors (>=2): 4                  =
+=         (INT4 Mode)                   =
+=========================================
+Stimulation cycle time: 6.250000 ns
+MAC cycles:   4103 cycles, Time: 25645 ns
+Scale cycles: 1 cycles, Time: 7 ns
+Bias cycles:  2 cycles, Time: 13 ns
+Truncate cycles:  3 cycles, Time: 19 ns
+Quantize cycles:  87 cycles, Time: 544 ns
+Softmax cycles:  152 cycles, Time: 950 ns
+=========================================
+$finish called from file "../00_TESTBED/testbed.v", line 409.
+$finish at simulation time             26739063
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 26739063 ps
+CPU Time:    555.980 seconds;       Data structure size: 152.7Mb
+Mon Feb 23 21:39:52 2026
+CPU time: 190.166 seconds to compile + 86.064 seconds to elab + 3.789 seconds to link + 556.253 seconds in simulation
+Notification sent to b10504072@ntu.edu.tw (Summary + Attachment: run_06_int4.log).
