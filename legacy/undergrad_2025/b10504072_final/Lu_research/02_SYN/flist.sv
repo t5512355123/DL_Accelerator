@@ -1,0 +1,11 @@
+// list all paths to your design files
+`include "../01_RTL/core.v"
+`include "../01_RTL/MM_mac.v"
+`include "../01_RTL/ACC.v"
+`include "../01_RTL/BIAS.v"
+`include "../01_RTL/COUNTER.v"
+`include "../01_RTL/OUT_CONV.v"
+`include "../01_RTL/PER_M_SCALE.v"
+`include "../01_RTL/QUAN.v"
+`include "../01_RTL/SOFTMAX_multi.v"
+`include "../01_RTL/TRUNC.v"

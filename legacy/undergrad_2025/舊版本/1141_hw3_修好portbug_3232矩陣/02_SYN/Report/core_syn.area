@@ -1,0 +1,122 @@
+ 
+****************************************
+Report : area
+Design : core
+Version: R-2020.09-SP5
+Date   : Wed Oct 22 10:24:58 2025
+****************************************
+
+Library(s) Used:
+
+    gtech (File: /usr/cad/synopsys/synthesis/cur/libraries/syn/gtech.db)
+
+Number of ports:                         2629
+Number of nets:                         78235
+Number of cells:                        68898
+Number of combinational cells:          61752
+Number of sequential cells:              7036
+Number of macros/black boxes:               0
+Number of buf/inv:                      12049
+Number of references:                      56
+
+Combinational area:                  0.000000
+Buf/Inv area:                        0.000000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                     0.000000
+Total area:                 undefined
+
+Information: This design contains unmapped logic. (RPT-7)
+Information: This design contains black box (unknown) components. (RPT-8)
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  -------------------
+core                                 0.0000      0.0    0.0000     0.0000  0.0000  core
+add_198_I2                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_17_17_18
+add_198_I2/*cell*141                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width18
+add_198_I3                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_18_17_19
+add_198_I3/*cell*144                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width19
+add_198_I4                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_19_17_20
+add_198_I4/*cell*147                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width20
+add_198_I5                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_20_17_20
+add_198_I5/*cell*150                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width20
+add_198_I6                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_20_17_20
+add_198_I6/*cell*153                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width20
+add_198_I7                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_20_17_20
+add_198_I7/*cell*156                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width20
+add_198_I8                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_20_17_20
+add_198_I8/*cell*159                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width20
+add_198_I9                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_20_17_20
+add_198_I9/*cell*162                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width20
+add_202                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_13_1_13
+add_202/*cell*165                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_inc_width13
+add_272                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_3_12
+add_272/*cell*170                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+add_272_I2                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_3_12
+add_272_I2/*cell*173                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+add_272_I3                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_3_12
+add_272_I3/*cell*176                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+add_272_I4                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_3_12
+add_272_I4/*cell*179                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+add_316                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_4_3_4
+add_316/*cell*185                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width4
+add_326                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_4_1_5
+add_326/*cell*188                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_inc_width5
+add_327                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_4_2_5
+add_327/*cell*191                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width5
+add_328                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_4_2_5
+add_328/*cell*194                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width5
+add_334                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_2_1_2
+add_334/*cell*197                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_inc_width2
+add_362                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_4_1_4
+add_362/*cell*199                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_inc_width4
+add_363                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_4_1_4
+add_363/*cell*201                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_inc_width4
+add_366_aco                          0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_7_12
+add_366_aco/*cell*203                0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+add_369                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_6_3_6
+add_369/*cell*206                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width6
+add_380                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_1_12
+add_380/*cell*211                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_inc_width12
+add_381                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_2_12
+add_381/*cell*213                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+add_389                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_7_12
+add_389/*cell*216                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+add_398                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_5_12
+add_398/*cell*219                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+gt_208                               0.0000      0.0    0.0000     0.0000  0.0000  *GT_UNS_OP_13_8_1
+gt_208/*cell*167                     0.0000      0.0    0.0000     0.0000  0.0000  DW01_cmp2_width13
+mult_196                             0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196/*cell*114                   0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I2                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I2/*cell*117                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I3                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I3/*cell*120                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I4                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I4/*cell*123                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I5                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I5/*cell*126                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I6                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I6/*cell*129                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I7                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I7/*cell*132                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I8                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I8/*cell*135                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I9                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I9/*cell*138                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+sub_275                              0.0000      0.0    0.0000     0.0000  0.0000  *SUB_UNS_OP_6_6_7
+sub_275/*cell*182                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_sub_width7
+sub_378                              0.0000      0.0    0.0000     0.0000  0.0000  *SUB_UNS_OP_12_1_12
+sub_378/*cell*209                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_dec_width12
+--------------------------------  ---------  -------  --------  ---------  ------  -------------------
+Total                                                   0.0000     0.0000  0.0000
+
+1

@@ -1,0 +1,229 @@
+看資料夾大小
+du -h --max-depth=2
+複製資料夾
+cp -r 0LU 1LU
+壓縮資料夾
+tar -cvf 0LU.tar 0LU
+tar -xvf 0LU.tar
+
+# # ==========================================================================================================
+#  RTL Simulation
+# # ==========================================================================================================
+cd 0LU
+cd 01_RTL
+chmod u+x ./run_01.sh ./clear_01.sh
+./run_01.sh int4_vsq 6.00
+
+nWave ./core_int4_vsq.fsdb &
+
+nohup ./run_01.sh int4_vsq 5.0 >&!  run_01_int4_vsq.log &
+nohup ./run_01.sh int4 5.0 >&!      run_01_int4.log &
+nohup ./run_01.sh int8 5.0 >&!      run_01_int8.log &
+
+# 如果有改M, K, N 參數，請使用下面指令
+nohup ./run_01.sh int4_vsq 5.0 1024 1024 1024   >&! run_01_int4_vsq.log &
+nohup ./run_01.sh int4 5.0 1024 1024 1024       >&! run_01_int4.log &
+nohup ./run_01.sh int8 5.0 1024 1024 1024       >&! run_01_int8.log &
+
+tail -f run_01_int4_vsq.log
+tail -f run_01_int4.log
+tail -f run_01_int8.log
+
+# # ==========================================================================================================
+#  SYNTHESIS
+# # ==========================================================================================================
+# 密碼 FA9613vik
+0LU 6.10
+1LU 6.15   
+
+
+
+cd 1LU
+cd 02_SYN
+nohup dc_shell -f syn.tcl >&! syn.log &
+tail -f syn.log
+
+rm -rf *.pvl *.syn *.mr *.svf
+# 掃描週期合成
+cd 2LU
+cd 02_SYN
+chmod +x auto_syn.sh
+nohup ./auto_syn.sh >&! auto_syn.log &
+tail -f auto_syn.log
+
+# # ==========================================================================================================
+#  GATE Simulation
+# # ==========================================================================================================
+cd 1LU
+cd 03_GATE
+chmod u+x ./run_03.sh
+nohup ./run_03.sh int4_vsq 6.15 >&! run_03_int4_vsq.log &
+tail -f run_03_int4_vsq.log
+
+
+nohup ./run_03.sh int4_vsq 6.10 >&! run_03_int4_vsq.log &
+tail -f run_03_int4_vsq.log
+
+nohup ./run_03.sh int8 6.05 >&! run_03_int8.log &
+
+
+./clear_03.sh
+
+# # ==========================================================================================================
+#  04 Power
+# # ==========================================================================================================
+cd 0LU
+cd 04_POWER
+source /usr/cad/synopsys/CIC/primetime.cshrc
+source license.cshrc
+
+nohup pt_shell -f pt_script_mode.tcl -x "set MODE int4_vsq" >&! pt_power_int4_vsq.log &
+nohup pt_shell -f pt_script_mode.tcl -x "set MODE int4"     >&! pt_power_int4.log &
+nohup pt_shell -f pt_script_mode.tcl -x "set MODE int8"     >&! pt_power_int8.log &
+
+
+nohup pt_shell -f pt_script.tcl >&! pt_power.log &
+tail -f pt_power.log
+
+
+
+# # ==========================================================================================================
+#  06 APR POST stimulation
+# # ==========================================================================================================
+# 記得註解掉 core_apr.v 裡面的ANTENNA
+cd 0LU
+cd 06_POST
+chmod u+x run_06.sh
+nohup ./run_06.sh int4_vsq 6.25 >&! run_06_int4_vsq.log &
+tail -f run_06_int4_vsq.log
+
+
+nohup ./run_06.sh int4 6.25 >&! run_06_int4.log &
+tail -f run_06_int4.log
+
+
+nohup ./run_06.sh int8 6.25 >&! run_06_int8.log &
+tail -f run_06_int8.log
+
+
+
+# # ==========================================================================================================
+#  APR Flow
+# # ==========================================================================================================
+# 複製 core_syn.sdc 跟 core_syn.v
+cp ../02_SYN/Netlist/core_syn.sdc design_data/core_syn.sdc 
+cp ../02_SYN/Netlist/core_syn.v design_data/core_syn.v
+# 記得註解 sdc file的 set_wire_load_model -name tsmc13_wl10 -library slow
+
+cd 0LU
+cd 05_APR
+source /usr/cad/innovus/CIC/license.cshrc
+source innovus.cshrc 
+innovus
+restoreDesign DBS/final.dat core
+
+
+
+# 背景跑 00_plandesign
+nohup innovus -no_gui -files 00_run_plandesign.tcl >&! 00_run_plandesign.log &
+tail -f 00_run_plandesign.log
+
+verify_drc
+verifyConnectivity -nets {VDD VSS} -type special -error 1000 -warning 50
+
+# RUN ALL
+# 記得先複製cts 的檔案歐, 還有要註解他們
+nohup innovus -no_gui -files 10_run_all.tcl >&! 10_run_all.log &
+tail -f 10_run_all.log
+
+# RUN after fix antenna error
+nohup innovus -no_gui -files 12_run_after_fix_antenna_error.tcl >&! 12_run_after_fix_antenna_error.log &
+tail -f 12_run_after_fix_antenna_error.log
+
+# ==========================================================================================================
+# 其他指令
+# ==========================================================================================================
+
+# 背景跑 place
+nohup innovus -no_gui -files 01_run_place.tcl >&! 01_run_place.log &
+tail -f 01_run_place.log
+# 背景跑 place_eco
+nohup innovus -no_gui -files 02_run_place_eco.tcl >&! 02_run_place_eco.log &
+tail -f 02_run_place_eco.log
+
+#  cts
+cp design_data/core_syn.sdc design_data/core_cts.sdc 
+# 註解以下內容
+# set_wire_load_model -name tsmc13_wl10 -library slow
+# set_ideal_network [get_ports i_clk]
+# set_clock_latency 0.5  [get_clocks i_clk]
+# set_clock_uncertainty 0.1  [get_clocks i_clk]
+# 背景跑 cts
+nohup innovus -no_gui -files 03_run_cts.tcl >&! 03_run_cts.log &
+tail -f 03_run_cts.log
+# 背景跑 cts_eco_setup
+nohup innovus -no_gui -files 04_run_cts_eco_setup.tcl >&! 04_run_cts_eco_setup.log &
+tail -f 04_run_cts_eco_setup.log
+# 背景跑 cts_eco_hold
+nohup innovus -no_gui -files 05_run_cts_eco_hold.tcl >&! 05_run_cts_eco_hold.log &
+tail -f 05_run_cts_eco_hold.log
+
+
+# 背景跑 nano route
+nohup innovus -no_gui -files 06_run_route.tcl >&! 06_run_route.log &
+tail -f 06_run_route.log
+# 背景跑 route_eco_setup
+nohup innovus -no_gui -files 07_run_route_eco_setup.tcl >&! 07_run_route_eco_setup.log &
+tail -f 07_run_route_eco_setup.log
+# 背景跑 route_eco_hold
+nohup innovus -no_gui -files 08_run_route_eco_hold.tcl >&! 08_run_route_eco_hold.log &
+tail -f 08_run_route_eco_hold.log
+
+# 背景跑 final
+nohup innovus -no_gui -files 09_run_final.tcl >&! 09_run_final.log &
+tail -f 09_run_final.log
+
+# RUN other
+nohup innovus -no_gui -files 11_run_other.tcl >&! 11_run_other.log &
+tail -f 11_run_other.log
+
+
+
+# 手動跑 cts
+cp design_data/core_syn.sdc design_data/core_cts.sdc 
+update_constraint_mode -name func_mode -sdc_files design_data/core_cts.sdc
+create_ccopt_clock_tree_spec -file ./ccopt.spec 
+source ./ccopt.spec
+ccopt_design -cts 
+
+
+# 輸出SDF & GDS
+setAnalysisMode -analysisType bcwc
+write_sdf  -max_view av_func_mode_max -min_view av_func_mode_min -edges noedge -splitsetuphold -remashold -splitrecrem -min_period_edges none Netlist/core_apr.sdf 
+
+setStreamOutMode -specifyViaName default -SEvianames false -virtualConnection false -uniquifyCellNamesPrefix false  -snapToMGrid false -textSize 1 -version 3
+streamOut Netlist/core.gds  -mapFile library/streamOut.map -merge {library/gds/tsmc13gfsg_fram.gds} -stripes 1 -units 1000 -mode ALL
+
+//criate timing report
+report_timing -max_path 5 > ./Report/timing_report.rpt
+
+//area 
+analyzeFloorplan
+
+
+report_area -depth 5        > ./Report/area_hierarchy.rpt
+report_timing -max_path 5   > ./Report/timing_report.rpt
+report_timing -min_path 5   >> ./Report/timing_report.rpt
+
+
+
+
+
+
+
+
+
+
+
+
+

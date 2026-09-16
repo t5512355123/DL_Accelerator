@@ -1,0 +1,1282 @@
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+                 Version U-2022.12 for linux64 - Nov 22, 2022 
+
+                    Copyright (c) 1988 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+Initializing...
+# Setting environment
+sh mkdir -p Netlist
+sh mkdir -p Report
+set company {NTUGIEE}
+NTUGIEE
+set designer {Student}
+Student
+set search_path      ". /home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db  ../sram_256x8 ../sram_512x8 ../sram_4096x8 $search_path ../ ./"
+. /home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db  ../sram_256x8 ../sram_512x8 ../sram_4096x8 . /usr/cad/synopsys/synthesis/cur/libraries/syn /usr/cad/synopsys/synthesis/cur/dw/syn_ver /usr/cad/synopsys/synthesis/cur/dw/sim_ver ../ ./
+set target_library   "slow.db                 \
+                      sram_256x8_slow_syn.db  \
+                      sram_512x8_slow_syn.db  \
+                      sram_4096x8_slow_syn.db \
+                     "
+slow.db                  sram_256x8_slow_syn.db   sram_512x8_slow_syn.db   sram_4096x8_slow_syn.db  
+set link_library     "* $target_library dw_foundation.sldb"
+* slow.db                  sram_256x8_slow_syn.db   sram_512x8_slow_syn.db   sram_4096x8_slow_syn.db   dw_foundation.sldb
+set symbol_library   "tsmc13.sdb generic.sdb"
+tsmc13.sdb generic.sdb
+set synthetic_library "dw_foundation.sldb"
+dw_foundation.sldb
+set default_schematic_options {-size infinite}
+-size infinite
+# Import Design
+set DESIGN "core"
+core
+set hdlin_translate_off_skip_text "TRUE"
+Information: Variable 'hdlin_translate_off_skip_text' is obsolete and is being ignored. (INFO-100)
+TRUE
+set edifout_netlist_only "TRUE"
+TRUE
+set verilogout_no_tri true
+true
+set hdlin_enable_presto_for_vhdl "TRUE"
+Information: Variable 'hdlin_enable_presto_for_vhdl' is obsolete and is being ignored. (INFO-100)
+Information: Variable 'hdlin_enable_presto_for_vhdl' is obsolete and is being ignored. (INFO-100)
+TRUE
+set sh_enable_line_editing true
+true
+set sh_line_editing_mode emacs
+emacs
+history keep 100
+100
+alias h history
+analyze -format sverilog "flist.sv"
+Running PRESTO HDLC
+Compiling source file ./flist.sv
+Opening include file ../01_RTL/core.v
+Opening include file ../01_RTL/MM_mac.v
+Warning:  ../01_RTL/MM_mac.v:28: Parameter keyword used in local parameter declaration. (VER-329)
+Opening include file ../01_RTL/ACC.v
+Warning:  ../01_RTL/ACC.v:27: Parameter keyword used in local parameter declaration. (VER-329)
+Opening include file ../01_RTL/BIAS.v
+Opening include file ../01_RTL/COUNTER.v
+Warning:  ../01_RTL/COUNTER.v:14: Parameter keyword used in local parameter declaration. (VER-329)
+Opening include file ../01_RTL/OUT_CONV.v
+Warning:  ../01_RTL/OUT_CONV.v:26: Parameter keyword used in local parameter declaration. (VER-329)
+Opening include file ../01_RTL/PER_M_SCALE.v
+Opening include file ../01_RTL/QUAN.v
+Warning:  ../01_RTL/QUAN.v:343: Parameter keyword used in local parameter declaration. (VER-329)
+Opening include file ../01_RTL/SOFTMAX_multi.v
+Opening include file ../01_RTL/TRUNC.v
+Presto compilation completed successfully.
+Loading db file '/home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db/slow.db'
+Loading db file '/home/raid7_2/userb10/b0504072/lu/1141_hw3/sram_256x8/sram_256x8_slow_syn.db'
+Loading db file '/home/raid7_2/userb10/b0504072/lu/1141_hw3/sram_512x8/sram_512x8_slow_syn.db'
+Loading db file '/home/raid7_2/userb10/b0504072/lu/1141_hw3/sram_4096x8/sram_4096x8_slow_syn.db'
+Loading db file '/usr/cad/synopsys/synthesis/cur/libraries/syn/dw_foundation.sldb'
+1
+elaborate $DESIGN
+Loading db file '/usr/cad/synopsys/synthesis/cur/libraries/syn/gtech.db'
+Loading db file '/usr/cad/synopsys/synthesis/cur/libraries/syn/standard.sldb'
+  Loading link library 'slow'
+  Loading link library 'sram_256x8'
+  Loading link library 'sram_512x8'
+  Loading link library 'sram_4096x8'
+  Loading link library 'gtech'
+Running PRESTO HDLC
+Presto compilation completed successfully. (core)
+Elaborated 1 design.
+Current design is now 'core'.
+Information: Building the design 'MM_mac'. (HDL-193)
+Warning:  ../01_RTL/MM_mac.v:35: signed to unsigned assignment occurs. (VER-318)
+Warning:  ../01_RTL/MM_mac.v:56: signed to unsigned part selection occurs. (VER-318)
+
+Statistics for case statements in always block at line 250 in file
+	'../01_RTL/MM_mac.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           261            |    auto/auto     |
+===============================================
+Statistics for MUX_OPs
+======================================================
+| block name/line  | Inputs | Outputs | # sel inputs |
+======================================================
+|    MM_mac/266    |   16   |   384   |      4       |
+======================================================
+Presto compilation completed successfully. (MM_mac)
+Information: Building the design 'COUNTER' instantiated from design 'core' with
+	the parameters "M=64,K=128,N=64". (HDL-193)
+Warning:  ../01_RTL/COUNTER.v:25: signed to unsigned assignment occurs. (VER-318)
+Warning:  ../01_RTL/COUNTER.v:39: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/COUNTER.v:41: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/COUNTER.v:48: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/COUNTER.v:46: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/COUNTER.v:53: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/COUNTER.v:51: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/COUNTER.v:56: signed to unsigned conversion occurs. (VER-318)
+
+Inferred memory devices in process
+	in routine COUNTER_M64_K128_N64 line 27 in file
+		'../01_RTL/COUNTER.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|  done_counter_reg   | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|       m0_reg        | Flip-flop |   9   |  Y  | N  | Y  | N  | N  | N  | N  |
+|       n0_reg        | Flip-flop |   9   |  Y  | N  | Y  | N  | N  | N  | N  |
+|       k0_reg        | Flip-flop |   9   |  Y  | N  | Y  | N  | N  | N  | N  |
+|       ad0_reg       | Flip-flop |   9   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully. (COUNTER_M64_K128_N64)
+Information: Building the design 'ACC' instantiated from design 'core' with
+	the parameters "M=64,K=128,N=64". (HDL-193)
+Warning:  ../01_RTL/ACC.v:34: signed to unsigned assignment occurs. (VER-318)
+Warning:  ../01_RTL/ACC.v:99: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/ACC.v:137: signed to unsigned conversion occurs. (VER-318)
+
+Inferred memory devices in process
+	in routine ACC_M64_K128_N64 line 115 in file
+		'../01_RTL/ACC.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|    Collector_reg    | Flip-flop | 6144  |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Statistics for MUX_OPs
+==========================================================
+|   block name/line    | Inputs | Outputs | # sel inputs |
+==========================================================
+| ACC_M64_K128_N64/133 |   16   |   384   |      4       |
+==========================================================
+Presto compilation completed successfully. (ACC_M64_K128_N64)
+Information: Building the design 'PER_M_SCALE'. (HDL-193)
+
+Inferred memory devices in process
+	in routine PER_M_SCALE line 74 in file
+		'../01_RTL/PER_M_SCALE.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|    C_partial_reg    | Flip-flop | 6144  |  Y  | N  | Y  | N  | N  | N  | N  |
+|    cnt_scale_reg    | Flip-flop |   5   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Statistics for MUX_OPs
+======================================================
+| block name/line  | Inputs | Outputs | # sel inputs |
+======================================================
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+|  PER_M_SCALE/68  |   16   |   24    |      4       |
+======================================================
+Presto compilation completed successfully. (PER_M_SCALE)
+Information: Building the design 'BIAS'. (HDL-193)
+Warning:  ../01_RTL/BIAS.v:50: signed to unsigned assignment occurs. (VER-318)
+
+Inferred memory devices in process
+	in routine BIAS line 55 in file
+		'../01_RTL/BIAS.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|    C_scaled_reg     | Flip-flop |  640  |  Y  | N  | Y  | N  | N  | N  | N  |
+|    cnt_bias_reg     | Flip-flop |   5   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully. (BIAS)
+Information: Building the design 'TRUNC' instantiated from design 'core' with
+	the parameters "I_LEN=40,O_LEN=16". (HDL-193)
+
+Inferred memory devices in process
+	in routine TRUNC_I_LEN40_O_LEN16 line 31 in file
+		'../01_RTL/TRUNC.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     o_1D_r_reg      | Flip-flop |  256  |  Y  | N  | Y  | N  | N  | N  | N  |
+|      cnt_r_reg      | Flip-flop |   5   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     valid_r_reg     | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully. (TRUNC_I_LEN40_O_LEN16)
+Information: Building the design 'TRUNC' instantiated from design 'core' with
+	the parameters "I_LEN=40,O_LEN=8". (HDL-193)
+
+Inferred memory devices in process
+	in routine TRUNC_I_LEN40_O_LEN8 line 31 in file
+		'../01_RTL/TRUNC.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     o_1D_r_reg      | Flip-flop |  128  |  Y  | N  | Y  | N  | N  | N  | N  |
+|      cnt_r_reg      | Flip-flop |   5   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     valid_r_reg     | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully. (TRUNC_I_LEN40_O_LEN8)
+Information: Building the design 'QUAN' instantiated from design 'core' with
+	the parameters "M=64,N=64,I_LEN=16,O_LEN=8". (HDL-193)
+Warning:  ../01_RTL/QUAN.v:67: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/QUAN.v:76: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/QUAN.v:171: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/QUAN.v:183: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/QUAN.v:192: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/QUAN.v:358: signed to unsigned conversion occurs. (VER-318)
+
+Statistics for case statements in always block at line 56 in file
+	'../01_RTL/QUAN.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            59            |    auto/auto     |
+===============================================
+Warning:  ../01_RTL/QUAN.v:187: Statement unreachable (Branch condition impossible to meet).  (VER-61)
+
+Statistics for case statements in always block at line 121 in file
+	'../01_RTL/QUAN.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           142            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine QUAN_M64_N64_I_LEN16_O_LEN8 line 84 in file
+		'../01_RTL/QUAN.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|   row_data_r_reg    | Flip-flop | 1024  |  Y  | N  | Y  | N  | N  | N  | N  |
+|     state_r_reg     | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     ready_r_reg     | Flip-flop |   1   |  N  | N  | N  | Y  | N  | N  | N  |
+|     valid_r_reg     | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|      n0_r_reg       | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+|    row_min_r_reg    | Flip-flop |  16   |  Y  | N  | N  | Y  | N  | N  | N  |
+|    row_max_r_reg    | Flip-flop |  16   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     scale_r_reg     | Flip-flop |  16   |  Y  | N  | Y  | N  | N  | N  | N  |
+|   quantized_r_reg   | Flip-flop |  512  |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Statistics for MUX_OPs
+=====================================================================
+|        block name/line          | Inputs | Outputs | # sel inputs |
+=====================================================================
+| QUAN_M64_N64_I_LEN16_O_LEN8/165 |   64   |   16    |      6       |
+=====================================================================
+Presto compilation completed successfully. (QUAN_M64_N64_I_LEN16_O_LEN8)
+Information: Building the design 'SOFTMAX' instantiated from design 'core' with
+	the parameters "M=64,N=64,I_LEN=8,O_LEN=8,CHUNK=4". (HDL-193)
+Warning:  ../01_RTL/SOFTMAX_multi.v:121: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/SOFTMAX_multi.v:120: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/SOFTMAX_multi.v:135: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/SOFTMAX_multi.v:147: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/SOFTMAX_multi.v:149: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/SOFTMAX_multi.v:156: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/SOFTMAX_multi.v:166: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/SOFTMAX_multi.v:168: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/SOFTMAX_multi.v:175: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/SOFTMAX_multi.v:194: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/SOFTMAX_multi.v:524: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/SOFTMAX_multi.v:528: signed to unsigned conversion occurs. (VER-318)
+
+Statistics for case statements in always block at line 46 in file
+	'../01_RTL/SOFTMAX_multi.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            49            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 67 in file
+	'../01_RTL/SOFTMAX_multi.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            92            |    auto/auto     |
+===============================================
+Warning:  ../01_RTL/SOFTMAX_multi.v:233: Out of bounds bit select o_2D_r[8], valid bounds are [7:0]. (ELAB-312)
+Warning:  ../01_RTL/SOFTMAX_multi.v:245: Out of bounds bit select o_2D_r[8], valid bounds are [7:0]. (ELAB-312)
+Warning:  ../01_RTL/SOFTMAX_multi.v:245: Out of bounds bit select o_2D_w[8], valid bounds are [7:0]. (ELAB-312)
+
+Inferred memory devices in process
+	in routine SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4 line 221 in file
+		'../01_RTL/SOFTMAX_multi.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     o_2D_r_reg      | Flip-flop |  512  |  Y  | N  | Y  | N  | N  | N  | N  |
+|     state_r_reg     | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     ready_r_reg     | Flip-flop |   1   |  N  | N  | N  | Y  | N  | N  | N  |
+|    o_valid_r_reg    | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|      n0_r_reg       | Flip-flop |   7   |  Y  | N  | Y  | N  | N  | N  | N  |
+|    row_max_r_reg    | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+|    sum_exp_r_reg    | Flip-flop |  16   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Statistics for MUX_OPs
+==============================================================================
+|             block name/line              | Inputs | Outputs | # sel inputs |
+==============================================================================
+| SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4/120 |   64   |   24    |      6       |
+==============================================================================
+Presto compilation completed successfully. (SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4)
+1
+current_design [get_designs $DESIGN]
+Current design is 'core'.
+{core}
+link
+
+  Linking design 'core'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (10 designs)              /home/raid7_2/userb10/b0504072/lu/1141_hw3/02_SYN/core.db, etc
+  slow (library)              /home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db/slow.db
+  sram_256x8 (library)        /home/raid7_2/userb10/b0504072/lu/1141_hw3/sram_256x8/sram_256x8_slow_syn.db
+  sram_512x8 (library)        /home/raid7_2/userb10/b0504072/lu/1141_hw3/sram_512x8/sram_512x8_slow_syn.db
+  sram_4096x8 (library)       /home/raid7_2/userb10/b0504072/lu/1141_hw3/sram_4096x8/sram_4096x8_slow_syn.db
+  dw_foundation.sldb (library) /usr/cad/synopsys/synthesis/cur/libraries/syn/dw_foundation.sldb
+
+1
+source -echo -verbose ./core_dc.sdc
+# operating conditions and boundary conditions #
+set cycle  20.0;  # modify your clock cycle here #
+20.0
+create_clock -period $cycle [get_ports  i_clk]
+1
+set_dont_touch_network      [get_clocks i_clk]
+1
+set_fix_hold                [get_clocks i_clk]
+1
+set_ideal_network           [get_ports i_clk]
+1
+set_clock_uncertainty  0.1  [get_clocks i_clk]
+1
+set_clock_latency      0.5  [get_clocks i_clk]
+1
+set_input_delay  [ expr $cycle*0.5 ] -clock i_clk [all_inputs]
+1
+set_output_delay [ expr $cycle*0.5 ] -clock i_clk [all_outputs] 
+1
+set_load         0.05     [all_outputs]
+1
+set_operating_conditions  -max_library slow -max slow
+Using operating conditions 'slow' found in library 'slow'.
+1
+set_wire_load_model -name tsmc13_wl10 -library slow                        
+1
+set_max_fanout 20 [all_inputs]
+1
+1
+# Compile Design
+current_design [get_designs ${DESIGN}]
+Current design is 'core'.
+{core}
+set_max_area 0
+1
+# set_cost_priority -delay
+check_design > Report/check_design.txt
+check_timing > Report/check_timing.txt
+set high_fanout_net_threshold 0
+0
+uniquify
+1
+set_fix_multiple_port_nets -all -buffer_constants [get_designs *]
+1
+# set_optimize_registers
+compile_ultra -no_autoungroup
+Information: Performing power optimization. (PWR-850)
+Alib files are up-to-date.
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | U-2022.12-DWBB_202212.0 |     *     |
+| Licensed DW Building Blocks        | U-2022.12-DWBB_202212.0 |     *     |
+============================================================================
+
+====================================================================================================
+| Flow Information                                                                                 |
+----------------------------------------------------------------------------------------------------
+| Flow         | Design Compiler WLM                                                               |
+| Comand Line  | compile_ultra -no_autoungroup                                                     |
+====================================================================================================
+| Design Information                                      | Value                                  |
+====================================================================================================
+| Number of Scenarios                                     | 0                                      |
+| Leaf Cell Count                                         | 53890                                  |
+| Number of User Hierarchies                              | 9                                      |
+| Sequential Cell Count                                   | 15516                                  |
+| Macro Count                                             | 0                                      |
+| Number of Power Domains                                 | 0                                      |
+| Number of Path Groups                                   | 2                                      |
+| Number of VT Class                                      | 0                                      |
+| Number of Clocks                                        | 1                                      |
+| Number of Dont Touch Cells                              | 4159                                   |
+| Number of Dont Touch Nets                               | 10                                     |
+| Number of Size Only Cells                               | 0                                      |
+| Design with UPF Data                                    | false                                  |
+----------------------------------------------------------------------------------------------------
+| Variables                                               | Value                                  |
+----------------------------------------------------------------------------------------------------
+| set_fix_multiple_port_nets                              | -all -buffer_constants                 |
+====================================================================================================
+Information: Sequential output inversion is enabled.  SVF file must be used for formal verification. (OPT-1208)
+
+Information: There are 2912 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+  Simplifying Design 'core'
+
+  Loading target library 'sram_256x8'
+  Loading target library 'sram_512x8'
+  Loading target library 'sram_4096x8'
+Loaded alib file './alib-52/slow.db.alib'
+Loaded alib file './alib-52/sram_256x8_slow_syn.db.alib' (placeholder)
+Loaded alib file './alib-52/sram_512x8_slow_syn.db.alib' (placeholder)
+Loaded alib file './alib-52/sram_4096x8_slow_syn.db.alib' (placeholder)
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'MM_mac'
+ Implement Synthetic for 'MM_mac'.
+  Processing 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4'
+Information: Added key list 'DesignWare' to design 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4'. (DDB-72)
+Information: The register 'state_r_reg[2]' is a constant and will be removed. (OPT-1206)
+Information: The register 'state_r_reg[1]' is a constant and will be removed. (OPT-1206)
+ Implement Synthetic for 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4'.
+  Processing 'ACC_M64_K128_N64'
+Information: Added key list 'DesignWare' to design 'ACC_M64_K128_N64'. (DDB-72)
+ Implement Synthetic for 'ACC_M64_K128_N64'.
+  Processing 'PER_M_SCALE'
+Information: Added key list 'DesignWare' to design 'PER_M_SCALE'. (DDB-72)
+ Implement Synthetic for 'PER_M_SCALE'.
+  Processing 'core'
+  Processing 'QUAN_M64_N64_I_LEN16_O_LEN8'
+Information: The register 'state_r_reg[2]' is a constant and will be removed. (OPT-1206)
+ Implement Synthetic for 'QUAN_M64_N64_I_LEN16_O_LEN8'.
+Information: Added key list 'DesignWare' to design 'QUAN_M64_N64_I_LEN16_O_LEN8'. (DDB-72)
+  Processing 'BIAS'
+ Implement Synthetic for 'BIAS'.
+  Processing 'TRUNC_I_LEN40_O_LEN16'
+ Implement Synthetic for 'TRUNC_I_LEN40_O_LEN16'.
+Information: Added key list 'DesignWare' to design 'TRUNC_I_LEN40_O_LEN16'. (DDB-72)
+  Processing 'TRUNC_I_LEN40_O_LEN8'
+ Implement Synthetic for 'TRUNC_I_LEN40_O_LEN8'.
+Information: Added key list 'DesignWare' to design 'TRUNC_I_LEN40_O_LEN8'. (DDB-72)
+  Processing 'COUNTER_M64_K128_N64'
+Information: Added key list 'DesignWare' to design 'COUNTER_M64_K128_N64'. (DDB-72)
+ Implement Synthetic for 'COUNTER_M64_K128_N64'.
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+Information: The library cell 'HOLDX1' in the library 'slow' is not characterized for internal power. (PWR-536)
+Information: The target library(s) contains cell(s), other than black boxes, that are not characterized for internal power. (PWR-24)
+
+                                  TOTAL                                                            
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE   MIN DELAY 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER      COST    
+  --------- --------- --------- --------- --------- ------------------------- --------- -----------
+    0:16:38 5292791.9 227524.03 1490392704.0 45044538.0                           4717509120.0000      0.00  
+    0:16:38 5292791.9 227524.03 1490392704.0 45044538.0                           4717509120.0000      0.00  
+Information: Complementing port 'done_counter' in design 'ACC_M64_K128_N64'.
+	 The new name of the port is 'done_counter_BAR'. (OPT-319)
+Information: Complementing port 'done_counter' in design 'COUNTER_M64_K128_N64'.
+	 The new name of the port is 'done_counter_BAR'. (OPT-319)
+    0:16:46 5292805.5 227524.03 1490392704.0 45044535.8                           4717522432.0000      0.00  
+Information: The register 'softmax_int8/n0_r_reg[0]' is a constant and will be removed. (OPT-1206)
+Information: The register 'softmax_int8/n0_r_reg[1]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/k0_reg[4]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/k0_reg[3]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/k0_reg[2]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/k0_reg[0]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/k0_reg[1]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/m0_reg[3]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/m0_reg[2]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/m0_reg[0]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/m0_reg[1]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/n0_reg[3]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/n0_reg[2]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/n0_reg[0]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/n0_reg[1]' is a constant and will be removed. (OPT-1206)
+
+  Beginning Mapping Optimizations  (Ultra High effort)
+  -------------------------------
+Information: Added key list 'DesignWare' to design 'BIAS'. (DDB-72)
+  Mapping Optimization (Phase 1)
+  Mapping Optimization (Phase 2)
+  Mapping Optimization (Phase 3)
+  Mapping Optimization (Phase 4)
+  Mapping Optimization (Phase 5)
+  Mapping Optimization (Phase 6)
+  Mapping Optimization (Phase 7)
+  Mapping Optimization (Phase 8)
+  Mapping Optimization (Phase 9)
+  Mapping Optimization (Phase 10)
+  Mapping Optimization (Phase 11)
+  Mapping Optimization (Phase 12)
+  Mapping Optimization (Phase 13)
+  Mapping Optimization (Phase 14)
+  Mapping Optimization (Phase 15)
+  Mapping Optimization (Phase 16)
+Information: Added key list 'DesignWare' to design 'MM_mac'. (DDB-72)
+
+                                  TOTAL                                                            
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE   MIN DELAY 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER      COST    
+  --------- --------- --------- --------- --------- ------------------------- --------- -----------
+    1:26:16 12776465.6      0.38    1009.2   13739.7                           13372792832.0000      0.00  
+    1:27:33 12737184.4      1.03    1313.3   19797.8                           13334702080.0000      0.00  
+
+  Beginning Constant Register Removal
+  -----------------------------------
+Information: The register 'counter_int8/ad0_reg[4]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/ad0_reg[5]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/ad0_reg[6]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/ad0_reg[7]' is a constant and will be removed. (OPT-1206)
+Information: The register 'counter_int8/ad0_reg[8]' is a constant and will be removed. (OPT-1206)
+
+  Beginning Global Optimizations
+  ------------------------------
+  Numerical Synthesis (Phase 1)
+  Numerical Synthesis (Phase 2)
+  Global Optimization (Phase 1)
+  Global Optimization (Phase 2)
+  Global Optimization (Phase 3)
+  Global Optimization (Phase 4)
+  Global Optimization (Phase 5)
+  Global Optimization (Phase 6)
+  Global Optimization (Phase 7)
+  Global Optimization (Phase 8)
+  Global Optimization (Phase 9)
+  Global Optimization (Phase 10)
+  Global Optimization (Phase 11)
+  Global Optimization (Phase 12)
+  Global Optimization (Phase 13)
+  Global Optimization (Phase 14)
+  Global Optimization (Phase 15)
+  Global Optimization (Phase 16)
+  Global Optimization (Phase 17)
+  Global Optimization (Phase 18)
+  Global Optimization (Phase 19)
+  Global Optimization (Phase 20)
+  Global Optimization (Phase 21)
+  Global Optimization (Phase 22)
+  Global Optimization (Phase 23)
+  Global Optimization (Phase 24)
+  Global Optimization (Phase 25)
+  Global Optimization (Phase 26)
+  Global Optimization (Phase 27)
+  Global Optimization (Phase 28)
+  Global Optimization (Phase 29)
+  Global Optimization (Phase 30)
+  Global Optimization (Phase 31)
+  Global Optimization (Phase 32)
+  Global Optimization (Phase 33)
+  Global Optimization (Phase 34)
+  Global Optimization (Phase 35)
+  Global Optimization (Phase 36)
+  Global Optimization (Phase 37)
+  Mapping 'QUAN_M64_N64_I_LEN16_O_LEN8_DP_OP_46J6_124_6440_3'
+  Mapping 'QUAN_M64_N64_I_LEN16_O_LEN8_DP_OP_45J6_123_5211_3'
+  Mapping 'QUAN_M64_N64_I_LEN16_O_LEN8_DP_OP_44J6_122_6529_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2280J2_131_2650_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2302J2_153_9514_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2301J2_152_2650_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2311J2_162_9514_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2312J2_163_6064_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2272J2_123_9514_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2273J2_124_6064_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2379J2_230_2650_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2298J2_149_2650_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2320J2_171_9514_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2321J2_172_6064_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2295J2_146_2650_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2305J2_156_9514_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2306J2_157_6064_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2332J2_183_9514_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2331J2_182_2650_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2308J2_159_9514_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2309J2_160_6064_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2358J2_209_2650_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2362J2_213_9514_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2397J2_248_2650_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2335J2_186_9514_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2336J2_187_6064_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2315J2_166_6064_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2325J2_176_2650_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2326J2_177_9514_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2327J2_178_6064_3'
+  Mapping 'MM_mac_DP_OP_7468J1_164_8640_1'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2275J2_126_9514_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2274J2_125_2650_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2278J2_129_9514_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2279J2_130_6064_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2427J2_278_2650_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2429J2_280_6064_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2293J2_144_9514_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2294J2_145_6064_3'
+  Mapping 'MM_mac_DP_OP_7463J1_159_8640_1'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2361J2_212_2650_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2363J2_214_6064_3'
+  Mapping 'MM_mac_DP_OP_7464J1_160_8640_1'
+  Mapping 'MM_mac_DP_OP_7458J1_154_8640_1'
+  Mapping 'MM_mac_DP_OP_7465J1_161_8640_1'
+  Mapping 'MM_mac_DP_OP_7462J1_158_8640_1'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2338J2_189_9514_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2339J2_190_6064_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2290J2_141_9514_3'
+  Mapping 'SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4_DP_OP_2291J2_142_6064_3'
+  Mapping 'MM_mac_DP_OP_7459J1_155_8640_1'
+
+  Beginning Isolate Ports
+  -----------------------
+
+  Beginning Delay Optimization
+  ----------------------------
+    1:50:19 8176459.0      3.42   10818.8  100697.6                           8557206016.0000      0.00  
+    1:55:22 8221008.9      2.05    7360.3   99461.9                           8594638848.0000      0.00  
+    1:55:22 8221008.9      2.05    7360.3   99461.9                           8594638848.0000      0.00  
+    1:55:37 8220017.7      2.05    7363.1  104010.3                           8593800192.0000      0.00  
+    1:59:44 8120740.1      4.71   10455.1   94147.4                           8497989632.0000      0.00  
+    2:01:47 7628069.8     74.78   46761.8  233317.7                           8066785792.0000      0.00  
+
+  Beginning WLM Backend Optimization
+  --------------------------------------
+    2:07:15 7663667.7     74.78   47494.8  256501.9                           8098514432.0000      0.00  
+    2:07:35 7659833.2     74.78   47488.0  256210.7                           8094807040.0000      0.00  
+    2:07:48 7656345.1     74.78   47487.6  255895.7                           8090800128.0000      0.00  
+    2:07:56 7652183.1     74.78   47487.7  255520.0                           8085761536.0000      0.00  
+    2:08:04 7646177.7     74.78   47471.7  255422.5                           8078806528.0000      0.00  
+    2:08:10 7641723.7     74.78   47454.9  255378.3                           8073438720.0000      0.00  
+    2:08:16 7637692.3     74.78   47454.1  255335.2                           8068868608.0000      0.00  
+    2:08:24 7634367.1     74.78   47435.5  255240.0                           8065795584.0000      0.00  
+    2:08:33 7631744.7     74.78   47450.4  255018.2                           8062963200.0000      0.00  
+    2:08:42 7629166.3     74.78   47449.7  254870.4                           8060713472.0000      0.00  
+    2:08:53 7624013.0     74.78   47448.7  254003.6                           8055730176.0000      0.00  
+    2:09:31 7613422.9     72.32   46340.9  251432.2                           8042875904.0000      0.00  
+    2:12:12 7596976.8     71.31   45790.4  246936.7                           8020138496.0000      0.00  
+    2:13:26 7591845.6     62.55   41905.9  244733.2                           8016419840.0000      0.00  
+    2:15:04 7588197.9     57.18   39527.0  241712.3                           8013296128.0000      0.00  
+    2:16:04 7583927.2     57.18   39511.2  240540.9                           8009897984.0000      0.00  
+    2:17:19 7577045.9     57.16   39557.6  242341.9                           8001747456.0000      0.00  
+    2:17:40 7573489.9     57.16   39582.4  240247.1                           7999145984.0000      0.00  
+    2:17:47 7568946.0     57.04   39532.0  239237.4                           7996941312.0000      0.00  
+    2:17:50 7564110.1     57.04   39571.4  237407.4                           7993929216.0000      0.00  
+    2:17:55 7559591.6     57.04   39566.6  236463.8                           7991087616.0000      0.00  
+    2:18:05 7555310.7     57.01   39573.5  235450.6                           7988272128.0000      0.00  
+    2:18:10 7550882.2     57.01   39584.1  234545.8                           7985469440.0000      0.00  
+    2:18:19 7547944.0     57.01   39557.0  233980.7                           7983741440.0000      0.00  
+    2:18:28 7545212.9     57.01   39548.8  233393.4                           7981486080.0000      0.00  
+    2:18:36 7541373.4     57.01   39547.3  231287.5                           7978622976.0000      0.00  
+    2:18:56 7538586.3     57.01   39481.9  229260.0                           7976853504.0000      0.00  
+    2:19:08 7532290.6     56.97   39456.1  228625.2                           7971908608.0000      0.00  
+    2:19:19 7526358.2     56.97   39430.5  228585.9                           7967681024.0000      0.00  
+    2:19:29 7520843.3     56.96   39415.3  228476.4                           7963033600.0000      0.00  
+    2:19:35 7518057.9     56.96   39415.8  227704.0                           7960719360.0000      0.00  
+    2:20:58 7512860.5     10.16   17936.5  194875.7                           7951029760.0000      0.00  
+    2:21:34 7517908.5      9.73   17704.0  194009.5                           7957140480.0000      0.00  
+    2:22:00 7519285.1      9.62   17491.3  192048.1                           7957755392.0000      0.00  
+    2:22:33 7519429.4      9.51   17365.1  190116.4                           7957048832.0000      0.00  
+    2:23:12 7520724.5      9.41   17255.3  189741.8                           7958554112.0000      0.00  
+    2:23:35 7521948.3      9.41   17212.5  189348.3                           7959965696.0000      0.00  
+    2:24:03 7522968.5      9.36   17163.9  189220.0                           7961162240.0000      0.00  
+    2:24:29 7521943.2      9.33   17111.6  187753.1                           7958836224.0000      0.00  
+    2:24:52 7523066.9      9.33   17067.7  187839.9                           7960245248.0000      0.00  
+    2:25:19 7523588.0      9.31   15980.5  187200.6                           7961214976.0000      0.00  
+    2:25:48 7521018.2      9.31   15918.9  183544.8                           7956466176.0000      0.00  
+    2:26:20 7523364.0      9.29   14513.6  183379.6                           7959151104.0000      0.00  
+    2:26:24 7523513.3      9.29   14511.4  183381.0                           7959297536.0000      0.00  
+    2:26:24 7523513.3      9.29   14511.4  183381.0                           7959297536.0000      0.00  
+    2:29:36 7458424.8      9.29   12668.0  150192.9                           7899300864.0000      0.00  
+    2:29:37 7458424.8      9.29   12668.0  150192.9                           7899300864.0000      0.00  
+    3:04:30 7735506.7      1.59    6573.1  139855.1                           8172807680.0000      0.00  
+    3:04:31 7735506.7      1.59    6573.1  139855.1                           8172807680.0000      0.00  
+    3:06:40 7783750.2      1.20    4919.9  140690.8                           8238348288.0000      0.00  
+    3:06:40 7783750.2      1.20    4919.9  140690.8                           8238348288.0000      0.00  
+    3:15:10 7835279.9      1.03    4104.2  145675.4                           8287048192.0000      0.00  
+    3:15:10 7835279.9      1.03    4104.2  145675.4                           8287048192.0000      0.00  
+    3:37:45 7951499.2      0.24     627.4  139167.6                           8416319488.0000      0.00  
+    3:37:45 7951499.2      0.24     627.4  139167.6                           8416319488.0000      0.00  
+    3:47:11 8012057.3      0.16     326.8  143572.7                           8479499264.0000      0.00  
+    3:47:12 8012057.3      0.16     326.8  143572.7                           8479499264.0000      0.00  
+    3:53:55 8039244.6      0.00       0.0  140962.1                           8510888448.0000      0.00  
+    3:53:55 8039244.6      0.00       0.0  140962.1                           8510888448.0000      0.00  
+    3:53:55 8039244.6      0.00       0.0  140962.1                           8510888448.0000      0.00  
+    3:53:55 8039244.6      0.00       0.0  140962.1                           8510888448.0000      0.00  
+    3:53:55 8039244.6      0.00       0.0  140962.1                           8510888448.0000      0.00  
+    3:53:55 8039244.6      0.00       0.0  140962.1                           8510888448.0000      0.00  
+    3:53:55 8039244.6      0.00       0.0  140962.1                           8510888448.0000      0.00  
+
+
+  Beginning Design Rule Fixing  (max_transition)  (max_fanout)  (max_capacitance)
+  ----------------------------
+
+                                  TOTAL                                                            
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE   MIN DELAY 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER      COST    
+  --------- --------- --------- --------- --------- ------------------------- --------- -----------
+    3:53:56 8039244.6      0.00       0.0  140962.1                           8510888448.0000      0.00  
+  Global Optimization (Phase 38)
+  Global Optimization (Phase 39)
+  Global Optimization (Phase 40)
+    3:55:30 7999367.5      0.97     455.3   33787.9 softmax_int8/net1477494   8461710848.0000      0.00  
+    3:56:46 7992080.6      0.13     108.2   27457.9 softmax_int8/o_2D_r_reg[15][3]/D 8451645952.0000      0.00  
+    3:57:45 7991454.3      0.00       0.0   25254.8 QUAN_inst/net1466768      8450527232.0000      0.00  
+    3:58:04 7990210.1      0.61     125.6   19743.1 acc_int8/net1434230       8449418240.0000      0.00  
+    3:58:11 7990758.3      0.61     327.5   19242.9 MM_int8/B_vec[131]        8449690624.0000      0.00  
+    3:59:00 8011816.3      0.11      49.4   19078.5 acc_int8/Collector_reg[6][12][19]/D 8483920896.0000      0.00  
+    3:59:35 8019727.9      0.01       0.9   18993.7 acc_int8/Collector_reg[11][11][22]/D 8496339968.0000      0.00  
+    3:59:54 8018646.6      0.57      35.9   16445.9 MM_int8/C30302_S1/net403281 8495233536.0000      0.00  
+    4:00:01 8018877.5      0.57      35.9   15533.1 MM_int8/B_vec[180]        8495457792.0000      0.00  
+    4:00:18 8022316.4      0.01       0.9   15491.0                           8501465088.0000      0.00  
+    4:01:17 8023450.3      0.00       0.0   15646.4                           8502606848.0000      0.00  
+
+
+  Beginning Leakage Power Optimization  (max_leakage_power 0)
+  ------------------------------------
+
+                                  TOTAL                                                            
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE   MIN DELAY 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER      COST    
+  --------- --------- --------- --------- --------- ------------------------- --------- -----------
+    4:01:17 8023450.3      0.00       0.0   15646.4                           8502606848.0000      0.00  
+    4:01:17 8023450.3      0.00       0.0   15646.4                           8502606848.0000      0.00  
+    4:01:17 8023450.3      0.00       0.0   15646.4                           8502606848.0000      0.00  
+    4:01:18 8023450.3      0.00       0.0   15646.4                           8502606848.0000      0.00  
+    4:08:01 7518081.7      0.18     212.0    7232.5                           7941856768.0000      0.00  
+    4:08:02 7518081.7      0.18     212.0    7232.5                           7941856768.0000      0.00  
+[12/03/2025 15:30:56] [26585@lshc] INFO: License server is unreachable (Network connectivity issue or Server down). Lost licenses. Your job is suspended during reconnect. (SCL-200)
+[12/03/2025 15:31:12] [26585@lshc Design-Compiler 1 keys] INFO: Reacquired license after server disconnect. (SCL-203)
+    4:21:51 7565836.3      0.02       2.1    9056.3                           7991613440.0000      0.00  
+    4:21:51 7565836.3      0.02       2.1    9056.3                           7991613440.0000      0.00  
+    4:22:10 7566810.6      0.00       0.0    9664.9                           7992416256.0000      0.00  
+    4:22:10 7566810.6      0.00       0.0    9664.9                           7992416256.0000      0.00  
+    4:22:25 7566810.6      0.00       0.0    9664.9                           7992416256.0000      0.00  
+    4:22:25 7566810.6      0.00       0.0    9664.9                           7992416256.0000      0.00  
+    4:22:40 7566810.6      0.00       0.0    9749.9                           7992414720.0000      0.00  
+    4:22:40 7566810.6      0.00       0.0    9749.9                           7992414720.0000      0.00  
+    4:22:40 7566810.6      0.00       0.0    9749.9                           7992414720.0000      0.00  
+    4:22:41 7566810.6      0.00       0.0    9749.9                           7992414720.0000      0.00  
+    4:22:41 7566810.6      0.00       0.0    9749.9                           7992414720.0000      0.00  
+    4:22:41 7566810.6      0.00       0.0    9749.9                           7992414720.0000      0.00  
+    4:22:41 7566810.6      0.00       0.0    9749.9                           7992414720.0000      0.00  
+    4:22:41 7566810.6      0.00       0.0    9749.9                           7992414720.0000      0.00  
+    4:22:41 7566810.6      0.00       0.0    9749.9                           7992414720.0000      0.00  
+    4:22:41 7566810.6      0.00       0.0    9749.9                           7992414720.0000      0.00  
+    4:22:41 7566810.6      0.00       0.0    9749.9                           7992414720.0000      0.00  
+    4:23:01 7566871.7      0.00       0.0    9749.9                           7992441344.0000      0.00  
+
+                                  TOTAL                                                            
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE   MIN DELAY 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER      COST    
+  --------- --------- --------- --------- --------- ------------------------- --------- -----------
+    4:23:30 7566871.7      0.00       0.0    9749.9                           7992441344.0000      0.00  
+    4:27:42 7357859.0      0.01       0.2    7965.6                           7693456384.0000      0.00  
+    4:27:47 7357862.4      0.00       0.0    7965.6                           7693445632.0000      0.00  
+    4:27:48 7357862.4      0.00       0.0    7965.6                           7693445632.0000      0.00  
+    4:35:58 7225692.6      0.17     159.9    6863.4                           7538956800.0000      0.00  
+    4:36:56 7223676.1      0.16     161.9    6860.4                           7537095168.0000      0.00  
+    4:39:26 7220819.4      0.16     165.1    6818.4                           7535000064.0000      0.00  
+    4:41:18 7219284.9      0.16     173.3    6754.9                           7534079488.0000      0.00  
+    4:42:25 7217018.9      0.16     173.2    6751.7                           7531943936.0000      0.00  
+[12/03/2025 15:58:57] [26585@lshc] INFO: License server is unreachable (Network connectivity issue or Server down). Lost licenses. Your job is suspended during reconnect. (SCL-200)
+[12/03/2025 15:59:16] [26585@lshc HDL-Compiler 1 keys] INFO: Reacquired license after server disconnect. (SCL-203)
+    4:48:12 7213194.7      0.16     221.3    6751.7                           7528455680.0000      0.00  
+    4:49:01 7209238.0      0.16     227.8    6717.1                           7525184000.0000      0.00  
+    4:49:21 7204689.0      0.16     229.6    6689.0                           7520792064.0000      0.00  
+    4:49:56 7199062.1      0.16     237.8    6668.0                           7514961408.0000      0.00  
+    4:50:10 7195820.1      0.16     236.9    6651.0                           7511843328.0000      0.00  
+    4:50:25 7193055.0      0.16     247.3    6642.8                           7509497856.0000      0.00  
+    4:50:38 7189551.6      0.16     255.2    6634.4                           7507446784.0000      0.00  
+    4:50:45 7186567.6      0.16     257.5    6555.9                           7505839104.0000      0.00  
+    4:50:53 7183522.4      0.16     257.0    6488.5                           7504157696.0000      0.00  
+    4:51:06 7179808.5      0.16     257.8    6466.8                           7502072832.0000      0.00  
+    4:51:16 7177909.1      0.16     257.5    6465.6                           7500546560.0000      0.00  
+    4:51:26 7176408.6      0.16     254.2    6373.9                           7498980864.0000      0.00  
+    4:51:45 7172830.5      0.16     256.2    6361.9                           7495341056.0000      0.00  
+    4:52:00 7170384.6      0.16     256.6    6262.0                           7492879360.0000      0.00  
+    4:52:15 7169187.9      0.16     257.5    6253.5                           7491489792.0000      0.00  
+    4:52:22 7167870.7      0.16     258.5    6253.5                           7489686016.0000      0.00  
+    4:52:28 7165438.3      0.16     260.4    6226.3                           7486150144.0000      0.00  
+    4:52:35 7163527.1      0.16     259.1    6215.5                           7483536384.0000      0.00  
+    4:52:40 7161609.0      0.16     256.9    6215.5                           7480881152.0000      0.00  
+    4:52:45 7159607.8      0.16     257.3    6214.6                           7477993984.0000      0.00  
+    4:52:51 7157589.5      0.16     256.9    6214.6                           7475456000.0000      0.00  
+    4:52:59 7155938.0      0.16     256.0    6214.6                           7473287680.0000      0.00  
+    4:53:03 7154778.7      0.16     255.0    6214.6                           7471887872.0000      0.00  
+    4:53:15 7153006.6      0.16     254.6    6201.7                           7469713408.0000      0.00  
+    4:53:30 7148808.9      0.16     254.2    6163.1                           7464378368.0000      0.00  
+    4:54:07 7144565.4      0.16     251.9    5256.9 softmax_int8/net1551601   7458205184.0000      0.00  
+    4:56:04 7156100.9      0.05      50.1    3181.9 softmax_int8/o_2D_r_reg[49][1]/D 7472891392.0000      0.00  
+    4:57:14 7161425.7      0.00       0.4    3392.2 acc_int8/Collector_reg[3][10][19]/D 7478644224.0000      0.00  
+    4:58:02 7164509.8      0.01       0.1    2763.3 acc_int8/Collector_reg[4][15][15]/D 7482843136.0000      0.00  
+    4:58:12 7164007.4      0.15       2.0    1619.0 acc_int8/net957122        7482226688.0000      0.00  
+    4:58:30 7168507.2      0.00       0.0    1528.4 acc_int8/Collector_reg[11][12][21]/D 7488766464.0000      0.00  
+    4:58:41 7168145.7      0.08       1.5     870.3                           7488158208.0000      0.00  
+    5:00:03 7168432.5      0.00       0.0    1127.1                           7488348672.0000      0.00  
+    5:00:03 7168432.5      0.00       0.0    1127.1                           7488348672.0000      0.00  
+    5:00:03 7168432.5      0.00       0.0    1127.1                           7488348672.0000      0.00  
+    5:00:05 7168432.5      0.00       0.0    1127.1                           7488348672.0000      0.00  
+    5:00:05 7168432.5      0.00       0.0    1127.1                           7488348672.0000      0.00  
+    5:07:21 7105146.7      0.00       0.0    1120.6                           7394323456.0000      0.00  
+    5:09:07 7063316.0      0.00       0.0    1071.5                           7338897408.0000      0.00  
+    5:10:52 6976120.5      0.00       0.0    1042.3                           7203301376.0000      0.00  
+    5:13:37 6942221.7      0.00       0.0     895.8                           7163106816.0000      0.00  
+Loading db file '/home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db/slow.db'
+Loading db file '/home/raid7_2/userb10/b0504072/lu/1141_hw3/sram_256x8/sram_256x8_slow_syn.db'
+Loading db file '/home/raid7_2/userb10/b0504072/lu/1141_hw3/sram_512x8/sram_512x8_slow_syn.db'
+Loading db file '/home/raid7_2/userb10/b0504072/lu/1141_hw3/sram_4096x8/sram_4096x8_slow_syn.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+  Loading target library 'sram_256x8'
+  Loading target library 'sram_512x8'
+  Loading target library 'sram_4096x8'
+Information: State dependent leakage is now switched from off to on.
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+1
+# compile_ultra
+# Report Output
+current_design [get_designs ${DESIGN}]
+Current design is 'core'.
+{core}
+report_timing -max_paths 5 > "./Report/${DESIGN}_syn.timing"
+report_area -hierarchy > "./Report/${DESIGN}_syn.area"
+# Output Design
+current_design [get_designs ${DESIGN}]
+Current design is 'core'.
+{core}
+set bus_inference_style {%s[%d]}
+%s[%d]
+set bus_naming_style {%s[%d]}
+%s[%d]
+set hdlout_internal_busses true
+true
+change_names -hierarchy -rule verilog
+1
+define_name_rules name_rule -allowed {a-z A-Z 0-9 _} -max_length 255 -type cell
+1
+define_name_rules name_rule -allowed {a-z A-Z 0-9 _[]} -max_length 255 -type net
+1
+define_name_rules name_rule -map {{"\\*cell\\*" "cell"}}
+1
+define_name_rules name_rule -case_insensitive
+1
+change_names -hierarchy -rules name_rule
+1
+remove_unconnected_ports -blast_buses [get_cells -hierarchical *]
+Removing port 'i_1D[639]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[599]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[559]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[519]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[479]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[439]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[399]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[359]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[319]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[279]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[239]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[199]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[159]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[119]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[79]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[39]' from design 'TRUNC_I_LEN40_O_LEN8'
+Removing port 'i_1D[639]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'i_1D[599]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'i_1D[559]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'i_1D[519]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'i_1D[479]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'i_1D[439]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'i_1D[399]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'i_1D[359]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'i_1D[319]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'i_1D[279]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'i_1D[239]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'i_1D[199]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'i_1D[159]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'i_1D[119]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'i_1D[79]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'i_1D[39]' from design 'TRUNC_I_LEN40_O_LEN16'
+Removing port 'C_bias_1D[639]' from design 'BIAS'
+Removing port 'C_bias_1D[599]' from design 'BIAS'
+Removing port 'C_bias_1D[559]' from design 'BIAS'
+Removing port 'C_bias_1D[519]' from design 'BIAS'
+Removing port 'C_bias_1D[479]' from design 'BIAS'
+Removing port 'C_bias_1D[439]' from design 'BIAS'
+Removing port 'C_bias_1D[399]' from design 'BIAS'
+Removing port 'C_bias_1D[359]' from design 'BIAS'
+Removing port 'C_bias_1D[319]' from design 'BIAS'
+Removing port 'C_bias_1D[279]' from design 'BIAS'
+Removing port 'C_bias_1D[239]' from design 'BIAS'
+Removing port 'C_bias_1D[199]' from design 'BIAS'
+Removing port 'C_bias_1D[159]' from design 'BIAS'
+Removing port 'C_bias_1D[119]' from design 'BIAS'
+Removing port 'C_bias_1D[79]' from design 'BIAS'
+Removing port 'C_bias_1D[39]' from design 'BIAS'
+Removing port 'm0[8]' from design 'ACC_M64_K128_N64'
+Removing port 'm0[7]' from design 'ACC_M64_K128_N64'
+Removing port 'm0[6]' from design 'ACC_M64_K128_N64'
+Removing port 'm0[5]' from design 'ACC_M64_K128_N64'
+Removing port 'm0[4]' from design 'ACC_M64_K128_N64'
+Removing port 'm0[3]' from design 'ACC_M64_K128_N64'
+Removing port 'm0[2]' from design 'ACC_M64_K128_N64'
+Removing port 'm0[1]' from design 'ACC_M64_K128_N64'
+Removing port 'm0[0]' from design 'ACC_M64_K128_N64'
+Removing port 'n0[8]' from design 'ACC_M64_K128_N64'
+Removing port 'n0[7]' from design 'ACC_M64_K128_N64'
+Removing port 'n0[6]' from design 'ACC_M64_K128_N64'
+Removing port 'n0[5]' from design 'ACC_M64_K128_N64'
+Removing port 'n0[4]' from design 'ACC_M64_K128_N64'
+Removing port 'n0[3]' from design 'ACC_M64_K128_N64'
+Removing port 'n0[2]' from design 'ACC_M64_K128_N64'
+Removing port 'n0[1]' from design 'ACC_M64_K128_N64'
+Removing port 'n0[0]' from design 'ACC_M64_K128_N64'
+Removing port 'k0[4]' from design 'ACC_M64_K128_N64'
+Removing port 'k0[3]' from design 'ACC_M64_K128_N64'
+Removing port 'k0[2]' from design 'ACC_M64_K128_N64'
+Removing port 'k0[1]' from design 'ACC_M64_K128_N64'
+Removing port 'k0[0]' from design 'ACC_M64_K128_N64'
+Removing port 'ad0[8]' from design 'ACC_M64_K128_N64'
+Removing port 'ad0[7]' from design 'ACC_M64_K128_N64'
+Removing port 'ad0[6]' from design 'ACC_M64_K128_N64'
+Removing port 'ad0[5]' from design 'ACC_M64_K128_N64'
+Removing port 'ad0[4]' from design 'ACC_M64_K128_N64'
+Removing port 'm0[3]' from design 'COUNTER_M64_K128_N64'
+Removing port 'm0[2]' from design 'COUNTER_M64_K128_N64'
+Removing port 'm0[1]' from design 'COUNTER_M64_K128_N64'
+Removing port 'm0[0]' from design 'COUNTER_M64_K128_N64'
+Removing port 'n0[3]' from design 'COUNTER_M64_K128_N64'
+Removing port 'n0[2]' from design 'COUNTER_M64_K128_N64'
+Removing port 'n0[1]' from design 'COUNTER_M64_K128_N64'
+Removing port 'n0[0]' from design 'COUNTER_M64_K128_N64'
+Removing port 'k0[4]' from design 'COUNTER_M64_K128_N64'
+Removing port 'k0[3]' from design 'COUNTER_M64_K128_N64'
+Removing port 'k0[2]' from design 'COUNTER_M64_K128_N64'
+Removing port 'k0[1]' from design 'COUNTER_M64_K128_N64'
+Removing port 'k0[0]' from design 'COUNTER_M64_K128_N64'
+Removing port 'ad0[8]' from design 'COUNTER_M64_K128_N64'
+Removing port 'ad0[7]' from design 'COUNTER_M64_K128_N64'
+Removing port 'ad0[6]' from design 'COUNTER_M64_K128_N64'
+Removing port 'ad0[5]' from design 'COUNTER_M64_K128_N64'
+Removing port 'ad0[4]' from design 'COUNTER_M64_K128_N64'
+Removing port 'clk' from design 'MM_mac'
+Removing port 'rst' from design 'MM_mac'
+Removing port 'm0[8]' from design 'MM_mac'
+Removing port 'm0[7]' from design 'MM_mac'
+Removing port 'm0[6]' from design 'MM_mac'
+Removing port 'm0[5]' from design 'MM_mac'
+Removing port 'm0[4]' from design 'MM_mac'
+Removing port 'm0[3]' from design 'MM_mac'
+Removing port 'm0[2]' from design 'MM_mac'
+Removing port 'm0[1]' from design 'MM_mac'
+Removing port 'm0[0]' from design 'MM_mac'
+Removing port 'n0[8]' from design 'MM_mac'
+Removing port 'n0[7]' from design 'MM_mac'
+Removing port 'n0[6]' from design 'MM_mac'
+Removing port 'n0[5]' from design 'MM_mac'
+Removing port 'n0[4]' from design 'MM_mac'
+Removing port 'n0[3]' from design 'MM_mac'
+Removing port 'n0[2]' from design 'MM_mac'
+Removing port 'n0[1]' from design 'MM_mac'
+Removing port 'n0[0]' from design 'MM_mac'
+Removing port 'k0[8]' from design 'MM_mac'
+Removing port 'k0[7]' from design 'MM_mac'
+Removing port 'k0[6]' from design 'MM_mac'
+Removing port 'k0[5]' from design 'MM_mac'
+Removing port 'k0[4]' from design 'MM_mac'
+Removing port 'k0[3]' from design 'MM_mac'
+Removing port 'k0[2]' from design 'MM_mac'
+Removing port 'k0[1]' from design 'MM_mac'
+Removing port 'k0[0]' from design 'MM_mac'
+Removing port 'ad0[8]' from design 'MM_mac'
+Removing port 'ad0[7]' from design 'MM_mac'
+Removing port 'ad0[6]' from design 'MM_mac'
+Removing port 'ad0[5]' from design 'MM_mac'
+Removing port 'ad0[4]' from design 'MM_mac'
+1
+set verilogout_higher_designs_first true
+true
+write -format ddc     -hierarchy -output "./Netlist/${DESIGN}_syn.ddc"
+Writing ddc file './Netlist/core_syn.ddc'.
+1
+write -format verilog -hierarchy -output "./Netlist/${DESIGN}_syn.v"
+Writing verilog file '/home/raid7_2/userb10/b0504072/lu/1141_hw3/02_SYN/Netlist/core_syn.v'.
+Warning: Verilog 'assign' or 'tran' statements are written out. (VO-4)
+1
+write_sdf -version 2.1  -context verilog -load_delay cell ./Netlist/${DESIGN}_syn.sdf
+Information: Writing timing information to file '/home/raid7_2/userb10/b0504072/lu/1141_hw3/02_SYN/Netlist/core_syn.sdf'. (WT-3)
+1
+write_sdc  ./Netlist/${DESIGN}_syn.sdc -version 1.8
+1
+report_timing
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : core
+Version: U-2022.12
+Date   : Wed Dec  3 16:28:59 2025
+****************************************
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: B_vec[87] (input port clocked by i_clk)
+  Endpoint: acc_int8/Collector_reg_10__0__23_
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  input external delay                                   10.00      10.50 r
+  B_vec[87] (in)                                          0.00      10.50 r
+  MM_int8/B_vec[87] (MM_mac)                              0.00      10.50 r
+  MM_int8/U87259/Y (BUFX8)                                0.09      10.59 r
+  MM_int8/U22673/Y (INVX3)                                0.14      10.73 f
+  MM_int8/U35528/Y (NOR2X4)                               0.16      10.90 r
+  MM_int8/U2738/CO (ADDFHX2)                              0.43      11.32 r
+  MM_int8/U70471/CO (ADDFHX4)                             0.33      11.65 r
+  MM_int8/U2357/CO (ADDFHX2)                              0.41      12.05 r
+  MM_int8/U70475/S (CMPR22X4)                             0.14      12.19 r
+  MM_int8/U70485/S (ADDFHX4)                              0.31      12.50 f
+  MM_int8/U70502/CO (ADDFHX4)                             0.32      12.82 f
+  MM_int8/U70498/S (ADDFHX4)                              0.30      13.12 r
+  MM_int8/U70511/S (ADDFHX4)                              0.31      13.43 f
+  MM_int8/U70524/S (ADDFHX4)                              0.31      13.74 f
+  MM_int8/U70538/CO (ADDFHX4)                             0.26      14.00 f
+  MM_int8/U70531/CO (ADDFHX4)                             0.28      14.28 f
+  MM_int8/U1683/Y (OAI21X1)                               0.34      14.62 r
+  MM_int8/U10301/Y (NAND2X4)                              0.36      14.98 f
+  MM_int8/U75013/Y (XNOR2X1)                              0.47      15.45 r
+  MM_int8/U18334/Y (OAI22X2)                              0.23      15.68 f
+  MM_int8/U1260/CO (ADDFX2)                               0.39      16.07 f
+  MM_int8/U1171/S (ADDFHX2)                               0.33      16.40 f
+  MM_int8/U1103/CO (ADDFHX2)                              0.33      16.73 f
+  MM_int8/U13206/Y (NAND2X1)                              0.29      17.03 r
+  MM_int8/U13188/Y (CLKINVX1)                             0.20      17.22 f
+  MM_int8/U77020/Y (AOI21X1)                              0.28      17.50 r
+  MM_int8/U77021/Y (OAI21X2)                              0.20      17.71 f
+  MM_int8/U8429/Y (AOI21X2)                               0.20      17.91 r
+  MM_int8/U8684/Y (OAI21X2)                               0.14      18.05 f
+  MM_int8/U77105/Y (AOI21X4)                              0.14      18.19 r
+  MM_int8/U45077/Y (XNOR2X4)                              0.14      18.34 r
+  MM_int8/U45076/Y (AOI21X4)                              0.15      18.49 f
+  MM_int8/U18082/Y (INVX12)                               0.19      18.68 r
+  MM_int8/U77111/Y (OAI21X1)                              0.15      18.83 f
+  MM_int8/Collector_w_1D[3983] (MM_mac)                   0.00      18.83 f
+  acc_int8/Collector_w_1D[3983] (ACC_M64_K128_N64)        0.00      18.83 f
+  acc_int8/U7054/Y (AO22X2)                               0.42      19.25 f
+  acc_int8/U579/Y (NOR3X4)                                0.21      19.45 r
+  acc_int8/U4540/Y (NAND4X8)                              0.31      19.76 f
+  acc_int8/U7504/Y (AO22X1)                               0.41      20.17 f
+  acc_int8/Collector_reg_10__0__23_/D (DFFRX1)            0.00      20.17 f
+  data arrival time                                                 20.17
+
+  clock i_clk (rise edge)                                20.00      20.00
+  clock network delay (ideal)                             0.50      20.50
+  clock uncertainty                                      -0.10      20.40
+  acc_int8/Collector_reg_10__0__23_/CK (DFFRX1)           0.00      20.40 r
+  library setup time                                     -0.23      20.17
+  data required time                                                20.17
+  --------------------------------------------------------------------------
+  data required time                                                20.17
+  data arrival time                                                -20.17
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1
+report_area -hierarchy
+ 
+****************************************
+Report : area
+Design : core
+Version: U-2022.12
+Date   : Wed Dec  3 16:28:59 2025
+****************************************
+
+Library(s) Used:
+
+    slow (File: /home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db/slow.db)
+
+Number of ports:                        56137
+Number of nets:                        510752
+Number of cells:                       372048
+Number of combinational cells:         356524
+Number of sequential cells:             15493
+Number of macros/black boxes:               0
+Number of buf/inv:                      47380
+Number of references:                      16
+
+Combinational area:            6402871.204916
+Buf/Inv area:                   323904.657417
+Noncombinational area:          539350.532467
+Macro/Black Box area:                0.000000
+Net Interconnect area:        45828342.261353
+
+Total cell area:               6942221.737383
+Total area:                   52770563.998736
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area                Local cell area
+                                  ---------------------  --------------------------------- 
+Hierarchical cell                 Absolute      Percent  Combi-        Noncombi-    Black-
+                                  Total         Total    national      national     boxes   Design
+--------------------------------  ------------  -------  ------------  -----------  ------  ------------------------------------
+core                              6942221.7374    100.0      147.6738       0.0000  0.0000  core
+MM_int8                           2777961.4731     40.0  2777961.4731       0.0000  0.0000  MM_mac
+QUAN_inst                          173143.2855      2.5   118928.3309   54214.9547  0.0000  QUAN_M64_N64_I_LEN16_O_LEN8
+TRUNC16_inst                        13613.1478      0.2     5163.4909    8449.6569  0.0000  TRUNC_I_LEN40_O_LEN16
+TRUNC8_inst                          7830.1062      0.1     3508.5259    4321.5803  0.0000  TRUNC_I_LEN40_O_LEN8
+acc_int8                           434179.6354      6.3   204175.1513  230004.4841  0.0000  ACC_M64_K128_N64
+bias_int8                           57299.1306      0.8    36360.0049   20939.1257  0.0000  BIAS
+counter_int8                         1125.3762      0.0      426.0474     699.3288  0.0000  COUNTER_M64_K128_N64
+per_m_scale_int8                   510095.8468      7.3   311768.2427  198327.6041  0.0000  PER_M_SCALE
+softmax_int8                      2966826.0621     42.7  2944432.2641   22393.7979  0.0000  SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4
+--------------------------------  ------------  -------  ------------  -----------  ------  ------------------------------------
+Total                                                    6402871.2049  539350.5325  0.0000
+
+1
+check_design
+ 
+****************************************
+check_design summary:
+Version:     U-2022.12
+Date:        Wed Dec  3 16:29:02 2025
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Nets                                                               72
+    Unloaded nets (LINT-2)                                         38
+    Undriven nets (LINT-3)                                         34
+--------------------------------------------------------------------------------
+
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_34' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_33' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_32' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_31' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_30' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_29' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_28' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_27' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_26' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_25' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_24' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_23' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_22' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_21' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_20' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_19' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_18' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_17' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_16' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_15' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_14' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_13' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_12' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_11' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_10' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_9' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_8' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_7' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_6' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_5' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_4' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_3' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_2' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_1' driven by pin ' (no pin) ' has no loads. (LINT-2)
+Warning: In design 'core', net 'n99' driven by pin 'U54/**logic_0**' has no loads. (LINT-2)
+Warning: In design 'core', net 'n98' driven by pin 'U53/**logic_0**' has no loads. (LINT-2)
+Warning: In design 'core', net 'n96' driven by pin 'U52/**logic_0**' has no loads. (LINT-2)
+Warning: In design 'core', net 'n46' driven by pin 'U1/**logic_0**' has no loads. (LINT-2)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_34' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_33' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_32' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_31' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_30' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_29' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_28' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_27' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_26' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_25' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_24' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_23' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_22' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_21' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_20' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_19' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_18' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_17' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_16' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_15' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_14' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_13' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_12' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_11' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_10' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_9' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_8' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_7' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_6' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_5' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_4' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_3' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_2' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'core', net 'SYNOPSYS_UNCONNECTED_1' has no drivers.  Logic 0 assumed. (LINT-3)
+1
+exit
+
+Memory usage for this session 1838 Mbytes.
+Memory usage for this session including child processes 1838 Mbytes.
+CPU usage for this session 17836 seconds ( 4.95 hours ).
+Elapsed time for this session 19176 seconds ( 5.33 hours ).
+
+Thank you...

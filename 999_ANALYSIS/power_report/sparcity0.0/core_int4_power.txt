@@ -1,0 +1,313 @@
+****************************************
+Report : Time Based Power
+	-hierarchy
+	-levels 3
+	-verbose
+Design : core
+Version: U-2022.12
+Date   : Mon Feb 23 14:36:47 2026
+****************************************
+
+Sampling Interval: 0.001 ns
+
+Library(s) Used:
+
+    slow (File: /home/raid7_2/course/cvsd/CBDK_IC_Contest/orig_lib/aci/sc-x/synopsys/slow.db)
+
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+<no wire load model is set>
+
+Power-specific unit information :
+    Voltage Units = 1 V
+    Capacitance Units = 1 pf
+    Time Units = 1 ns
+    Dynamic Power Units = 1 W
+    Leakage Power Units = 1 W
+
+
+
+                                      Int      Switch   Leak     Total
+Hierarchy                             Power    Power    Power    Power    %
+----------------------------------------------------------------------------------
+core                                     0.326 7.12e-02 6.61e-03    0.404 100.0
+  u_ppu (ppu_VS_int464_VL16_AD16_GLOBAL_MAX64_LUT_SIZE512)
+                                      2.12e-02 4.41e-03 6.80e-04 2.63e-02   6.5
+    u_truncate (truncate_VL16)        6.41e-05 2.73e-05 3.58e-06 9.49e-05   0.0
+    u_bias (bias_VL16)                2.29e-03 2.57e-04 3.47e-05 2.58e-03   0.6
+    u_reciprocal (reciprocal_LUT_SIZE512)
+                                      2.67e-05 1.82e-05 4.19e-06 4.90e-05   0.0
+      reciprocal_lut_inst (reciprocal_lut)
+                                      1.04e-05 8.83e-06 3.20e-06 2.24e-05   0.0
+    u_vectormax (vectormax_VS_int464_VL16_AD16)
+                                      1.20e-03 1.30e-04 1.93e-05 1.35e-03   0.3
+    u_scale (scale_VL16_AD16)         7.85e-03 1.74e-03 3.54e-04 9.95e-03   2.5
+    u_quantize (quantize_VS_int464_GLOBAL_MAX64)
+                                      8.24e-03 1.74e-03 2.48e-04 1.02e-02   2.5
+  u_buffer (buffer_N128_VS_int464_VL16)
+                                         0.140 1.46e-02 2.08e-03    0.157  38.9
+    u_quantize_buffer (quantize_buffer_VS_int464_VL16)
+                                      4.74e-02 6.19e-03 6.82e-04 5.43e-02  13.4
+    u_softmax_buffer (softmax_buffer_N128_VL16)
+                                      9.29e-02 8.36e-03 1.40e-03    0.103  25.4
+  u_mac (mac_VS_int464_VS_int832_VL16_WIDTH_int44_WIDTH_int88)
+                                         0.107 2.72e-02 2.78e-03    0.137  34.0
+  u_acc (acc_K256_VS_int464_VL16_AD16)
+                                      2.53e-02 4.92e-03 2.81e-04 3.05e-02   7.6
+  u_softmax (softmax_N128_VL16)       2.49e-02 7.19e-03 7.57e-04 3.28e-02   8.1
+    softmax_core_inst (softmax_core_N128_VL16)
+                                      2.48e-02 7.15e-03 7.52e-04 3.27e-02   8.1
+      GEN_EXP2_LUT_7__softmax_exp2_lut_inst (softmax_exp2_lut_24)
+                                      3.59e-05 3.37e-05 2.50e-06 7.21e-05   0.0
+      GEN_EXP2_LUT_9__softmax_exp2_lut_inst (softmax_exp2_lut_22)
+                                      3.83e-05 3.44e-05 2.66e-06 7.54e-05   0.0
+      PHASE2_GEN_EXP2_LUT_10__softmax_exp2_lut_inst (softmax_exp2_lut_5)
+                                      6.69e-05 3.03e-05 2.86e-06 1.00e-04   0.0
+      PHASE2_GEN_EXP2_LUT_1__softmax_exp2_lut_inst (softmax_exp2_lut_14)
+                                      6.83e-05 3.11e-05 2.90e-06 1.02e-04   0.0
+      GEN_EXP2_LUT_10__softmax_exp2_lut_inst (softmax_exp2_lut_21)
+                                      3.90e-05 3.64e-05 2.69e-06 7.81e-05   0.0
+      GEN_EXP2_LUT_0__softmax_exp2_lut_inst (softmax_exp2_lut_31)
+                                      4.00e-05 3.73e-05 2.78e-06 8.01e-05   0.0
+      PHASE2_GEN_EXP2_LUT_12__softmax_exp2_lut_inst (softmax_exp2_lut_3)
+                                      6.48e-05 2.81e-05 2.73e-06 9.57e-05   0.0
+      PHASE2_GEN_EXP2_LUT_3__softmax_exp2_lut_inst (softmax_exp2_lut_12)
+                                      6.73e-05 3.06e-05 2.82e-06 1.01e-04   0.0
+      GEN_EXP2_LUT_12__softmax_exp2_lut_inst (softmax_exp2_lut_19)
+                                      3.83e-05 3.37e-05 2.77e-06 7.47e-05   0.0
+      GEN_EXP2_LUT_2__softmax_exp2_lut_inst (softmax_exp2_lut_29)
+                                      3.55e-05 3.25e-05 2.61e-06 7.06e-05   0.0
+      PHASE2_GEN_EXP2_LUT_14__softmax_exp2_lut_inst (softmax_exp2_lut_1)
+                                      6.79e-05 3.01e-05 2.90e-06 1.01e-04   0.0
+      PHASE2_GEN_EXP2_LUT_5__softmax_exp2_lut_inst (softmax_exp2_lut_10)
+                                      6.92e-05 3.21e-05 2.87e-06 1.04e-04   0.0
+      GEN_EXP2_LUT_14__softmax_exp2_lut_inst (softmax_exp2_lut_17)
+                                      3.74e-05 3.38e-05 2.66e-06 7.39e-05   0.0
+      GEN_EXP2_LUT_4__softmax_exp2_lut_inst (softmax_exp2_lut_27)
+                                      3.67e-05 3.37e-05 2.63e-06 7.30e-05   0.0
+      PHASE2_GEN_EXP2_LUT_7__softmax_exp2_lut_inst (softmax_exp2_lut_8)
+                                      6.98e-05 3.23e-05 2.83e-06 1.05e-04   0.0
+      GEN_EXP2_LUT_6__softmax_exp2_lut_inst (softmax_exp2_lut_25)
+                                      3.66e-05 3.41e-05 2.56e-06 7.33e-05   0.0
+      PHASE2_GEN_EXP2_LUT_9__softmax_exp2_lut_inst (softmax_exp2_lut_6)
+                                      6.75e-05 3.00e-05 2.83e-06 1.00e-04   0.0
+      GEN_EXP2_LUT_8__softmax_exp2_lut_inst (softmax_exp2_lut_23)
+                                      4.02e-05 3.62e-05 2.77e-06 7.91e-05   0.0
+      PHASE2_GEN_EXP2_LUT_0__softmax_exp2_lut_inst (softmax_exp2_lut_15)
+                                      6.69e-05 3.01e-05 2.82e-06 9.98e-05   0.0
+      PHASE2_GEN_EXP2_LUT_11__softmax_exp2_lut_inst (softmax_exp2_lut_4)
+                                      6.59e-05 2.91e-05 2.83e-06 9.78e-05   0.0
+      PHASE2_GEN_EXP2_LUT_2__softmax_exp2_lut_inst (softmax_exp2_lut_13)
+                                      7.17e-05 3.39e-05 2.76e-06 1.08e-04   0.0
+      GEN_EXP2_LUT_11__softmax_exp2_lut_inst (softmax_exp2_lut_20)
+                                      3.72e-05 3.32e-05 2.65e-06 7.31e-05   0.0
+      GEN_EXP2_LUT_1__softmax_exp2_lut_inst (softmax_exp2_lut_30)
+                                      3.86e-05 3.53e-05 2.72e-06 7.66e-05   0.0
+      PHASE2_GEN_EXP2_LUT_13__softmax_exp2_lut_inst (softmax_exp2_lut_2)
+                                      6.65e-05 2.92e-05 2.85e-06 9.85e-05   0.0
+      PHASE2_GEN_EXP2_LUT_4__softmax_exp2_lut_inst (softmax_exp2_lut_11)
+                                      6.66e-05 2.98e-05 2.77e-06 9.92e-05   0.0
+      GEN_EXP2_LUT_13__softmax_exp2_lut_inst (softmax_exp2_lut_18)
+                                      3.71e-05 3.50e-05 2.69e-06 7.48e-05   0.0
+      GEN_EXP2_LUT_3__softmax_exp2_lut_inst (softmax_exp2_lut_28)
+                                      3.67e-05 3.41e-05 2.57e-06 7.33e-05   0.0
+      PHASE2_GEN_EXP2_LUT_15__softmax_exp2_lut_inst (softmax_exp2_lut_0)
+                                      6.42e-05 2.76e-05 2.80e-06 9.46e-05   0.0
+      PHASE2_GEN_EXP2_LUT_6__softmax_exp2_lut_inst (softmax_exp2_lut_9)
+                                      6.55e-05 2.88e-05 2.75e-06 9.70e-05   0.0
+      GEN_EXP2_LUT_15__softmax_exp2_lut_inst (softmax_exp2_lut_16)
+                                      3.72e-05 3.36e-05 2.62e-06 7.34e-05   0.0
+      GEN_EXP2_LUT_5__softmax_exp2_lut_inst (softmax_exp2_lut_26)
+                                      3.84e-05 3.40e-05 2.72e-06 7.52e-05   0.0
+      PHASE2_GEN_EXP2_LUT_8__softmax_exp2_lut_inst (softmax_exp2_lut_7)
+                                      6.45e-05 2.84e-05 2.81e-06 9.57e-05   0.0
+    softmax_reciprocal_inst (softmax_reciprocal_LUT_SIZE512)
+                                      4.34e-05 5.67e-06 4.12e-06 5.32e-05   0.0
+      softmax_reciprocal_lut_inst (softmax_reciprocal_lut)
+                                      3.80e-05 3.51e-06 2.82e-06 4.43e-05   0.0
+
+
+                                      Peak     Peak            Glitch   X-tran
+Hierarchy                             Power    Time            Power    Power
+--------------------------------------------------------------------------------
+core                                    16.479 19689.062-19689.063
+                                                                  0.000 1.31e-04
+  u_ppu (ppu_VS_int464_VL16_AD16_GLOBAL_MAX64_LUT_SIZE512)
+                                         1.378 10126.537-10126.538
+                                                                  0.000    0.000
+    u_truncate (truncate_VL16)        4.08e-03 13337.898-13337.899
+                                                                  0.000    0.000
+    u_bias (bias_VL16)                   0.278 19232.804-19232.805
+                                                                  0.000    0.000
+    u_reciprocal (reciprocal_LUT_SIZE512)
+                                      4.21e-03 3431.212-3431.213
+                                                                  0.000    0.000
+      reciprocal_lut_inst (reciprocal_lut)
+                                      4.21e-03 3431.212-3431.213
+                                                                  0.000    0.000
+    u_vectormax (vectormax_VS_int464_VL16_AD16)
+                                         0.237 20957.818-20957.819
+                                                                  0.000    0.000
+    u_scale (scale_VL16_AD16)            0.470 4526.536-4526.537
+                                                                  0.000    0.000
+    u_quantize (quantize_VS_int464_GLOBAL_MAX64)
+                                         0.919 26207.787-26207.788
+                                                                  0.000    0.000
+  u_buffer (buffer_N128_VS_int464_VL16)
+                                         9.974  17.115-17.116     0.000 3.77e-07
+    u_quantize_buffer (quantize_buffer_VS_int464_VL16)
+                                         4.928  14.086-14.087     0.000    0.000
+    u_softmax_buffer (softmax_buffer_N128_VL16)
+                                         8.209 451.565-451.566    0.000 3.77e-07
+  u_mac (mac_VS_int464_VS_int832_VL16_WIDTH_int44_WIDTH_int88)
+                                         4.070 6285.851-6285.852
+                                                                  0.000 1.31e-04
+  u_acc (acc_K256_VS_int464_VL16_AD16)
+                                         1.638 10920.308-10920.309
+                                                                  0.000    0.000
+  u_softmax (softmax_N128_VL16)          1.704 10057.818-10057.819
+                                                                  0.000    0.000
+    softmax_core_inst (softmax_core_N128_VL16)
+                                         1.702 10057.818-10057.819
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_7__softmax_exp2_lut_inst (softmax_exp2_lut_24)
+                                      1.15e-02 9275.974-9275.975
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_9__softmax_exp2_lut_inst (softmax_exp2_lut_22)
+                                      1.58e-02 24112.943-24112.944
+                                                                  0.000    0.000
+      PHASE2_GEN_EXP2_LUT_10__softmax_exp2_lut_inst (softmax_exp2_lut_5)
+                                      1.26e-02 20057.821-20057.822
+                                                                  0.000    0.000
+      PHASE2_GEN_EXP2_LUT_1__softmax_exp2_lut_inst (softmax_exp2_lut_14)
+                                      1.25e-02 6682.815-6682.816
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_10__softmax_exp2_lut_inst (softmax_exp2_lut_21)
+                                      2.74e-03 10057.566-10057.567
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_0__softmax_exp2_lut_inst (softmax_exp2_lut_31)
+                                      3.56e-03 13275.337-13275.338
+                                                                  0.000    0.000
+      PHASE2_GEN_EXP2_LUT_12__softmax_exp2_lut_inst (softmax_exp2_lut_3)
+                                      1.27e-02 22939.074-22939.075
+                                                                  0.000    0.000
+      PHASE2_GEN_EXP2_LUT_3__softmax_exp2_lut_inst (softmax_exp2_lut_12)
+                                      1.31e-02 7039.074-7039.075
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_12__softmax_exp2_lut_inst (softmax_exp2_lut_19)
+                                      2.61e-03 21338.507-21338.508
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_2__softmax_exp2_lut_inst (softmax_exp2_lut_29)
+                                      1.41e-02 926.046-926.047    0.000    0.000
+      PHASE2_GEN_EXP2_LUT_14__softmax_exp2_lut_inst (softmax_exp2_lut_1)
+                                      1.29e-02 6807.792-6807.793
+                                                                  0.000    0.000
+      PHASE2_GEN_EXP2_LUT_5__softmax_exp2_lut_inst (softmax_exp2_lut_10)
+                                      1.73e-02 25975.472-25975.473
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_14__softmax_exp2_lut_inst (softmax_exp2_lut_17)
+                                      1.11e-02 18513.335-18513.336
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_4__softmax_exp2_lut_inst (softmax_exp2_lut_27)
+                                      4.11e-03 25288.561-25288.562
+                                                                  0.000    0.000
+      PHASE2_GEN_EXP2_LUT_7__softmax_exp2_lut_inst (softmax_exp2_lut_8)
+                                      1.27e-02 19814.036-19814.037
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_6__softmax_exp2_lut_inst (softmax_exp2_lut_25)
+                                      3.12e-03 16544.795-16544.796
+                                                                  0.000    0.000
+      PHASE2_GEN_EXP2_LUT_9__softmax_exp2_lut_inst (softmax_exp2_lut_6)
+                                      1.24e-02 7389.073-7389.074
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_8__softmax_exp2_lut_inst (softmax_exp2_lut_23)
+                                      1.31e-02 19663.088-19663.089
+                                                                  0.000    0.000
+      PHASE2_GEN_EXP2_LUT_0__softmax_exp2_lut_inst (softmax_exp2_lut_15)
+                                      2.78e-02 7375.471-7375.472
+                                                                  0.000    0.000
+      PHASE2_GEN_EXP2_LUT_11__softmax_exp2_lut_inst (softmax_exp2_lut_4)
+                                      1.18e-02 13550.369-13550.370
+                                                                  0.000    0.000
+      PHASE2_GEN_EXP2_LUT_2__softmax_exp2_lut_inst (softmax_exp2_lut_13)
+                                      1.04e-02 7201.566-7201.567
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_11__softmax_exp2_lut_inst (softmax_exp2_lut_20)
+                                      2.12e-02 7281.017-7281.018
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_1__softmax_exp2_lut_inst (softmax_exp2_lut_30)
+                                      9.15e-03 25332.184-25332.185
+                                                                  0.000    0.000
+      PHASE2_GEN_EXP2_LUT_13__softmax_exp2_lut_inst (softmax_exp2_lut_2)
+                                      1.28e-02 3720.287-3720.288
+                                                                  0.000    0.000
+      PHASE2_GEN_EXP2_LUT_4__softmax_exp2_lut_inst (softmax_exp2_lut_11)
+                                      1.29e-02 22757.784-22757.785
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_13__softmax_exp2_lut_inst (softmax_exp2_lut_18)
+                                      3.14e-03 6475.332-6475.333
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_3__softmax_exp2_lut_inst (softmax_exp2_lut_28)
+                                      5.70e-03 6882.815-6882.816
+                                                                  0.000    0.000
+      PHASE2_GEN_EXP2_LUT_15__softmax_exp2_lut_inst (softmax_exp2_lut_0)
+                                      9.51e-03   4.599-4.600      0.000    0.000
+      PHASE2_GEN_EXP2_LUT_6__softmax_exp2_lut_inst (softmax_exp2_lut_9)
+                                      1.30e-02 16770.316-16770.317
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_15__softmax_exp2_lut_inst (softmax_exp2_lut_16)
+                                      9.07e-03 23251.602-23251.603
+                                                                  0.000    0.000
+      GEN_EXP2_LUT_5__softmax_exp2_lut_inst (softmax_exp2_lut_26)
+                                      1.09e-02 14088.093-14088.094
+                                                                  0.000    0.000
+      PHASE2_GEN_EXP2_LUT_8__softmax_exp2_lut_inst (softmax_exp2_lut_7)
+                                      1.29e-02 16989.034-16989.035
+                                                                  0.000    0.000
+    softmax_reciprocal_inst (softmax_reciprocal_LUT_SIZE512)
+                                      1.11e-02 25801.538-25801.539
+                                                                  0.000    0.000
+      softmax_reciprocal_lut_inst (softmax_reciprocal_lut)
+                                      1.03e-02 25801.538-25801.539
+                                                                  0.000    0.000
+1
+****************************************
+Report : Time Based Power
+Design : core
+Version: U-2022.12
+Date   : Mon Feb 23 14:36:48 2026
+****************************************
+
+
+
+  Attributes
+  ----------
+      i  -  Including register clock pin internal power
+      u  -  User defined power group
+
+                        Internal  Switching  Leakage    Total
+Power Group             Power     Power      Power      Power   (     %)  Attrs
+--------------------------------------------------------------------------------
+clock_network              0.0000    0.0000    0.0000    0.0000 ( 0.00%)  i
+register                   0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+combinational              0.0856    0.0690 5.043e-03    0.1597 (39.50%)  
+sequential                 0.2408 2.183e-03 1.564e-03    0.2445 (60.50%)  
+memory                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+io_pad                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+black_box                  0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+
+  Net Switching Power  =    0.0712   (17.61%)
+  Cell Internal Power  =    0.3264   (80.75%)
+  Cell Leakage Power   = 6.607e-03   ( 1.63%)
+                         ---------
+Total Power            =    0.4042  (100.00%)
+
+X Transition Power     = 1.312e-04
+Glitching Power        =    0.0000
+
+Peak Power             =   16.4786
+Peak Time              = 19689.062
+
+1

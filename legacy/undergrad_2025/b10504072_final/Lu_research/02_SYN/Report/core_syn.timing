@@ -1,0 +1,409 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : core
+Version: U-2022.12
+Date   : Wed Dec  3 16:27:24 2025
+****************************************
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: B_vec[87] (input port clocked by i_clk)
+  Endpoint: acc_int8/Collector_reg[10][0][23]
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  input external delay                                   10.00      10.50 r
+  B_vec[87] (in)                                          0.00      10.50 r
+  MM_int8/B_vec[87] (MM_mac)                              0.00      10.50 r
+  MM_int8/U87259/Y (BUFX8)                                0.09      10.59 r
+  MM_int8/U22673/Y (INVX3)                                0.14      10.73 f
+  MM_int8/U35528/Y (NOR2X4)                               0.16      10.90 r
+  MM_int8/U2738/CO (ADDFHX2)                              0.43      11.32 r
+  MM_int8/U70471/CO (ADDFHX4)                             0.33      11.65 r
+  MM_int8/U2357/CO (ADDFHX2)                              0.41      12.05 r
+  MM_int8/U70475/S (CMPR22X4)                             0.14      12.19 r
+  MM_int8/U70485/S (ADDFHX4)                              0.31      12.50 f
+  MM_int8/U70502/CO (ADDFHX4)                             0.32      12.82 f
+  MM_int8/U70498/S (ADDFHX4)                              0.30      13.12 r
+  MM_int8/U70511/S (ADDFHX4)                              0.31      13.43 f
+  MM_int8/U70524/S (ADDFHX4)                              0.31      13.74 f
+  MM_int8/U70538/CO (ADDFHX4)                             0.26      14.00 f
+  MM_int8/U70531/CO (ADDFHX4)                             0.28      14.28 f
+  MM_int8/U1683/Y (OAI21X1)                               0.34      14.62 r
+  MM_int8/U10301/Y (NAND2X4)                              0.36      14.98 f
+  MM_int8/U75013/Y (XNOR2X1)                              0.47      15.45 r
+  MM_int8/U18334/Y (OAI22X2)                              0.23      15.68 f
+  MM_int8/U1260/CO (ADDFX2)                               0.39      16.07 f
+  MM_int8/U1171/S (ADDFHX2)                               0.33      16.40 f
+  MM_int8/U1103/CO (ADDFHX2)                              0.33      16.73 f
+  MM_int8/U13206/Y (NAND2X1)                              0.29      17.03 r
+  MM_int8/U13188/Y (CLKINVX1)                             0.20      17.22 f
+  MM_int8/U77020/Y (AOI21X1)                              0.28      17.50 r
+  MM_int8/U77021/Y (OAI21X2)                              0.20      17.71 f
+  MM_int8/U8429/Y (AOI21X2)                               0.20      17.91 r
+  MM_int8/U8684/Y (OAI21X2)                               0.14      18.05 f
+  MM_int8/U77105/Y (AOI21X4)                              0.14      18.19 r
+  MM_int8/U45077/Y (XNOR2X4)                              0.14      18.34 r
+  MM_int8/U45076/Y (AOI21X4)                              0.15      18.49 f
+  MM_int8/U18082/Y (INVX12)                               0.19      18.68 r
+  MM_int8/U77111/Y (OAI21X1)                              0.15      18.83 f
+  MM_int8/Collector_w_1D[3983] (MM_mac)                   0.00      18.83 f
+  acc_int8/Collector_w_1D[3983] (ACC_M64_K128_N64)        0.00      18.83 f
+  acc_int8/U7054/Y (AO22X2)                               0.42      19.25 f
+  acc_int8/U579/Y (NOR3X4)                                0.21      19.45 r
+  acc_int8/U4540/Y (NAND4X8)                              0.31      19.76 f
+  acc_int8/U7504/Y (AO22X1)                               0.41      20.17 f
+  acc_int8/Collector_reg[10][0][23]/D (DFFRX1)            0.00      20.17 f
+  data arrival time                                                 20.17
+
+  clock i_clk (rise edge)                                20.00      20.00
+  clock network delay (ideal)                             0.50      20.50
+  clock uncertainty                                      -0.10      20.40
+  acc_int8/Collector_reg[10][0][23]/CK (DFFRX1)           0.00      20.40 r
+  library setup time                                     -0.23      20.17
+  data required time                                                20.17
+  --------------------------------------------------------------------------
+  data required time                                                20.17
+  data arrival time                                                -20.17
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: B_vec[87] (input port clocked by i_clk)
+  Endpoint: acc_int8/Collector_reg[10][6][23]
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  input external delay                                   10.00      10.50 r
+  B_vec[87] (in)                                          0.00      10.50 r
+  MM_int8/B_vec[87] (MM_mac)                              0.00      10.50 r
+  MM_int8/U87259/Y (BUFX8)                                0.09      10.59 r
+  MM_int8/U22673/Y (INVX3)                                0.14      10.73 f
+  MM_int8/U35528/Y (NOR2X4)                               0.16      10.90 r
+  MM_int8/U2738/CO (ADDFHX2)                              0.43      11.32 r
+  MM_int8/U70471/CO (ADDFHX4)                             0.33      11.65 r
+  MM_int8/U2357/CO (ADDFHX2)                              0.41      12.05 r
+  MM_int8/U70475/S (CMPR22X4)                             0.14      12.19 r
+  MM_int8/U70485/S (ADDFHX4)                              0.31      12.50 f
+  MM_int8/U70502/CO (ADDFHX4)                             0.32      12.82 f
+  MM_int8/U70498/S (ADDFHX4)                              0.30      13.12 r
+  MM_int8/U70511/S (ADDFHX4)                              0.31      13.43 f
+  MM_int8/U70524/S (ADDFHX4)                              0.31      13.74 f
+  MM_int8/U70538/CO (ADDFHX4)                             0.26      14.00 f
+  MM_int8/U70531/CO (ADDFHX4)                             0.28      14.28 f
+  MM_int8/U1683/Y (OAI21X1)                               0.34      14.62 r
+  MM_int8/U10301/Y (NAND2X4)                              0.36      14.98 f
+  MM_int8/U75013/Y (XNOR2X1)                              0.47      15.45 r
+  MM_int8/U18334/Y (OAI22X2)                              0.23      15.68 f
+  MM_int8/U1260/CO (ADDFX2)                               0.39      16.07 f
+  MM_int8/U1171/S (ADDFHX2)                               0.33      16.40 f
+  MM_int8/U1103/CO (ADDFHX2)                              0.33      16.73 f
+  MM_int8/U13206/Y (NAND2X1)                              0.29      17.03 r
+  MM_int8/U13188/Y (CLKINVX1)                             0.20      17.22 f
+  MM_int8/U77020/Y (AOI21X1)                              0.28      17.50 r
+  MM_int8/U77021/Y (OAI21X2)                              0.20      17.71 f
+  MM_int8/U8429/Y (AOI21X2)                               0.20      17.91 r
+  MM_int8/U8684/Y (OAI21X2)                               0.14      18.05 f
+  MM_int8/U77105/Y (AOI21X4)                              0.14      18.19 r
+  MM_int8/U45077/Y (XNOR2X4)                              0.14      18.34 r
+  MM_int8/U45076/Y (AOI21X4)                              0.15      18.49 f
+  MM_int8/U18082/Y (INVX12)                               0.19      18.68 r
+  MM_int8/U77111/Y (OAI21X1)                              0.15      18.83 f
+  MM_int8/Collector_w_1D[3983] (MM_mac)                   0.00      18.83 f
+  acc_int8/Collector_w_1D[3983] (ACC_M64_K128_N64)        0.00      18.83 f
+  acc_int8/U7054/Y (AO22X2)                               0.42      19.25 f
+  acc_int8/U579/Y (NOR3X4)                                0.21      19.45 r
+  acc_int8/U4540/Y (NAND4X8)                              0.31      19.76 f
+  acc_int8/U7502/Y (AO22X1)                               0.41      20.17 f
+  acc_int8/Collector_reg[10][6][23]/D (DFFRX1)            0.00      20.17 f
+  data arrival time                                                 20.17
+
+  clock i_clk (rise edge)                                20.00      20.00
+  clock network delay (ideal)                             0.50      20.50
+  clock uncertainty                                      -0.10      20.40
+  acc_int8/Collector_reg[10][6][23]/CK (DFFRX1)           0.00      20.40 r
+  library setup time                                     -0.23      20.17
+  data required time                                                20.17
+  --------------------------------------------------------------------------
+  data required time                                                20.17
+  data arrival time                                                -20.17
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: softmax_int8/sum_exp_r_reg[14]
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: softmax_int8/o_2D_r_reg[9][5]
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  softmax_int8/sum_exp_r_reg[14]/CK (DFFRX4)              0.00       0.50 r
+  softmax_int8/sum_exp_r_reg[14]/Q (DFFRX4)               0.54       1.04 f
+  softmax_int8/U40035/Y (NOR2X8)                          0.11       1.15 r
+  softmax_int8/U32224/Y (NAND2X6)                         0.08       1.22 f
+  softmax_int8/U34017/Y (NOR2X8)                          0.16       1.38 r
+  softmax_int8/U10232/Y (INVX4)                           0.10       1.48 f
+  softmax_int8/U32936/Y (NOR2X8)                          0.13       1.61 r
+  softmax_int8/U10167/Y (BUFX12)                          0.17       1.78 r
+  softmax_int8/U10154/Y (XNOR2X2)                         0.22       2.00 f
+  softmax_int8/U33193/Y (OAI22X4)                         0.65       2.65 r
+  softmax_int8/U35479/Y (BUFX16)                          0.37       3.02 r
+  softmax_int8/U62560/S (ADDFX2)                          0.66       3.68 f
+  softmax_int8/U6602/Y (CLKXOR2X2)                        0.34       4.02 f
+  softmax_int8/U31462/S (ADDFHX2)                         0.33       4.35 r
+  softmax_int8/U31090/CO (ADDHX2)                         0.18       4.53 r
+  softmax_int8/U5626/Y (INVX3)                            0.23       4.76 f
+  softmax_int8/U99243/Y (OAI22XL)                         0.75       5.51 r
+  softmax_int8/U29970/S (ADDFHX2)                         0.53       6.04 f
+  softmax_int8/U29642/CO (ADDFHX2)                        0.30       6.35 f
+  softmax_int8/U99295/CO (ADDFHX4)                        0.28       6.63 f
+  softmax_int8/U99319/S (ADDFHX4)                         0.26       6.89 r
+  softmax_int8/U99327/S (ADDFHX4)                         0.32       7.21 r
+  softmax_int8/U99297/Y (NOR2X8)                          0.10       7.31 f
+  softmax_int8/U99310/Y (NOR2X8)                          0.11       7.42 r
+  softmax_int8/U99311/Y (NAND2X4)                         0.09       7.51 f
+  softmax_int8/U43674/Y (NOR2X6)                          0.13       7.64 r
+  softmax_int8/U41871/Y (CLKINVX1)                        0.22       7.86 f
+  softmax_int8/U29081/Y (OR2X4)                           0.24       8.10 f
+  softmax_int8/U28822/Y (NAND3X4)                         0.12       8.22 r
+  softmax_int8/U17500/Y (BUFX12)                          0.20       8.41 r
+  softmax_int8/U99392/Y (XNOR2X4)                         0.17       8.58 f
+  softmax_int8/U3250/Y (OAI22X2)                          0.29       8.87 r
+  softmax_int8/U99394/Y (NAND2X2)                         0.21       9.08 f
+  softmax_int8/U99395/Y (NAND2X2)                         0.15       9.23 r
+  softmax_int8/U99397/Y (XNOR2X2)                         0.23       9.46 r
+  softmax_int8/U63821/Y (INVX3)                           0.12       9.59 f
+  softmax_int8/U99414/Y (XNOR2X4)                         0.13       9.72 r
+  softmax_int8/U99415/Y (XOR2X4)                          0.16       9.88 r
+  softmax_int8/U99416/Y (BUFX12)                          0.28      10.16 r
+  softmax_int8/U99417/Y (NAND2X4)                         0.10      10.26 f
+  softmax_int8/U99418/Y (BUFX8)                           0.24      10.50 f
+  softmax_int8/U139790/Y (OAI22X1)                        0.26      10.76 r
+  softmax_int8/U12857/CO (ADDHXL)                         0.36      11.12 r
+  softmax_int8/U139823/S (ADDFX1)                         0.48      11.60 r
+  softmax_int8/DP_OP_2299J2_150_9514/U493/ICO (CMPR42X1)
+                                                          0.31      11.91 r
+  softmax_int8/DP_OP_2299J2_150_9514/U490/S (CMPR42X1)
+                                                          0.92      12.84 r
+  softmax_int8/U33202/Y (NOR2BX4)                         0.15      12.99 f
+  softmax_int8/U99490/Y (OAI21XL)                         0.45      13.44 r
+  softmax_int8/U99491/Y (AOI21X1)                         0.20      13.64 f
+  softmax_int8/U21508/Y (OR2X2)                           0.27      13.91 f
+  softmax_int8/U16259/Y (NAND2X2)                         0.11      14.02 r
+  softmax_int8/U1158/Y (AOI21X2)                          0.14      14.16 f
+  softmax_int8/U33192/Y (OAI21X4)                         0.20      14.36 r
+  softmax_int8/U21214/Y (INVX2)                           0.11      14.47 f
+  softmax_int8/U99539/Y (OAI21X2)                         0.18      14.65 r
+  softmax_int8/U33200/Y (CLKXOR2X2)                       0.38      15.02 f
+  softmax_int8/U21098/Y (INVX12)                          0.17      15.19 r
+  softmax_int8/U165795/Y (XNOR2X1)                        0.22      15.42 f
+  softmax_int8/U36704/Y (OAI22XL)                         0.56      15.97 r
+  softmax_int8/U165817/CO (ADDHXL)                        0.38      16.35 r
+  softmax_int8/U165821/CO (ADDFX2)                        0.55      16.90 r
+  softmax_int8/U165826/CO (ADDFX2)                        0.29      17.19 r
+  softmax_int8/DP_OP_2300J2_151_6064/U235/S (CMPR42X1)
+                                                          0.45      17.63 f
+  softmax_int8/U165834/Y (NAND2XL)                        0.33      17.96 r
+  softmax_int8/U165835/Y (OAI21X2)                        0.21      18.17 f
+  softmax_int8/U165839/Y (AOI21X2)                        0.32      18.49 r
+  softmax_int8/U33198/Y (OAI21X4)                         0.18      18.67 f
+  softmax_int8/U63170/Y (AO21X4)                          0.25      18.92 f
+  softmax_int8/U40892/Y (AOI21X2)                         0.26      19.18 r
+  softmax_int8/U41879/Y (OAI21X2)                         0.15      19.33 f
+  softmax_int8/U51983/Y (XNOR2X4)                         0.17      19.50 r
+  softmax_int8/U39243/Y (NOR2X6)                          0.12      19.63 f
+  softmax_int8/U43677/Y (NOR2X8)                          0.18      19.81 r
+  softmax_int8/U165877/Y (AOI211X1)                       0.15      19.96 f
+  softmax_int8/U60908/Y (OAI21X1)                         0.22      20.18 r
+  softmax_int8/o_2D_r_reg[9][5]/D (DFFRX4)                0.00      20.18 r
+  data arrival time                                                 20.18
+
+  clock i_clk (rise edge)                                20.00      20.00
+  clock network delay (ideal)                             0.50      20.50
+  clock uncertainty                                      -0.10      20.40
+  softmax_int8/o_2D_r_reg[9][5]/CK (DFFRX4)               0.00      20.40 r
+  library setup time                                     -0.22      20.18
+  data required time                                                20.18
+  --------------------------------------------------------------------------
+  data required time                                                20.18
+  data arrival time                                                -20.18
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: B_vec[87] (input port clocked by i_clk)
+  Endpoint: acc_int8/Collector_reg[10][12][23]
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  input external delay                                   10.00      10.50 r
+  B_vec[87] (in)                                          0.00      10.50 r
+  MM_int8/B_vec[87] (MM_mac)                              0.00      10.50 r
+  MM_int8/U87259/Y (BUFX8)                                0.09      10.59 r
+  MM_int8/U22673/Y (INVX3)                                0.14      10.73 f
+  MM_int8/U35528/Y (NOR2X4)                               0.16      10.90 r
+  MM_int8/U2738/CO (ADDFHX2)                              0.43      11.32 r
+  MM_int8/U70471/CO (ADDFHX4)                             0.33      11.65 r
+  MM_int8/U2357/CO (ADDFHX2)                              0.41      12.05 r
+  MM_int8/U70475/S (CMPR22X4)                             0.14      12.19 r
+  MM_int8/U70485/S (ADDFHX4)                              0.31      12.50 f
+  MM_int8/U70502/CO (ADDFHX4)                             0.32      12.82 f
+  MM_int8/U70498/S (ADDFHX4)                              0.30      13.12 r
+  MM_int8/U70511/S (ADDFHX4)                              0.31      13.43 f
+  MM_int8/U70524/S (ADDFHX4)                              0.31      13.74 f
+  MM_int8/U70538/CO (ADDFHX4)                             0.26      14.00 f
+  MM_int8/U70531/CO (ADDFHX4)                             0.28      14.28 f
+  MM_int8/U1683/Y (OAI21X1)                               0.34      14.62 r
+  MM_int8/U10301/Y (NAND2X4)                              0.36      14.98 f
+  MM_int8/U75013/Y (XNOR2X1)                              0.47      15.45 r
+  MM_int8/U18334/Y (OAI22X2)                              0.23      15.68 f
+  MM_int8/U1260/CO (ADDFX2)                               0.39      16.07 f
+  MM_int8/U1171/S (ADDFHX2)                               0.33      16.40 f
+  MM_int8/U1103/CO (ADDFHX2)                              0.33      16.73 f
+  MM_int8/U13206/Y (NAND2X1)                              0.29      17.03 r
+  MM_int8/U13188/Y (CLKINVX1)                             0.20      17.22 f
+  MM_int8/U77020/Y (AOI21X1)                              0.28      17.50 r
+  MM_int8/U77021/Y (OAI21X2)                              0.20      17.71 f
+  MM_int8/U8429/Y (AOI21X2)                               0.20      17.91 r
+  MM_int8/U8684/Y (OAI21X2)                               0.14      18.05 f
+  MM_int8/U77105/Y (AOI21X4)                              0.14      18.19 r
+  MM_int8/U45077/Y (XNOR2X4)                              0.14      18.34 r
+  MM_int8/U45076/Y (AOI21X4)                              0.15      18.49 f
+  MM_int8/U18082/Y (INVX12)                               0.19      18.68 r
+  MM_int8/U77111/Y (OAI21X1)                              0.15      18.83 f
+  MM_int8/Collector_w_1D[3983] (MM_mac)                   0.00      18.83 f
+  acc_int8/Collector_w_1D[3983] (ACC_M64_K128_N64)        0.00      18.83 f
+  acc_int8/U7054/Y (AO22X2)                               0.42      19.25 f
+  acc_int8/U579/Y (NOR3X4)                                0.21      19.45 r
+  acc_int8/U4540/Y (NAND4X8)                              0.31      19.76 f
+  acc_int8/U7500/Y (AO22X1)                               0.41      20.17 f
+  acc_int8/Collector_reg[10][12][23]/D (DFFRX1)           0.00      20.17 f
+  data arrival time                                                 20.17
+
+  clock i_clk (rise edge)                                20.00      20.00
+  clock network delay (ideal)                             0.50      20.50
+  clock uncertainty                                      -0.10      20.40
+  acc_int8/Collector_reg[10][12][23]/CK (DFFRX1)          0.00      20.40 r
+  library setup time                                     -0.23      20.17
+  data required time                                                20.17
+  --------------------------------------------------------------------------
+  data required time                                                20.17
+  data arrival time                                                -20.17
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: B_vec[87] (input port clocked by i_clk)
+  Endpoint: acc_int8/Collector_reg[10][2][23]
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  input external delay                                   10.00      10.50 r
+  B_vec[87] (in)                                          0.00      10.50 r
+  MM_int8/B_vec[87] (MM_mac)                              0.00      10.50 r
+  MM_int8/U87259/Y (BUFX8)                                0.09      10.59 r
+  MM_int8/U22673/Y (INVX3)                                0.14      10.73 f
+  MM_int8/U35528/Y (NOR2X4)                               0.16      10.90 r
+  MM_int8/U2738/CO (ADDFHX2)                              0.43      11.32 r
+  MM_int8/U70471/CO (ADDFHX4)                             0.33      11.65 r
+  MM_int8/U2357/CO (ADDFHX2)                              0.41      12.05 r
+  MM_int8/U70475/S (CMPR22X4)                             0.14      12.19 r
+  MM_int8/U70485/S (ADDFHX4)                              0.31      12.50 f
+  MM_int8/U70502/CO (ADDFHX4)                             0.32      12.82 f
+  MM_int8/U70498/S (ADDFHX4)                              0.30      13.12 r
+  MM_int8/U70511/S (ADDFHX4)                              0.31      13.43 f
+  MM_int8/U70524/S (ADDFHX4)                              0.31      13.74 f
+  MM_int8/U70538/CO (ADDFHX4)                             0.26      14.00 f
+  MM_int8/U70531/CO (ADDFHX4)                             0.28      14.28 f
+  MM_int8/U1683/Y (OAI21X1)                               0.34      14.62 r
+  MM_int8/U10301/Y (NAND2X4)                              0.36      14.98 f
+  MM_int8/U75013/Y (XNOR2X1)                              0.47      15.45 r
+  MM_int8/U18334/Y (OAI22X2)                              0.23      15.68 f
+  MM_int8/U1260/CO (ADDFX2)                               0.39      16.07 f
+  MM_int8/U1171/S (ADDFHX2)                               0.33      16.40 f
+  MM_int8/U1103/CO (ADDFHX2)                              0.33      16.73 f
+  MM_int8/U13206/Y (NAND2X1)                              0.29      17.03 r
+  MM_int8/U13188/Y (CLKINVX1)                             0.20      17.22 f
+  MM_int8/U77020/Y (AOI21X1)                              0.28      17.50 r
+  MM_int8/U77021/Y (OAI21X2)                              0.20      17.71 f
+  MM_int8/U8429/Y (AOI21X2)                               0.20      17.91 r
+  MM_int8/U8684/Y (OAI21X2)                               0.14      18.05 f
+  MM_int8/U77105/Y (AOI21X4)                              0.14      18.19 r
+  MM_int8/U45077/Y (XNOR2X4)                              0.14      18.34 r
+  MM_int8/U45076/Y (AOI21X4)                              0.15      18.49 f
+  MM_int8/U18082/Y (INVX12)                               0.19      18.68 r
+  MM_int8/U77111/Y (OAI21X1)                              0.15      18.83 f
+  MM_int8/Collector_w_1D[3983] (MM_mac)                   0.00      18.83 f
+  acc_int8/Collector_w_1D[3983] (ACC_M64_K128_N64)        0.00      18.83 f
+  acc_int8/U7054/Y (AO22X2)                               0.42      19.25 f
+  acc_int8/U579/Y (NOR3X4)                                0.21      19.45 r
+  acc_int8/U4540/Y (NAND4X8)                              0.31      19.76 f
+  acc_int8/U7499/Y (AO22X1)                               0.41      20.17 f
+  acc_int8/Collector_reg[10][2][23]/D (DFFRX1)            0.00      20.17 f
+  data arrival time                                                 20.17
+
+  clock i_clk (rise edge)                                20.00      20.00
+  clock network delay (ideal)                             0.50      20.50
+  clock uncertainty                                      -0.10      20.40
+  acc_int8/Collector_reg[10][2][23]/CK (DFFRX1)           0.00      20.40 r
+  library setup time                                     -0.23      20.17
+  data required time                                                20.17
+  --------------------------------------------------------------------------
+  data required time                                                20.17
+  data arrival time                                                -20.17
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1

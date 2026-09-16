@@ -1,0 +1,672 @@
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+               Version R-2020.09-SP5 for linux64 - Apr 23, 2021 
+
+                    Copyright (c) 1988 - 2021 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+Initializing...
+# Setting environment
+sh mkdir -p Netlist
+sh mkdir -p Report
+set company {NTUGIEE}
+NTUGIEE
+set designer {Student}
+Student
+set search_path      ". /home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db  ../sram_256x8 ../sram_512x8 ../sram_4096x8 $search_path ../ ./"
+. /home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db  ../sram_256x8 ../sram_512x8 ../sram_4096x8 . /usr/cad/synopsys/synthesis/cur/libraries/syn /usr/cad/synopsys/synthesis/cur/dw/syn_ver /usr/cad/synopsys/synthesis/cur/dw/sim_ver ../ ./
+set target_library   "slow.db                                       sram_256x8_slow_syn.db                        sram_512x8_slow_syn.db                        sram_4096x8_slow_syn.db                      "
+slow.db                                       sram_256x8_slow_syn.db                        sram_512x8_slow_syn.db                        sram_4096x8_slow_syn.db                      
+set link_library     "* $target_library dw_foundation.sldb"
+* slow.db                                       sram_256x8_slow_syn.db                        sram_512x8_slow_syn.db                        sram_4096x8_slow_syn.db                       dw_foundation.sldb
+set symbol_library   "tsmc13.sdb generic.sdb"
+tsmc13.sdb generic.sdb
+set synthetic_library "dw_foundation.sldb"
+dw_foundation.sldb
+set default_schematic_options {-size infinite}
+-size infinite
+# Import Design
+set DESIGN "core"
+core
+set hdlin_translate_off_skip_text "TRUE"
+Information: Variable 'hdlin_translate_off_skip_text' is obsolete and is being ignored. (INFO-100)
+TRUE
+set edifout_netlist_only "TRUE"
+TRUE
+set verilogout_no_tri true
+true
+set hdlin_enable_presto_for_vhdl "TRUE"
+Information: Variable 'hdlin_enable_presto_for_vhdl' is obsolete and is being ignored. (INFO-100)
+Information: Variable 'hdlin_enable_presto_for_vhdl' is obsolete and is being ignored. (INFO-100)
+TRUE
+set sh_enable_line_editing true
+true
+set sh_line_editing_mode emacs
+emacs
+history keep 100
+100
+alias h history
+analyze -format sverilog "flist.sv"
+Running PRESTO HDLC
+Compiling source file ./flist.sv
+Opening include file ../01_RTL/core.v
+Presto compilation completed successfully.
+Warning: Can't read link_library file 'slow.db'. (UID-3)
+Loading db file '/home/b10504072/1141_hw3/sram_256x8/sram_256x8_slow_syn.db'
+Loading db file '/home/b10504072/1141_hw3/sram_512x8/sram_512x8_slow_syn.db'
+Loading db file '/home/b10504072/1141_hw3/sram_4096x8/sram_4096x8_slow_syn.db'
+Loading db file '/usr/cad/synopsys/synthesis/cur/libraries/syn/dw_foundation.sldb'
+1
+elaborate $DESIGN
+Loading db file '/usr/cad/synopsys/synthesis/cur/libraries/syn/gtech.db'
+Loading db file '/usr/cad/synopsys/synthesis/cur/libraries/syn/standard.sldb'
+  Loading link library 'sram_256x8'
+  Loading link library 'sram_512x8'
+  Loading link library 'sram_4096x8'
+  Loading link library 'gtech'
+Warning: Can't read link_library file 'slow.db'. (UID-3)
+Running PRESTO HDLC
+Warning:  ../01_RTL/core.v:139: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/core.v:202: signed to unsigned part selection occurs. (VER-318)
+Warning:  ../01_RTL/core.v:204: signed to unsigned part selection occurs. (VER-318)
+Warning:  ../01_RTL/core.v:208: signed to unsigned conversion occurs. (VER-318)
+Warning:  ../01_RTL/core.v:211: signed to unsigned part selection occurs. (VER-318)
+Warning:  ../01_RTL/core.v:321: unsigned to signed assignment occurs. (VER-318)
+Warning:  ../01_RTL/core.v:325: unsigned to signed assignment occurs. (VER-318)
+Warning:  ../01_RTL/core.v:326: unsigned to signed assignment occurs. (VER-318)
+Warning:  ../01_RTL/core.v:327: unsigned to signed assignment occurs. (VER-318)
+Warning:  ../01_RTL/core.v:328: unsigned to signed assignment occurs. (VER-318)
+Warning:  ../01_RTL/core.v:453: signed to unsigned assignment occurs. (VER-318)
+
+Statistics for case statements in always block at line 152 in file
+	'../01_RTL/core.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           155            |     no/auto      |
+===============================================
+
+Statistics for case statements in always block at line 218 in file
+	'../01_RTL/core.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           258            |     no/auto      |
+===============================================
+
+Inferred memory devices in process
+	in routine core line 425 in file
+		'../01_RTL/core.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|    weight_r_reg     | Flip-flop |  72   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     state_r_reg     | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+|  o_in_ready_r_reg   | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+| o_out_valid1_r_reg  | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+| o_out_valid2_r_reg  | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+| o_out_valid3_r_reg  | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+| o_out_valid4_r_reg  | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+| o_exe_finish_r_reg  | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|  o_out_data1_r_reg  | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+|  o_out_data2_r_reg  | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+|  o_out_data3_r_reg  | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+|  o_out_data4_r_reg  | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+|  o_out_addr1_r_reg  | Flip-flop |  12   |  Y  | N  | Y  | N  | N  | N  | N  |
+|  o_out_addr2_r_reg  | Flip-flop |  12   |  Y  | N  | Y  | N  | N  | N  | N  |
+|  o_out_addr3_r_reg  | Flip-flop |  12   |  Y  | N  | Y  | N  | N  | N  | N  |
+|  o_out_addr4_r_reg  | Flip-flop |  12   |  Y  | N  | Y  | N  | N  | N  | N  |
+|       k_r_reg       | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+|       s_r_reg       | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+|       d_r_reg       | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+|      cnt_r_reg      | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     cnt2_r_reg      | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+|    pointer_r_reg    | Flip-flop |  12   |  Y  | N  | Y  | N  | N  | N  | N  |
+|    center_r_reg     | Flip-flop |  12   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     slow_r_reg      | Flip-flop |   2   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     addr_r_reg      | Flip-flop |  44   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     addr_r_reg      | Flip-flop |   4   |  Y  | N  | N  | Y  | N  | N  | N  |
+|      LSB_r_reg      | Flip-flop | 2346  |  Y  | N  | Y  | N  | N  | N  | N  |
+|     group_r_reg     | Flip-flop |  72   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Statistics for MUX_OPs
+======================================================
+| block name/line  | Inputs | Outputs | # sel inputs |
+======================================================
+|     core/346     |   8    |    8    |      3       |
+|     core/347     |   8    |    8    |      3       |
+|     core/348     |   8    |    8    |      3       |
+======================================================
+Presto compilation completed successfully. (core)
+Elaborated 1 design.
+Current design is now 'core'.
+Warning: Can't read link_library file 'slow.db'. (UID-3)
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+1
+current_design [get_designs $DESIGN]
+Current design is 'core'.
+{core}
+link
+Warning: Can't read link_library file 'slow.db'. (UID-3)
+
+  Linking design 'core'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  core                        /home/b10504072/1141_hw3/02_SYN/core.db
+  sram_256x8 (library)        /home/b10504072/1141_hw3/sram_256x8/sram_256x8_slow_syn.db
+  sram_512x8 (library)        /home/b10504072/1141_hw3/sram_512x8/sram_512x8_slow_syn.db
+  sram_4096x8 (library)       /home/b10504072/1141_hw3/sram_4096x8/sram_4096x8_slow_syn.db
+  dw_foundation.sldb (library) /usr/cad/synopsys/synthesis/cur/libraries/syn/dw_foundation.sldb
+
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+Warning: Unable to resolve reference 'sram_4096x8' in 'core'. (LINK-5)
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+Warning: Unable to resolve reference 'sram_4096x8' in 'core'. (LINK-5)
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+Warning: Unable to resolve reference 'sram_4096x8' in 'core'. (LINK-5)
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+Warning: Unable to resolve reference 'sram_4096x8' in 'core'. (LINK-5)
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+Warning: Unable to resolve reference 'sram_4096x8' in 'core'. (LINK-5)
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+Warning: Unable to resolve reference 'sram_4096x8' in 'core'. (LINK-5)
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+Warning: Unable to resolve reference 'sram_4096x8' in 'core'. (LINK-5)
+Error: Width mismatch on port 'A' of reference to 'sram_4096x8' in 'core'. (LINK-3)
+Warning: Unable to resolve reference 'sram_4096x8' in 'core'. (LINK-5)
+0
+source -echo -verbose ./core_dc.sdc
+# operating conditions and boundary conditions #
+set cycle  5.0;  # modify your clock cycle here #
+5.0
+create_clock -period $cycle [get_ports  i_clk]
+1
+set_dont_touch_network      [get_clocks i_clk]
+1
+set_fix_hold                [get_clocks i_clk]
+1
+set_ideal_network           [get_ports i_clk]
+1
+set_clock_uncertainty  0.1  [get_clocks i_clk]
+1
+set_clock_latency      0.5  [get_clocks i_clk]
+1
+set_input_delay  [ expr $cycle*0.5 ] -clock i_clk [all_inputs]
+1
+set_output_delay [ expr $cycle*0.5 ] -clock i_clk [all_outputs] 
+1
+set_load         0.05     [all_outputs]
+1
+set_operating_conditions  -max_library slow -max slow
+Error: Can't find the specified library 'slow' in memory. (UID-131)
+Error: Cannot find operating condition slow in library slow. (UID-1220)
+0
+set_wire_load_model -name tsmc13_wl10 -library slow                        
+Error: Can't find the specified library 'slow' in memory. (UID-131)
+Error: Wire load 'tsmc13_wl10' not found. (UID-40)
+0
+set_max_fanout 20 [all_inputs]
+1
+1
+# Compile Design
+current_design [get_designs ${DESIGN}]
+Current design is 'core'.
+{core}
+check_design > Report/check_design.txt
+check_timing > Report/check_timing.txt
+#set high_fanout_net_threshold 0
+uniquify
+1
+set_fix_multiple_port_nets -all -buffer_constants [get_designs *]
+1
+compile
+Error: Could not read the following target libraries:
+slow.db 
+ (UIO-3)
+0
+# Report Output
+current_design [get_designs ${DESIGN}]
+Current design is 'core'.
+{core}
+report_timing -max_paths 5 > "./Report/${DESIGN}_syn.timing"
+report_area -hierarchy > "./Report/${DESIGN}_syn.area"
+# Output Design
+current_design [get_designs ${DESIGN}]
+Current design is 'core'.
+{core}
+set bus_inference_style {%s[%d]}
+%s[%d]
+set bus_naming_style {%s[%d]}
+%s[%d]
+set hdlout_internal_busses true
+true
+change_names -hierarchy -rule verilog
+Warning: The specified replacement character (_) is conflicting with the specified allowed or restricted character.   (UCN-4)
+1
+define_name_rules name_rule -allowed {a-z A-Z 0-9 _} -max_length 255 -type cell
+1
+define_name_rules name_rule -allowed {a-z A-Z 0-9 _[]} -max_length 255 -type net
+1
+define_name_rules name_rule -map {{"\\*cell\\*" "cell"}}
+1
+define_name_rules name_rule -case_insensitive
+1
+change_names -hierarchy -rules name_rule
+1
+remove_unconnected_ports -blast_buses [get_cells -hierarchical *]
+1
+set verilogout_higher_designs_first true
+true
+write -format ddc     -hierarchy -output "./Netlist/${DESIGN}_syn.ddc"
+Writing ddc file './Netlist/core_syn.ddc'.
+1
+write -format verilog -hierarchy -output "./Netlist/${DESIGN}_syn.v"
+Writing verilog file '/home/b10504072/1141_hw3/02_SYN/Netlist/core_syn.v'.
+Warning: Module core contains unmapped components.  The output netlist might not be read back into the system. (VO-12)
+1
+write_sdf -version 2.1  -context verilog -load_delay cell ./Netlist/${DESIGN}_syn.sdf
+Information: Writing timing information to file '/home/b10504072/1141_hw3/02_SYN/Netlist/core_syn.sdf'. (WT-3)
+Information: Updating design information... (UID-85)
+Warning: Design 'core' contains 11 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+Warning: Design contains black-box components.  These cells will have no timing information. (WT-7)
+1
+write_sdc  ./Netlist/${DESIGN}_syn.sdc -version 1.8
+1
+report_timing
+Information: Updating design information... (UID-85)
+Warning: Design 'core' contains 11 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : core
+Version: R-2020.09-SP5
+Date   : Wed Oct 22 10:25:08 2025
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: slow   Library: sram_256x8
+Wire Load Model Mode: top
+
+  Startpoint: i_in_data[0]
+              (input port clocked by i_clk)
+  Endpoint: LSB_r_reg_9__13_
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  input external delay                                    2.50       3.00 r
+  i_in_data[0] (in)                                       0.00 #     3.00 r
+  C2491790/Z_0 (*SELECT_OP_5.1_5.1_1)                     0.00 #     3.00 r
+  C2493740/Z_2295 (*SELECT_OP_2.2346_2.1_2346)            0.00       3.00 r
+  LSB_r_reg_9__13_/next_state (**SEQGEN**)                0.00       3.00 r
+  data arrival time                                                  3.00
+
+  clock i_clk (rise edge)                                 5.00       5.00
+  clock network delay (ideal)                             0.50       5.50
+  clock uncertainty                                      -0.10       5.40
+  LSB_r_reg_9__13_/clocked_on (**SEQGEN**)                0.00       5.40 r
+  library setup time                                      0.00       5.40
+  data required time                                                 5.40
+  --------------------------------------------------------------------------
+  data required time                                                 5.40
+  data arrival time                                                 -3.00
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.40
+
+
+1
+report_area -hierarchy
+ 
+****************************************
+Report : area
+Design : core
+Version: R-2020.09-SP5
+Date   : Wed Oct 22 10:25:08 2025
+****************************************
+
+Library(s) Used:
+
+    gtech (File: /usr/cad/synopsys/synthesis/cur/libraries/syn/gtech.db)
+
+Number of ports:                         2629
+Number of nets:                         78235
+Number of cells:                        68898
+Number of combinational cells:          61752
+Number of sequential cells:              7036
+Number of macros/black boxes:               0
+Number of buf/inv:                      12049
+Number of references:                      56
+
+Combinational area:                  0.000000
+Buf/Inv area:                        0.000000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                     0.000000
+Total area:                 undefined
+
+Information: This design contains unmapped logic. (RPT-7)
+Information: This design contains black box (unknown) components. (RPT-8)
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  -------------------
+core                                 0.0000      0.0    0.0000     0.0000  0.0000  core
+add_198_I2                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_17_17_18
+add_198_I2/*cell*250                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width18
+add_198_I3                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_18_17_19
+add_198_I3/*cell*253                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width19
+add_198_I4                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_19_17_20
+add_198_I4/*cell*256                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width20
+add_198_I5                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_20_17_20
+add_198_I5/*cell*259                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width20
+add_198_I6                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_20_17_20
+add_198_I6/*cell*262                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width20
+add_198_I7                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_20_17_20
+add_198_I7/*cell*265                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width20
+add_198_I8                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_20_17_20
+add_198_I8/*cell*268                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width20
+add_198_I9                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_TC_OP_20_17_20
+add_198_I9/*cell*271                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width20
+add_202                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_13_1_13
+add_202/*cell*274                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_inc_width13
+add_272                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_3_12
+add_272/*cell*279                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+add_272_I2                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_3_12
+add_272_I2/*cell*282                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+add_272_I3                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_3_12
+add_272_I3/*cell*285                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+add_272_I4                           0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_3_12
+add_272_I4/*cell*288                 0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+add_316                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_4_3_4
+add_316/*cell*294                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width4
+add_326                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_4_1_5
+add_326/*cell*297                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_inc_width5
+add_327                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_4_2_5
+add_327/*cell*300                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width5
+add_328                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_4_2_5
+add_328/*cell*303                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width5
+add_334                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_2_1_2
+add_334/*cell*306                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_inc_width2
+add_362                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_4_1_4
+add_362/*cell*308                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_inc_width4
+add_363                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_4_1_4
+add_363/*cell*310                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_inc_width4
+add_366_aco                          0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_7_12
+add_366_aco/*cell*312                0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+add_369                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_6_3_6
+add_369/*cell*315                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width6
+add_380                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_1_12
+add_380/*cell*320                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_inc_width12
+add_381                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_2_12
+add_381/*cell*322                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+add_389                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_7_12
+add_389/*cell*325                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+add_398                              0.0000      0.0    0.0000     0.0000  0.0000  *ADD_UNS_OP_12_5_12
+add_398/*cell*328                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_add_width12
+gt_208                               0.0000      0.0    0.0000     0.0000  0.0000  *GT_UNS_OP_13_8_1
+gt_208/*cell*276                     0.0000      0.0    0.0000     0.0000  0.0000  DW01_cmp2_width13
+mult_196                             0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196/*cell*223                   0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I2                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I2/*cell*226                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I3                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I3/*cell*229                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I4                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I4/*cell*232                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I5                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I5/*cell*235                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I6                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I6/*cell*238                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I7                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I7/*cell*241                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I8                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I8/*cell*244                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+mult_196_I9                          0.0000      0.0    0.0000     0.0000  0.0000  *MULT_TC_OP_8_9_17
+mult_196_I9/*cell*247                0.0000      0.0    0.0000     0.0000  0.0000  DW02_mult
+sub_275                              0.0000      0.0    0.0000     0.0000  0.0000  *SUB_UNS_OP_6_6_7
+sub_275/*cell*291                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_sub_width7
+sub_378                              0.0000      0.0    0.0000     0.0000  0.0000  *SUB_UNS_OP_12_1_12
+sub_378/*cell*318                    0.0000      0.0    0.0000     0.0000  0.0000  DW01_dec_width12
+--------------------------------  ---------  -------  --------  ---------  ------  -------------------
+Total                                                   0.0000     0.0000  0.0000
+
+1
+check_design
+ 
+****************************************
+check_design summary:
+Version:     R-2020.09-SP5
+Date:        Wed Oct 22 10:25:09 2025
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                      1
+    Multiply driven inputs (LINT-6)                                 1
+
+Cells                                                               1
+    Cells do not drive (LINT-1)                                     1
+
+Nets                                                               15
+    Unloaded nets (LINT-2)                                         15
+
+Tristate                                                          145
+    A tristate bus has a non tri-state driver (LINT-34)           145
+--------------------------------------------------------------------------------
+
+Warning: In design 'core', cell 'B_6994' does not drive any nets. (LINT-1)
+Warning: In design 'core', net 'net11871' driven by pin 'add_198_I9/Z_0' has no loads. (LINT-2)
+Warning: In design 'core', net 'net11870' driven by pin 'add_198_I9/Z_1' has no loads. (LINT-2)
+Warning: In design 'core', net 'net11869' driven by pin 'add_198_I9/Z_2' has no loads. (LINT-2)
+Warning: In design 'core', net 'net11868' driven by pin 'add_198_I9/Z_3' has no loads. (LINT-2)
+Warning: In design 'core', net 'net11867' driven by pin 'add_198_I9/Z_4' has no loads. (LINT-2)
+Warning: In design 'core', net 'net11866' driven by pin 'add_198_I9/Z_5' has no loads. (LINT-2)
+Warning: In design 'core', net 'net11865' driven by pin 'C2510433/Z' has no loads. (LINT-2)
+Warning: In design 'core', net 'net11864' driven by pin 'C2510409/Z' has no loads. (LINT-2)
+Warning: In design 'core', net 'net11863' driven by pin 'C2510391/Z' has no loads. (LINT-2)
+Warning: In design 'core', net 'net11862' driven by pin 'C2510676/Z' has no loads. (LINT-2)
+Warning: In design 'core', net 'net11861' driven by pin 'C2510383/Z' has no loads. (LINT-2)
+Warning: In design 'core', net 'net11860' driven by pin 'C2510380/Z' has no loads. (LINT-2)
+Warning: In design 'core', net 'net11859' driven by pin 'C2510369/Z' has no loads. (LINT-2)
+Warning: In design 'core', net 'net11858' driven by pin 'C2510329/Z' has no loads. (LINT-2)
+Warning: In design 'core', net 'net11857' driven by pin 'C2493891/Z' has no loads. (LINT-2)
+Warning: In design 'core', input port 'i_clk' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'core', three-state bus 'D[0]' has non three-state driver 'C2489490/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[1]' has non three-state driver 'C2489490/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[2]' has non three-state driver 'C2489490/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[3]' has non three-state driver 'C2489490/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[4]' has non three-state driver 'C2489490/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[5]' has non three-state driver 'C2489490/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[6]' has non three-state driver 'C2489490/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[7]' has non three-state driver 'C2489490/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[8]' has non three-state driver 'C2489478/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[9]' has non three-state driver 'C2489478/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[10]' has non three-state driver 'C2489478/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[11]' has non three-state driver 'C2489478/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[12]' has non three-state driver 'C2489478/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[13]' has non three-state driver 'C2489478/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[14]' has non three-state driver 'C2489478/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[15]' has non three-state driver 'C2489478/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[16]' has non three-state driver 'C2489466/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[17]' has non three-state driver 'C2489466/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[18]' has non three-state driver 'C2489466/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[19]' has non three-state driver 'C2489466/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[20]' has non three-state driver 'C2489466/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[21]' has non three-state driver 'C2489466/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[22]' has non three-state driver 'C2489466/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[23]' has non three-state driver 'C2489466/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[24]' has non three-state driver 'C2489454/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[25]' has non three-state driver 'C2489454/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[26]' has non three-state driver 'C2489454/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[27]' has non three-state driver 'C2489454/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[28]' has non three-state driver 'C2489454/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[29]' has non three-state driver 'C2489454/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[30]' has non three-state driver 'C2489454/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[31]' has non three-state driver 'C2489454/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[32]' has non three-state driver 'C2489442/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[33]' has non three-state driver 'C2489442/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[34]' has non three-state driver 'C2489442/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[35]' has non three-state driver 'C2489442/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[36]' has non three-state driver 'C2489442/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[37]' has non three-state driver 'C2489442/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[38]' has non three-state driver 'C2489442/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[39]' has non three-state driver 'C2489442/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[40]' has non three-state driver 'C2489430/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[41]' has non three-state driver 'C2489430/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[42]' has non three-state driver 'C2489430/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[43]' has non three-state driver 'C2489430/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[44]' has non three-state driver 'C2489430/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[45]' has non three-state driver 'C2489430/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[46]' has non three-state driver 'C2489430/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[47]' has non three-state driver 'C2489430/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[48]' has non three-state driver 'C2489418/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[49]' has non three-state driver 'C2489418/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[50]' has non three-state driver 'C2489418/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[51]' has non three-state driver 'C2489418/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[52]' has non three-state driver 'C2489418/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[53]' has non three-state driver 'C2489418/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[54]' has non three-state driver 'C2489418/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[55]' has non three-state driver 'C2489418/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[56]' has non three-state driver 'C2489406/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[57]' has non three-state driver 'C2489406/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[58]' has non three-state driver 'C2489406/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[59]' has non three-state driver 'C2489406/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[60]' has non three-state driver 'C2489406/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[61]' has non three-state driver 'C2489406/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[62]' has non three-state driver 'C2489406/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'D[63]' has non three-state driver 'C2489406/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[0]' has non three-state driver 'C2489489/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[1]' has non three-state driver 'C2489489/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[2]' has non three-state driver 'C2489489/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[3]' has non three-state driver 'C2489489/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[4]' has non three-state driver 'C2489489/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[5]' has non three-state driver 'C2489489/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[6]' has non three-state driver 'C2489489/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[7]' has non three-state driver 'C2489489/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[8]' has non three-state driver 'C2489489/Z_8'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[9]' has non three-state driver 'C2489477/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[10]' has non three-state driver 'C2489477/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[11]' has non three-state driver 'C2489477/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[12]' has non three-state driver 'C2489477/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[13]' has non three-state driver 'C2489477/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[14]' has non three-state driver 'C2489477/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[15]' has non three-state driver 'C2489477/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[16]' has non three-state driver 'C2489477/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[17]' has non three-state driver 'C2489477/Z_8'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[18]' has non three-state driver 'C2489465/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[19]' has non three-state driver 'C2489465/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[20]' has non three-state driver 'C2489465/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[21]' has non three-state driver 'C2489465/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[22]' has non three-state driver 'C2489465/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[23]' has non three-state driver 'C2489465/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[24]' has non three-state driver 'C2489465/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[25]' has non three-state driver 'C2489465/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[26]' has non three-state driver 'C2489465/Z_8'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[27]' has non three-state driver 'C2489453/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[28]' has non three-state driver 'C2489453/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[29]' has non three-state driver 'C2489453/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[30]' has non three-state driver 'C2489453/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[31]' has non three-state driver 'C2489453/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[32]' has non three-state driver 'C2489453/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[33]' has non three-state driver 'C2489453/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[34]' has non three-state driver 'C2489453/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[35]' has non three-state driver 'C2489453/Z_8'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[36]' has non three-state driver 'C2489441/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[37]' has non three-state driver 'C2489441/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[38]' has non three-state driver 'C2489441/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[39]' has non three-state driver 'C2489441/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[40]' has non three-state driver 'C2489441/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[41]' has non three-state driver 'C2489441/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[42]' has non three-state driver 'C2489441/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[43]' has non three-state driver 'C2489441/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[44]' has non three-state driver 'C2489441/Z_8'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[45]' has non three-state driver 'C2489429/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[46]' has non three-state driver 'C2489429/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[47]' has non three-state driver 'C2489429/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[48]' has non three-state driver 'C2489429/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[49]' has non three-state driver 'C2489429/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[50]' has non three-state driver 'C2489429/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[51]' has non three-state driver 'C2489429/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[52]' has non three-state driver 'C2489429/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[53]' has non three-state driver 'C2489429/Z_8'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[54]' has non three-state driver 'C2489417/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[55]' has non three-state driver 'C2489417/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[56]' has non three-state driver 'C2489417/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[57]' has non three-state driver 'C2489417/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[58]' has non three-state driver 'C2489417/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[59]' has non three-state driver 'C2489417/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[60]' has non three-state driver 'C2489417/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[61]' has non three-state driver 'C2489417/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[62]' has non three-state driver 'C2489417/Z_8'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[63]' has non three-state driver 'C2489405/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[64]' has non three-state driver 'C2489405/Z_1'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[65]' has non three-state driver 'C2489405/Z_2'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[66]' has non three-state driver 'C2489405/Z_3'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[67]' has non three-state driver 'C2489405/Z_4'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[68]' has non three-state driver 'C2489405/Z_5'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[69]' has non three-state driver 'C2489405/Z_6'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[70]' has non three-state driver 'C2489405/Z_7'. (LINT-34)
+Warning: In design 'core', three-state bus 'A[71]' has non three-state driver 'C2489405/Z_8'. (LINT-34)
+Warning: In design 'core', three-state bus 'CEN[7]' has non three-state driver 'C2489488/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'CEN[6]' has non three-state driver 'C2489476/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'CEN[5]' has non three-state driver 'C2489464/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'CEN[4]' has non three-state driver 'C2489452/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'CEN[3]' has non three-state driver 'C2489440/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'CEN[2]' has non three-state driver 'C2489428/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'CEN[1]' has non three-state driver 'C2489416/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'CEN[0]' has non three-state driver 'C2489404/Z_0'. (LINT-34)
+Warning: In design 'core', three-state bus 'WEN' has non three-state driver 'I_4639/Z'. (LINT-34)
+1
+exit
+
+Memory usage for this session 4092 Mbytes.
+Memory usage for this session including child processes 4092 Mbytes.
+CPU usage for this session 73 seconds ( 0.02 hours ).
+Elapsed time for this session 79 seconds ( 0.02 hours ).
+
+Thank you...

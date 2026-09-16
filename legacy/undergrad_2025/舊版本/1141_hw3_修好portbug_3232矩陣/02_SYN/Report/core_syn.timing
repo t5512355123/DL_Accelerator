@@ -1,0 +1,184 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'core' contains 11 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : core
+Version: R-2020.09-SP5
+Date   : Wed Oct 22 10:24:58 2025
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: slow   Library: sram_256x8
+Wire Load Model Mode: top
+
+  Startpoint: i_in_data[0]
+              (input port clocked by i_clk)
+  Endpoint: LSB_r_reg[9][15]
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  input external delay                                    2.50       3.00 r
+  i_in_data[0] (in)                                       0.00 #     3.00 r
+  C2491792/Z_0 (*SELECT_OP_5.1_5.1_1)                     0.00 #     3.00 r
+  C2493740/Z_2297 (*SELECT_OP_2.2346_2.1_2346)            0.00       3.00 r
+  LSB_r_reg[9][15]/next_state (**SEQGEN**)                0.00       3.00 r
+  data arrival time                                                  3.00
+
+  clock i_clk (rise edge)                                 5.00       5.00
+  clock network delay (ideal)                             0.50       5.50
+  clock uncertainty                                      -0.10       5.40
+  LSB_r_reg[9][15]/clocked_on (**SEQGEN**)                0.00       5.40 r
+  library setup time                                      0.00       5.40
+  data required time                                                 5.40
+  --------------------------------------------------------------------------
+  data required time                                                 5.40
+  data arrival time                                                 -3.00
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.40
+
+
+  Startpoint: i_in_data[0]
+              (input port clocked by i_clk)
+  Endpoint: LSB_r_reg[9][14]
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  input external delay                                    2.50       3.00 r
+  i_in_data[0] (in)                                       0.00 #     3.00 r
+  C2491791/Z_0 (*SELECT_OP_5.1_5.1_1)                     0.00 #     3.00 r
+  C2493740/Z_2296 (*SELECT_OP_2.2346_2.1_2346)            0.00       3.00 r
+  LSB_r_reg[9][14]/next_state (**SEQGEN**)                0.00       3.00 r
+  data arrival time                                                  3.00
+
+  clock i_clk (rise edge)                                 5.00       5.00
+  clock network delay (ideal)                             0.50       5.50
+  clock uncertainty                                      -0.10       5.40
+  LSB_r_reg[9][14]/clocked_on (**SEQGEN**)                0.00       5.40 r
+  library setup time                                      0.00       5.40
+  data required time                                                 5.40
+  --------------------------------------------------------------------------
+  data required time                                                 5.40
+  data arrival time                                                 -3.00
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.40
+
+
+  Startpoint: i_in_data[0]
+              (input port clocked by i_clk)
+  Endpoint: LSB_r_reg[9][13]
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  input external delay                                    2.50       3.00 r
+  i_in_data[0] (in)                                       0.00 #     3.00 r
+  C2491790/Z_0 (*SELECT_OP_5.1_5.1_1)                     0.00 #     3.00 r
+  C2493740/Z_2295 (*SELECT_OP_2.2346_2.1_2346)            0.00       3.00 r
+  LSB_r_reg[9][13]/next_state (**SEQGEN**)                0.00       3.00 r
+  data arrival time                                                  3.00
+
+  clock i_clk (rise edge)                                 5.00       5.00
+  clock network delay (ideal)                             0.50       5.50
+  clock uncertainty                                      -0.10       5.40
+  LSB_r_reg[9][13]/clocked_on (**SEQGEN**)                0.00       5.40 r
+  library setup time                                      0.00       5.40
+  data required time                                                 5.40
+  --------------------------------------------------------------------------
+  data required time                                                 5.40
+  data arrival time                                                 -3.00
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.40
+
+
+  Startpoint: i_in_valid (input port clocked by i_clk)
+  Endpoint: LSB_r_reg[9][14]
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  input external delay                                    2.50       3.00 r
+  i_in_valid (in)                                         0.00       3.00 r
+  I_4651/Z (GTECH_NOT)                                    0.00       3.00 f
+  C2510598/Z (GTECH_AND2)                                 0.00       3.00 f
+  C2510599/Z (GTECH_OR2)                                  0.00       3.00 f
+  C2510600/Z (GTECH_OR2)                                  0.00       3.00 f
+  C2510601/Z (GTECH_OR2)                                  0.00       3.00 f
+  C2510604/Z (GTECH_OR2)                                  0.00       3.00 f
+  C2510605/Z (GTECH_OR2)                                  0.00       3.00 f
+  I_4785/Z (GTECH_NOT)                                    0.00       3.00 r
+  LSB_r_reg[9][14]/synch_enable (**SEQGEN**)              0.00       3.00 r
+  data arrival time                                                  3.00
+
+  clock i_clk (rise edge)                                 5.00       5.00
+  clock network delay (ideal)                             0.50       5.50
+  clock uncertainty                                      -0.10       5.40
+  LSB_r_reg[9][14]/clocked_on (**SEQGEN**)                0.00       5.40 r
+  library setup time                                      0.00       5.40
+  data required time                                                 5.40
+  --------------------------------------------------------------------------
+  data required time                                                 5.40
+  data arrival time                                                 -3.00
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.40
+
+
+  Startpoint: i_in_valid (input port clocked by i_clk)
+  Endpoint: LSB_r_reg[9][13]
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  input external delay                                    2.50       3.00 r
+  i_in_valid (in)                                         0.00       3.00 r
+  I_4651/Z (GTECH_NOT)                                    0.00       3.00 f
+  C2510598/Z (GTECH_AND2)                                 0.00       3.00 f
+  C2510599/Z (GTECH_OR2)                                  0.00       3.00 f
+  C2510600/Z (GTECH_OR2)                                  0.00       3.00 f
+  C2510601/Z (GTECH_OR2)                                  0.00       3.00 f
+  C2510604/Z (GTECH_OR2)                                  0.00       3.00 f
+  C2510605/Z (GTECH_OR2)                                  0.00       3.00 f
+  I_4785/Z (GTECH_NOT)                                    0.00       3.00 r
+  LSB_r_reg[9][13]/synch_enable (**SEQGEN**)              0.00       3.00 r
+  data arrival time                                                  3.00
+
+  clock i_clk (rise edge)                                 5.00       5.00
+  clock network delay (ideal)                             0.50       5.50
+  clock uncertainty                                      -0.10       5.40
+  LSB_r_reg[9][13]/clocked_on (**SEQGEN**)                0.00       5.40 r
+  library setup time                                      0.00       5.40
+  data required time                                                 5.40
+  --------------------------------------------------------------------------
+  data required time                                                 5.40
+  data arrival time                                                 -3.00
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.40
+
+
+1

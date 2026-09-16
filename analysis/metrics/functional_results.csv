@@ -1,0 +1,4 @@
+﻿"mode","log","clock_period_ns","frequency_mhz","mac_cycles","simulation_time_ps","softmax_errors","reference_nonzero","error_rate_percent","large_errors_ge_2","large_error_limit","notes"
+"INT4","06_POST/run_06_int4.log","6.25","160","4103","26739063","7","4289","0.1632","4","","compile errors 0; 8389 warnings"
+"INT4_VSQ","06_POST/run_06_int4_vsq.log","6.25","160","4103","26739063","12","4766","0.2518","9","","compile errors 0; 8389 warnings"
+"INT8","06_POST/run_06_int8.log","6.25","160","8199","52339063","23","","0.4681","12","20","compile errors 0; 8389 warnings; source log message conflicts with numeric 0.5% threshold"

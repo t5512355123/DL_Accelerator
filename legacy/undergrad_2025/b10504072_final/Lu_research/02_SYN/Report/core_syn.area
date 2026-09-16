@@ -1,0 +1,52 @@
+ 
+****************************************
+Report : area
+Design : core
+Version: U-2022.12
+Date   : Wed Dec  3 16:27:25 2025
+****************************************
+
+Library(s) Used:
+
+    slow (File: /home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db/slow.db)
+
+Number of ports:                        56265
+Number of nets:                        510756
+Number of cells:                       372048
+Number of combinational cells:         356524
+Number of sequential cells:             15493
+Number of macros/black boxes:               0
+Number of buf/inv:                      47380
+Number of references:                      16
+
+Combinational area:            6402871.204916
+Buf/Inv area:                   323904.657417
+Noncombinational area:          539350.532467
+Macro/Black Box area:                0.000000
+Net Interconnect area:        45828342.261353
+
+Total cell area:               6942221.737383
+Total area:                   52770563.998736
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area                Local cell area
+                                  ---------------------  --------------------------------- 
+Hierarchical cell                 Absolute      Percent  Combi-        Noncombi-    Black-
+                                  Total         Total    national      national     boxes   Design
+--------------------------------  ------------  -------  ------------  -----------  ------  ------------------------------------
+core                              6942221.7374    100.0      147.6738       0.0000  0.0000  core
+MM_int8                           2777961.4731     40.0  2777961.4731       0.0000  0.0000  MM_mac
+QUAN_inst                          173143.2855      2.5   118928.3309   54214.9547  0.0000  QUAN_M64_N64_I_LEN16_O_LEN8
+TRUNC16_inst                        13613.1478      0.2     5163.4909    8449.6569  0.0000  TRUNC_I_LEN40_O_LEN16
+TRUNC8_inst                          7830.1062      0.1     3508.5259    4321.5803  0.0000  TRUNC_I_LEN40_O_LEN8
+acc_int8                           434179.6354      6.3   204175.1513  230004.4841  0.0000  ACC_M64_K128_N64
+bias_int8                           57299.1306      0.8    36360.0049   20939.1257  0.0000  BIAS
+counter_int8                         1125.3762      0.0      426.0474     699.3288  0.0000  COUNTER_M64_K128_N64
+per_m_scale_int8                   510095.8468      7.3   311768.2427  198327.6041  0.0000  PER_M_SCALE
+softmax_int8                      2966826.0621     42.7  2944432.2641   22393.7979  0.0000  SOFTMAX_M64_N64_I_LEN8_O_LEN8_CHUNK4
+--------------------------------  ------------  -------  ------------  -----------  ------  ------------------------------------
+Total                                                    6402871.2049  539350.5325  0.0000
+
+1

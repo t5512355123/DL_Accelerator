@@ -1,0 +1,23 @@
+source license.cshrc
+
+vcs -R -full64 -sverilog MM_tb.v MM_mac.v BUFFER.v COUNTER.v ACC.v OUT_CONV.v PER_M_SCALE.v SCALE_BUF.v BIAS.v BIAS_BUF.v +typdelays +access+r +vcs+fsdbon +fsdb+mda +fsdbfile+MM.fsdb
+
+vcs -R -full64 -sverilog tb_sm.v SOFTMAX.v +typdelays +access+r +vcs+fsdbon +fsdb+mda +fsdbfile+softmax.fsdb
+
+vcs -R -full64 -sverilog tb_sm_multi.v SOFTMAX_multi.v +typdelays +access+r +vcs+fsdbon +fsdb+mda +fsdbfile+softmax_multi.fsdb
+
+合成
+source /usr/cad/synopsys/CIC/synthesis.cshrc
+dv -no_gui
+
+dc_shell
+read_verilog MM_mac.v
+read_verilog BUFFER.v
+
+Spyglass
+set_option mthresh 200000
+
+// 合成 偷用geofence
+cd 2021_univ_cell
+dc_shell-t -f dc_syn.tcl
+report_area -hierarchy

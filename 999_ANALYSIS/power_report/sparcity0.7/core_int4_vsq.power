@@ -1,0 +1,38 @@
+****************************************
+Report : Time Based Power
+Design : core
+Version: U-2022.12
+Date   : Sat Feb 14 12:00:08 2026
+****************************************
+
+
+
+  Attributes
+  ----------
+      i  -  Including register clock pin internal power
+      u  -  User defined power group
+
+                        Internal  Switching  Leakage    Total
+Power Group             Power     Power      Power      Power   (     %)  Attrs
+--------------------------------------------------------------------------------
+clock_network              0.0000    0.0000    0.0000    0.0000 ( 0.00%)  i
+register                   0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+combinational              0.0668    0.0596 5.045e-03    0.1315 (35.39%)  
+sequential                 0.2367 1.830e-03 1.565e-03    0.2401 (64.61%)  
+memory                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+io_pad                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+black_box                  0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+
+  Net Switching Power  =    0.0615   (16.54%)
+  Cell Internal Power  =    0.3035   (81.68%)
+  Cell Leakage Power   = 6.610e-03   ( 1.78%)
+                         ---------
+Total Power            =    0.3716  (100.00%)
+
+X Transition Power     = 1.291e-06
+Glitching Power        =    0.0000
+
+Peak Power             =   15.5170
+Peak Time              = 19688.778
+
+1

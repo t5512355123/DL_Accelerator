@@ -1,0 +1,120 @@
+//------------------------------
+// RTL Simulation
+//------------------------------
+cd lu
+cd 1141_hw3
+cd 01_RTL
+chmod u+x run_1.sh
+nohup ./run_1.sh >&! run_1.log &
+tail -f run_1.log
+
+
+//------------------------------
+// SYNTHESIS
+//------------------------------
+cd lu
+cd 1141_hw3
+cd 02_SYN
+nohup dc_shell -f syn.tcl >&! syn.log &
+tail -f syn.log
+
+//------------------------------
+// GATE Simulation
+//------------------------------
+cd lu
+cd 1141_hw3
+cd 03_GATE
+chmod u+x run_2.sh
+nohup ./run_2.sh >&! run_2.log &
+tail -f run_2.log
+
+
+//------------------------------
+// Power
+//------------------------------
+cd lu
+cd 1141_hw3
+cd 04_POWER
+chmod u+x ../03_GATE/core.fsdb
+source /usr/cad/synopsys/CIC/primetime.cshrc
+source license.cshrc
+nohup pt_shell -f pt_script.tcl | tee pt_power.log &
+tail -f pt_power.log
+
+
+//------------------------------
+// APR stimulation
+//------------------------------
+cd lu
+cd 1141_hw3
+cd 06_POST
+chmod u+x run_3.sh
+nohup ./run_3.sh >&! run_3.log &
+tail -f run_3.log
+
+//------------------------------
+// APR Flow - 改
+//------------------------------
+cd lu
+cd 1141_hw3
+cd 05_APR
+source /usr/cad/innovus/CIC/license.cshrc
+source innovus.cshrc 
+innovus
+
+
+
+//------------------------------
+// APR Flow
+//------------------------------
+cd lu
+cd apr
+source /usr/cad/innovus/CIC/license.cshrc
+source innovus.cshrc 
+innovus
+
+//背景跑 place
+nohup innovus -no_gui -files run_place.tcl >&! run_place.log &
+tail -f run_place.log
+
+//背景跑 ECO
+nohup innovus -no_gui -files run_eco.tcl >&! run_eco.log &
+tail -f run_eco.log
+
+
+//cts
+cp design_data/core_syn.sdc design_data/core_cts.sdc 
+update_constraint_mode -name func_mode -sdc_files design_data/core_cts.sdc
+create_ccopt_clock_tree_spec -file ./ccopt.spec 
+source ./ccopt.spec
+ccopt_design -cts 
+
+//輸出SDF & GDS
+setAnalysisMode -analysisType bcwc
+write_sdf  -max_view av_func_mode_max -min_view av_func_mode_max -edges noedge -splitsetuphold -remashold -splitrecrem -min_period_edges none core_pr.sdf 
+
+
+setStreamOutMode -specifyViaName default -SEvianames false -virtualConnection false -uniquifyCellNamesPrefix false  -snapToMGrid false -textSize 1 -version 3
+streamOut core.gds  -mapFile library/streamOut.map -merge {library/gds/tsmc13gfsg_fram.gds library/gds/sram_256x8.gds} -stripes 1 -units 1000 -mode ALL
+
+//criate timing report
+report_timing -max_path 1
+
+//area 
+analyzeFloorplan
+
+
+//------------------------------
+// 其他指令
+//------------------------------
+source license.cshrc
+
+vcs -R -full64 -sverilog MM_tb.v SOFTMAX_multi.v MM_mac.v QUAN.v TRUNC.v BUFFER.v COUNTER.v ACC.v OUT_CONV.v PER_M_SCALE.v SCALE_BUF.v BIAS.v BIAS_BUF.v +typdelays +access+r +vcs+fsdbon +fsdb+mda +fsdbfile+MM.fsdb
+
+vcs -R -full64 -sverilog tb_sm_multi.v SOFTMAX_multi.v +typdelays +access+r +vcs+fsdbon +fsdb+mda +fsdbfile+softmax.fsdb
+
+vcs -R -full64 -sverilog QUAN_tb.v QUAN.v TRUNC.v +typdelays +access+r +vcs+fsdbon +fsdb+mda +fsdbfile+quan.fsdb
+nWave quan.fsdb &
+
+tar -cvf DBS.tar DBS
+tar -xvf DBS.tar
