@@ -1,0 +1,1604 @@
+[02/21 22:13:46      0s] 
+[02/21 22:13:46      0s] Cadence Innovus(TM) Implementation System.
+[02/21 22:13:46      0s] Copyright 2017 Cadence Design Systems, Inc. All rights reserved worldwide.
+[02/21 22:13:46      0s] 
+[02/21 22:13:46      0s] Version:	v17.11-s080_1, built Fri Aug 4 11:13:11 PDT 2017
+[02/21 22:13:46      0s] Options:	
+[02/21 22:13:46      0s] Date:		Sat Feb 21 22:13:46 2026
+[02/21 22:13:46      0s] Host:		cad39 (x86_64 w/Linux 3.10.0-1160.88.1.el7.x86_64) (6cores*24cpus*Intel(R) Xeon(R) CPU E5-2620 v2 @ 2.10GHz 15360KB)
+[02/21 22:13:46      0s] OS:		CentOS Linux release 7.9.2009 (Core)
+[02/21 22:13:46      0s] 
+[02/21 22:13:46      0s] License:
+[02/21 22:13:47      0s] 		invs	Innovus Implementation System	17.1	checkout succeeded
+[02/21 22:13:47      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[02/21 22:14:08     21s] @(#)CDS: Innovus v17.11-s080_1 (64bit) 08/04/2017 11:13 (Linux 2.6.18-194.el5)
+[02/21 22:14:08     21s] @(#)CDS: NanoRoute 17.11-s080_1 NR170721-2155/17_11-UB (database version 2.30, 390.7.1) {superthreading v1.44}
+[02/21 22:14:08     21s] @(#)CDS: AAE 17.11-s034 (64bit) 08/04/2017 (Linux 2.6.18-194.el5)
+[02/21 22:14:08     21s] @(#)CDS: CTE 17.11-s053_1 () Aug  1 2017 23:31:41 ( )
+[02/21 22:14:08     21s] @(#)CDS: SYNTECH 17.11-s012_1 () Jul 21 2017 02:29:12 ( )
+[02/21 22:14:08     21s] @(#)CDS: CPE v17.11-s095
+[02/21 22:14:08     21s] @(#)CDS: IQRC/TQRC 16.1.1-s215 (64bit) Thu Jul  6 20:18:10 PDT 2017 (Linux 2.6.18-194.el5)
+[02/21 22:14:08     21s] @(#)CDS: OA 22.50-p063 Fri Feb  3 19:45:13 2017
+[02/21 22:14:08     21s] @(#)CDS: SGN 10.10-p124 (19-Aug-2014) (64 bit executable)
+[02/21 22:14:08     21s] @(#)CDS: RCDB 11.10
+[02/21 22:14:08     21s] --- Running on cad39 (x86_64 w/Linux 3.10.0-1160.88.1.el7.x86_64) (6cores*24cpus*Intel(R) Xeon(R) CPU E5-2620 v2 @ 2.10GHz 15360KB) ---
+[02/21 22:14:08     21s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_27881_cad39_b0504072_etU7l1.
+
+[02/21 22:14:08     21s] Change the soft stacksize limit to 0.2%RAM (257 mbytes). Set global soft_stack_size_limit to change the value.
+[02/21 22:14:10     22s] 
+[02/21 22:14:10     22s] **INFO:  MMMC transition support version v31-84 
+[02/21 22:14:10     22s] 
+[02/21 22:14:10     22s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[02/21 22:14:10     22s] <CMD> suppressMessage ENCEXT-2799
+[02/21 22:14:10     22s] <CMD> getDrawView
+[02/21 22:14:10     22s] <CMD> loadWorkspace -name Physical
+[02/21 22:14:10     22s] <CMD> win
+[02/21 22:14:12     22s] <CMD> restoreDesign DBS/powerplan.dat core
+[02/21 22:14:12     23s] #% Begin load design ... (date=02/21 22:14:12, mem=419.4M)
+[02/21 22:14:12     23s] Set Default Input Pin Transition as 0.1 ps.
+[02/21 22:14:12     23s] **WARN: (GLOBAL-100):	Global 'timing_enable_default_delay_arc' has become obsolete. It will be removed in the next release.
+[02/21 22:14:12     23s] % Begin Load MMMC data ... (date=02/21 22:14:12, mem=420.6M)
+[02/21 22:14:12     23s] % End Load MMMC data ... (date=02/21 22:14:12, total cpu=0:00:00.0, real=0:00:00.0, peak res=420.8M, current mem=420.8M)
+[02/21 22:14:12     23s] 
+[02/21 22:14:12     23s] Loading LEF file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/tsmc13fsg_8lm_cic.lef ...
+[02/21 22:14:12     23s] Set DBUPerIGU to M2 pitch 920.
+[02/21 22:14:12     23s] 
+[02/21 22:14:12     23s] Loading LEF file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/tpz013g3_8lm_cic.lef ...
+[02/21 22:14:13     23s] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/tpz013g3_8lm_cic.lef at line 20304.
+[02/21 22:14:13     23s] 
+[02/21 22:14:13     23s] Loading LEF file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/RF2SH64x16.vclef ...
+[02/21 22:14:13     23s] WARNING (LEFPARS-2007): NAMESCASESENSITIVE statement is obsolete in version 5.6 and later.
+[02/21 22:14:13     23s] The LEF parser will ignore this statement.
+[02/21 22:14:13     23s] To avoid this warning in the future, remove this statement from the LEF file with version 5.6 or later. See file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/RF2SH64x16.vclef at line 12.
+[02/21 22:14:13     23s] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/RF2SH64x16.vclef at line 1855.
+[02/21 22:14:13     23s] 
+[02/21 22:14:13     23s] Loading LEF file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/antenna_8.lef ...
+[02/21 22:14:13     23s] **WARN: (IMPLF-119):	LAYER 'METAL1' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:14:13     23s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:14:13     23s] Type 'man IMPLF-119' for more detail.
+[02/21 22:14:13     23s] **WARN: (IMPLF-119):	LAYER 'METAL2' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:14:13     23s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:14:13     24s] Type 'man IMPLF-119' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-119):	LAYER 'METAL3' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:14:13     24s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:14:13     24s] Type 'man IMPLF-119' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-119):	LAYER 'METAL4' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:14:13     24s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:14:13     24s] Type 'man IMPLF-119' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-119):	LAYER 'METAL5' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:14:13     24s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:14:13     24s] Type 'man IMPLF-119' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-119):	LAYER 'METAL6' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:14:13     24s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:14:13     24s] Type 'man IMPLF-119' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-119):	LAYER 'METAL7' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:14:13     24s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:14:13     24s] Type 'man IMPLF-119' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-119):	LAYER 'METAL8' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:14:13     24s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:14:13     24s] Type 'man IMPLF-119' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-119):	LAYER 'VIA12' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:14:13     24s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:14:13     24s] Type 'man IMPLF-119' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-119):	LAYER 'VIA23' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:14:13     24s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:14:13     24s] Type 'man IMPLF-119' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-119):	LAYER 'VIA34' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:14:13     24s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:14:13     24s] Type 'man IMPLF-119' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-119):	LAYER 'VIA45' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:14:13     24s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:14:13     24s] Type 'man IMPLF-119' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-119):	LAYER 'VIA56' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:14:13     24s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:14:13     24s] Type 'man IMPLF-119' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-119):	LAYER 'VIA67' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:14:13     24s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:14:13     24s] Type 'man IMPLF-119' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-119):	LAYER 'VIA78' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:14:13     24s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:14:13     24s] Type 'man IMPLF-119' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PDC0102CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PDC0204CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PDC0408CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PDC1216CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PDS0102CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PDS0204CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PDS0408CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PDS1216CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PRC0102CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PRC0204CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PRC0408CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PRC1216CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PRS0102CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PRS0204CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PRS0408CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PRS1216CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PVDD1CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PVSS1CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PVSS3CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (IMPLF-44):	Macro 'PXOE1CDG' has no SIZE statement or a zero SIZE
+[02/21 22:14:13     24s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:14:13     24s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:14:13     24s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:14:13     24s] netlist.
+[02/21 22:14:13     24s] **WARN: (EMS-27):	Message (IMPLF-44) has exceeded the current message display limit of 20.
+[02/21 22:14:13     24s] To increase the message display limit, refer to the product command reference manual.
+[02/21 22:14:13     24s] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/antenna_8.lef at line 606.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'AA[0]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'AA[1]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'AA[2]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'AA[3]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'AA[4]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'AA[5]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'AB[0]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'AB[1]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'AB[2]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'AB[3]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'AB[4]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'AB[5]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'CENA' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'CENB' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'CLKA' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'CLKB' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'DB[0]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'DB[10]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'DB[11]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-200):	Pin 'DB[12]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-200' for more detail.
+[02/21 22:14:13     24s] **WARN: (EMS-27):	Message (IMPLF-200) has exceeded the current message display limit of 20.
+[02/21 22:14:13     24s] To increase the message display limit, refer to the product command reference manual.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[0]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[10]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[11]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[12]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[13]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[14]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[15]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[1]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[2]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[3]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[4]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[5]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[6]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[7]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[8]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'QA[9]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'PAD' in macro 'PRUW24DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'C' in macro 'PRUW24DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'PAD' in macro 'PRUW16DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPLF-201):	Pin 'C' in macro 'PRUW16DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:14:13     24s] Type 'man IMPLF-201' for more detail.
+[02/21 22:14:13     24s] **WARN: (EMS-27):	Message (IMPLF-201) has exceeded the current message display limit of 20.
+[02/21 22:14:13     24s] To increase the message display limit, refer to the product command reference manual.
+[02/21 22:14:13     24s] 
+[02/21 22:14:13     24s] viaInitial starts at Sat Feb 21 22:14:13 2026
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM1 GENERATE.
+[02/21 22:14:13     24s] Type 'man IMPPP-557' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM2 GENERATE.
+[02/21 22:14:13     24s] Type 'man IMPPP-557' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM3 GENERATE.
+[02/21 22:14:13     24s] Type 'man IMPPP-557' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM4 GENERATE.
+[02/21 22:14:13     24s] Type 'man IMPPP-557' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM5 GENERATE.
+[02/21 22:14:13     24s] Type 'man IMPPP-557' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM6 GENERATE.
+[02/21 22:14:13     24s] Type 'man IMPPP-557' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM7 GENERATE.
+[02/21 22:14:13     24s] Type 'man IMPPP-557' for more detail.
+[02/21 22:14:13     24s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM8 GENERATE.
+[02/21 22:14:13     24s] Type 'man IMPPP-557' for more detail.
+[02/21 22:14:13     24s] viaInitial ends at Sat Feb 21 22:14:13 2026
+Loading view definition file from DBS/powerplan.dat/viewDefinition.tcl
+[02/21 22:14:13     24s] Reading lib_max timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib' ...
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0' of cell 'ACCSHCINX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1' of cell 'ACCSHCINX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0' of cell 'ACCSHCINX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1' of cell 'ACCSHCINX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSIHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSIHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSIHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSIHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ACHCINX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ACHCINX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CON' of cell 'ACHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CON' of cell 'ACHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'S' of cell 'ADDFHX1' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ADDFHX1' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'S' of cell 'ADDFHX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ADDFHX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:13     24s] Message <TECHLIB-436> has exceeded the message display limit of '20'. Use 'set_message -no_limit -id list_of_msgIDs' to reset the message limit.
+[02/21 22:14:14     25s] **WARN: (TECHLIB-302):	No function defined for cell 'HOLDX1'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:14:14     25s] Read 527 cells in library 'slow' 
+[02/21 22:14:14     25s] Reading lib_max timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib' ...
+[02/21 22:14:14     25s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS3DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/21 22:14:14     25s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/21 22:14:14     25s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/21 22:14:14     25s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD2POC'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/21 22:14:14     25s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/21 22:14:14     25s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/21 22:14:14     25s] Read 124 cells in library 'tpz013g3wc' 
+[02/21 22:14:14     25s] Reading lib_max timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/RF2SH64x16_slow_syn.lib' ...
+[02/21 22:14:14     25s] Read 1 cells in library 'USERLIB' 
+[02/21 22:14:14     25s] Reading lib_min timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/fast.lib' ...
+[02/21 22:14:15     26s] **WARN: (TECHLIB-302):	No function defined for cell 'HOLDX1'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/fast.lib)
+[02/21 22:14:15     26s] Read 527 cells in library 'fast' 
+[02/21 22:14:15     26s] Reading lib_min timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib' ...
+[02/21 22:14:15     26s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS3DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/21 22:14:15     26s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/21 22:14:15     26s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/21 22:14:15     26s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD2POC'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/21 22:14:15     26s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/21 22:14:15     26s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/21 22:14:15     26s] Read 124 cells in library 'tpz013g3lt' 
+[02/21 22:14:15     26s] Reading lib_min timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/RF2SH64x16_fast@0C_syn.lib' ...
+[02/21 22:14:15     26s] Read 1 cells in library 'USERLIB' 
+[02/21 22:14:15     26s] *** End library_loading (cpu=0.05min, real=0.03min, mem=34.5M, fe_cpu=0.45min, fe_real=0.48min, fe_mem=537.7M) ***
+[02/21 22:14:15     26s] % Begin Load netlist data ... (date=02/21 22:14:15, mem=504.0M)
+[02/21 22:14:15     26s] *** Begin netlist parsing (mem=537.7M) ***
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X4' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X4' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X2' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X2' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X4' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X4' is defined in LEF but not in the timing library.
+[02/21 22:14:15     26s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[02/21 22:14:15     26s] To increase the message display limit, refer to the product command reference manual.
+[02/21 22:14:15     26s] Pin 'VSS' of cell 'PVSS3DGZ' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[02/21 22:14:15     26s] Pin 'VSS' of cell 'PVSS1DGZ' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[02/21 22:14:15     26s] Pin 'VDD' of cell 'PVDD1DGZ' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[02/21 22:14:15     26s] Created 652 new cells from 6 timing libraries.
+[02/21 22:14:15     26s] Reading netlist ...
+[02/21 22:14:15     26s] Backslashed names will retain backslash and a trailing blank character.
+[02/21 22:14:15     26s] Reading verilogBinary netlist '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/core.v.bin'
+[02/21 22:14:15     26s] Reading binary database version 1
+[02/21 22:14:19     30s] 
+[02/21 22:14:19     30s] *** Memory Usage v#1 (Current mem = 705.164M, initial mem = 179.633M) ***
+[02/21 22:14:19     30s] *** End netlist parsing (cpu=0:00:03.5, real=0:00:04.0, mem=705.2M) ***
+[02/21 22:14:19     30s] % End Load netlist data ... (date=02/21 22:14:19, total cpu=0:00:03.5, real=0:00:04.0, peak res=620.8M, current mem=620.8M)
+[02/21 22:14:19     30s] Set top cell to core.
+[02/21 22:14:19     30s] Hooked 1304 DB cells to tlib cells.
+[02/21 22:14:20     31s] Starting recursive module instantiation check.
+[02/21 22:14:20     31s] No recursion found.
+[02/21 22:14:20     31s] Building hierarchical netlist for Cell core ...
+[02/21 22:14:21     34s] *** Netlist is unique.
+[02/21 22:14:21     34s] ** info: there are 1376 modules.
+[02/21 22:14:21     34s] ** info: there are 641409 stdCell insts.
+[02/21 22:14:21     35s] 
+[02/21 22:14:21     35s] *** Memory Usage v#1 (Current mem = 1112.762M, initial mem = 179.633M) ***
+[02/21 22:14:22     35s] *info: set bottom ioPad orient R0
+[02/21 22:14:22     36s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[02/21 22:14:22     36s] Type 'man IMPFP-3961' for more detail.
+[02/21 22:14:22     36s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[02/21 22:14:22     36s] Type 'man IMPFP-3961' for more detail.
+[02/21 22:14:22     36s] Generated pitch 0.41 in METAL7 is different from 0.615 defined in technology file in preferred direction.
+[02/21 22:14:23     36s] Set Default Net Delay as 1000 ps.
+[02/21 22:14:23     36s] Set Default Net Load as 0.5 pF. 
+[02/21 22:14:23     36s] Set Default Input Pin Transition as 0.1 ps.
+[02/21 22:14:23     36s] Loading preference file DBS/powerplan.dat/gui.pref.tcl ...
+[02/21 22:14:23     37s] Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+[02/21 22:14:23     37s] 	These values will be used by all post-route extraction engines, including tQuantus, IQRC and Quantus QRC extraction.
+[02/21 22:14:23     37s] 	Capacitance filtering mode(-capFilterMode option of the setExtractRCMode) is 'relAndCoup' for all engines.
+[02/21 22:14:23     37s] 	The accuracy mode for postRoute effortLevel low extraction will be set to 'standard'.
+[02/21 22:14:23     37s] 	Default value for EffortLevel(-effortLevel option of the setExtractRCMode) in postRoute extraction mode is 'low'.
+[02/21 22:14:23     37s] Updating process node dependent CCOpt properties for the 130nm process node.
+[02/21 22:14:23     37s] addRing command will ignore shorts while creating rings.
+[02/21 22:14:23     37s] addRing command will disallow rings to go over rows.
+[02/21 22:14:23     37s] addRing command will consider rows while creating rings.
+[02/21 22:14:23     37s] The ring targets are set to core/block ring wires.
+[02/21 22:14:23     37s] addStripe will allow jog to connect padcore ring and block ring.
+[02/21 22:14:23     37s] Stripes will not extend to closest target.
+[02/21 22:14:23     37s] When breaking rings, the power planner will consider the existence of blocks.
+[02/21 22:14:23     37s] addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+[02/21 22:14:23     37s] The entire stripe set will break at the domain if one of the nets is not in the domain.
+[02/21 22:14:23     37s] Stripes will not be created over regions without power planning wires.
+[02/21 22:14:23     37s] Offset for stripe breaking is set to 0.
+[02/21 22:14:23     37s] Stripes will stop at the boundary of the specified area.
+[02/21 22:14:23     37s] AddStripe segment minimum length set to 1
+[02/21 22:14:23     37s] The power planner will set stripe antenna targets to none (no trimming allowed).
+[02/21 22:14:24     37s] Extraction setup Started 
+[02/21 22:14:24     37s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[02/21 22:14:24     37s] **WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
+[02/21 22:14:24     37s] Type 'man IMPEXT-6202' for more detail.
+[02/21 22:14:24     37s] Reading Capacitance Table File /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/tsmc013.capTbl ...
+[02/21 22:14:24     37s] Cap table was created using Encounter 04.20-s274_1.
+[02/21 22:14:24     37s] Process name: t013s8ml_fsg.
+[02/21 22:14:24     37s] Importing multi-corner RC tables ... 
+[02/21 22:14:24     37s] Summary of Active RC-Corners : 
+[02/21 22:14:24     37s]  
+[02/21 22:14:24     37s]  Analysis View: av_func_mode_max
+[02/21 22:14:24     37s]     RC-Corner Name        : RC_Corner
+[02/21 22:14:24     37s]     RC-Corner Index       : 0
+[02/21 22:14:24     37s]     RC-Corner Temperature : 25 Celsius
+[02/21 22:14:24     37s]     RC-Corner Cap Table   : '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/tsmc013.capTbl'
+[02/21 22:14:24     37s]     RC-Corner PreRoute Res Factor         : 1
+[02/21 22:14:24     37s]     RC-Corner PreRoute Cap Factor         : 1
+[02/21 22:14:24     37s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[02/21 22:14:24     37s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[02/21 22:14:24     37s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[02/21 22:14:24     37s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[02/21 22:14:24     37s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[02/21 22:14:24     37s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[02/21 22:14:24     37s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[02/21 22:14:24     37s]     RC-Corner Technology file: '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/RC_Corner/icecaps_8lm.tch'
+[02/21 22:14:24     37s]  
+[02/21 22:14:24     37s]  Analysis View: av_func_mode_min
+[02/21 22:14:24     37s]     RC-Corner Name        : RC_Corner
+[02/21 22:14:24     37s]     RC-Corner Index       : 0
+[02/21 22:14:24     37s]     RC-Corner Temperature : 25 Celsius
+[02/21 22:14:24     37s]     RC-Corner Cap Table   : '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/tsmc013.capTbl'
+[02/21 22:14:24     37s]     RC-Corner PreRoute Res Factor         : 1
+[02/21 22:14:24     37s]     RC-Corner PreRoute Cap Factor         : 1
+[02/21 22:14:24     37s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[02/21 22:14:24     37s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[02/21 22:14:24     37s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[02/21 22:14:24     37s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[02/21 22:14:24     37s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[02/21 22:14:24     37s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[02/21 22:14:24     37s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[02/21 22:14:24     37s]     RC-Corner Technology file: '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/RC_Corner/icecaps_8lm.tch'
+[02/21 22:14:24     37s] *Info: initialize multi-corner CTS.
+[02/21 22:14:25     38s] Reading timing constraints file '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/core_syn.sdc' ...
+[02/21 22:14:25     38s] Current (total cpu=0:00:38.9, real=0:00:39.0, peak res=1161.4M, current mem=1161.4M)
+[02/21 22:14:25     38s] **WARN: (TCLCMD-1014):	The SDC set_operating_conditions assertion is not supported. Please use the create_delay_corner command to specify the desired operating enviroment. Use the setAnalysisMode command to control single vs. bestCase/worstCase vs. on-chip variation timing analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/core_syn.sdc, Line 9).
+[02/21 22:14:25     38s] 
+[02/21 22:14:28     41s] **WARN: (TCLNL-330):	set_input_delay on clock root 'i_clk' is not supported. You should use the -source option to set_clock_latency to provide this offset. You can also use the global timing_allow_input_delay_on_clock_source to allow set_input_delay assertion to have an effect on clock source paths beginning at this clock root. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/core_syn.sdc, Line 12874).
+[02/21 22:14:28     41s] 
+[02/21 22:14:29     42s] INFO (CTE): Reading of timing constraints file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/core_syn.sdc completed, with 2 WARNING
+[02/21 22:14:29     42s] WARNING (CTE-25): Line: 11 of File /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/core_syn.sdc : Skipped unsupported command: set_max_area
+[02/21 22:14:29     42s] 
+[02/21 22:14:29     42s] 
+[02/21 22:14:29     42s] WARNING (CTE-25): Line: 8 of File /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/core_syn.sdc : Skipped unsupported command: set_units
+[02/21 22:14:29     42s] 
+[02/21 22:14:29     42s] 
+[02/21 22:14:29     42s] Ending "Constraint file reading stats" (total cpu=0:00:03.8, real=0:00:04.0, peak res=1189.0M, current mem=1189.0M)
+[02/21 22:14:29     42s] Current (total cpu=0:00:42.8, real=0:00:43.0, peak res=1189.0M, current mem=1189.0M)
+[02/21 22:14:29     42s] Creating Cell Server ...(0, 1, 1, 1)
+[02/21 22:14:29     42s] Summary for sequential cells identification: 
+[02/21 22:14:29     42s]   Identified SBFF number: 112
+[02/21 22:14:29     42s]   Identified MBFF number: 0
+[02/21 22:14:29     42s]   Identified SB Latch number: 0
+[02/21 22:14:29     42s]   Identified MB Latch number: 0
+[02/21 22:14:29     42s]   Not identified SBFF number: 8
+[02/21 22:14:29     42s]   Not identified MBFF number: 0
+[02/21 22:14:29     42s]   Not identified SB Latch number: 0
+[02/21 22:14:29     42s]   Not identified MB Latch number: 0
+[02/21 22:14:29     42s]   Number of sequential cells which are not FFs: 34
+[02/21 22:14:29     42s] Total number of combinational cells: 363
+[02/21 22:14:29     42s] Total number of sequential cells: 154
+[02/21 22:14:29     42s] Total number of tristate cells: 10
+[02/21 22:14:29     42s] Total number of level shifter cells: 0
+[02/21 22:14:29     42s] Total number of power gating cells: 0
+[02/21 22:14:29     42s] Total number of isolation cells: 0
+[02/21 22:14:29     42s] Total number of power switch cells: 0
+[02/21 22:14:29     42s] Total number of pulse generator cells: 0
+[02/21 22:14:29     42s] Total number of always on buffers: 0
+[02/21 22:14:29     42s] Total number of retention cells: 0
+[02/21 22:14:29     42s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 BUFX3 CLKBUFX2 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[02/21 22:14:29     42s] Total number of usable buffers: 16
+[02/21 22:14:29     42s] List of unusable buffers:
+[02/21 22:14:29     42s] Total number of unusable buffers: 0
+[02/21 22:14:29     42s] List of usable inverters: RFRDX2 RFRDX1 RFRDX4 CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[02/21 22:14:29     42s] Total number of usable inverters: 22
+[02/21 22:14:29     42s] List of unusable inverters:
+[02/21 22:14:29     42s] Total number of unusable inverters: 0
+[02/21 22:14:29     42s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[02/21 22:14:29     42s] Total number of identified usable delay cells: 8
+[02/21 22:14:29     42s] List of identified unusable delay cells:
+[02/21 22:14:29     42s] Total number of identified unusable delay cells: 0
+[02/21 22:14:29     42s] Creating Cell Server, finished. 
+[02/21 22:14:29     42s] 
+[02/21 22:14:29     42s] Deleting Cell Server ...
+[02/21 22:14:29     43s] % Begin Load floorplan data ... (date=02/21 22:14:29, mem=1191.5M)
+[02/21 22:14:29     43s] Reading floorplan file - DBS/powerplan.dat/core.fp.gz (mem = 1293.7M).
+[02/21 22:14:29     43s] % Begin Load floorplan data ... (date=02/21 22:14:29, mem=1191.6M)
+[02/21 22:14:29     43s] *info: reset 677269 existing net BottomPreferredLayer and AvoidDetour
+[02/21 22:14:31     44s] Deleting old partition specification.
+[02/21 22:14:31     44s] Set FPlanBox to (0 0 6966240 6956060)
+[02/21 22:14:31     44s] Generated pitch 0.41 in METAL7 is different from 0.615 defined in technology file in preferred direction.
+[02/21 22:14:31     44s]  ... processed partition successfully.
+[02/21 22:14:31     44s] Reading binary special route file DBS/powerplan.dat/core.fp.spr.gz (Created by Innovus v17.11-s080_1 on Sat Feb 21 21:58:02 2026, version: 1)
+[02/21 22:14:32     46s] Extracting standard cell pins and blockage ...... 
+[02/21 22:14:32     46s] Pin and blockage extraction finished
+[02/21 22:14:32     46s] % End Load floorplan data ... (date=02/21 22:14:32, total cpu=0:00:02.8, real=0:00:03.0, peak res=1274.5M, current mem=1274.5M)
+[02/21 22:14:32     46s] % End Load floorplan data ... (date=02/21 22:14:32, total cpu=0:00:02.9, real=0:00:03.0, peak res=1274.5M, current mem=1274.5M)
+[02/21 22:14:32     46s] % Begin Load SymbolTable ... (date=02/21 22:14:32, mem=1274.5M)
+[02/21 22:14:34     51s] % End Load SymbolTable ... (date=02/21 22:14:34, total cpu=0:00:05.0, real=0:00:02.0, peak res=1312.5M, current mem=1312.5M)
+[02/21 22:14:34     51s] % Begin Load placement data ... (date=02/21 22:14:34, mem=1310.6M)
+[02/21 22:14:34     51s] Reading placement file - DBS/powerplan.dat/core.place.gz.
+[02/21 22:14:34     51s] *** Checked 4 GNC rules.
+[02/21 22:14:34     51s] *** applyConnectGlobalNets disabled.
+[02/21 22:14:34     51s] ** Reading stdCellPlacement_binary (Created by Innovus v17.11-s080_1 on Sat Feb 21 21:58:04 2026, version# 1) ...
+[02/21 22:14:35     52s] *** Completed restorePlace (cpu=0:00:01.0 real=0:00:01.0 mem=1408.8M) ***
+[02/21 22:14:35     52s] Total net length = 6.626e+02 (3.313e+02 3.313e+02) (ext = 0.000e+00)
+[02/21 22:14:35     52s] % End Load placement data ... (date=02/21 22:14:35, total cpu=0:00:01.1, real=0:00:01.0, peak res=1312.6M, current mem=1312.6M)
+[02/21 22:14:35     52s] *** Checked 4 GNC rules.
+[02/21 22:14:35     52s] *** Applying global-net connections...
+[02/21 22:14:37     53s] *** Applied 4 GNC rules (cpu = 0:00:00.4)
+[02/21 22:14:37     53s] % Begin Load routing data ... (date=02/21 22:14:37, mem=1317.0M)
+[02/21 22:14:37     53s] Reading routing file - DBS/powerplan.dat/core.route.gz.
+[02/21 22:14:37     53s] Reading Innovus routing data (Created by Innovus v17.11-s080_1 on Sat Feb 21 21:58:05 2026 Format: 16.2) ...
+[02/21 22:14:39     58s] *** Total 675472 nets are successfully restored.
+[02/21 22:14:39     58s] *** Completed restoreRoute (cpu=0:00:04.2 real=0:00:02.0 mem=1423.6M) ***
+[02/21 22:14:39     58s] % End Load routing data ... (date=02/21 22:14:39, total cpu=0:00:04.3, real=0:00:02.0, peak res=1330.4M, current mem=1330.4M)
+[02/21 22:14:39     58s] Loading Drc markers ...
+[02/21 22:14:39     58s] ... 4 markers are loaded ...
+[02/21 22:14:39     58s] ... 4 geometry drc markers are loaded ...
+[02/21 22:14:39     58s] ... 0 antenna drc markers are loaded ...
+[02/21 22:14:39     58s] Reading property file DBS/powerplan.dat/core.prop
+[02/21 22:14:39     58s] *** Completed restoreProperty (cpu=0:00:00.2 real=0:00:00.0 mem=1423.6M) ***
+[02/21 22:14:43     62s] Set Default Input Pin Transition as 0.1 ps.
+[02/21 22:14:43     62s] **WARN: (GLOBAL-100):	Global 'timing_enable_default_delay_arc' has become obsolete. It will be removed in the next release.
+[02/21 22:14:43     62s] Updating RC grid for preRoute extraction ...
+[02/21 22:14:43     62s] Initializing multi-corner capacitance tables ... 
+[02/21 22:14:43     62s] Initializing multi-corner resistance tables ...
+[02/21 22:14:44     63s] % Begin Load power constraints ... (date=02/21 22:14:44, mem=1321.7M)
+[02/21 22:14:44     63s] % End Load power constraints ... (date=02/21 22:14:44, total cpu=0:00:00.0, real=0:00:00.0, peak res=1321.7M, current mem=1321.7M)
+[02/21 22:14:44     63s] Start generating vias ...
+[02/21 22:14:44     63s] #Skip building auto via since it is not turned on.
+[02/21 22:14:44     63s] Via generation completed.
+[02/21 22:14:44     63s] % Begin load AAE data ... (date=02/21 22:14:44, mem=1339.8M)
+[02/21 22:14:44     63s] % End load AAE data ... (date=02/21 22:14:44, total cpu=0:00:00.0, real=0:00:00.0, peak res=1339.8M, current mem=1329.7M)
+[02/21 22:14:44     63s] Creating Cell Server ...(0, 1, 1, 1)
+[02/21 22:14:44     63s] Summary for sequential cells identification: 
+[02/21 22:14:44     63s]   Identified SBFF number: 112
+[02/21 22:14:44     63s]   Identified MBFF number: 0
+[02/21 22:14:44     63s]   Identified SB Latch number: 0
+[02/21 22:14:44     63s]   Identified MB Latch number: 0
+[02/21 22:14:44     63s]   Not identified SBFF number: 8
+[02/21 22:14:44     63s]   Not identified MBFF number: 0
+[02/21 22:14:44     63s]   Not identified SB Latch number: 0
+[02/21 22:14:44     63s]   Not identified MB Latch number: 0
+[02/21 22:14:44     63s]   Number of sequential cells which are not FFs: 34
+[02/21 22:14:44     63s] Total number of combinational cells: 363
+[02/21 22:14:44     63s] Total number of sequential cells: 154
+[02/21 22:14:44     63s] Total number of tristate cells: 10
+[02/21 22:14:44     63s] Total number of level shifter cells: 0
+[02/21 22:14:44     63s] Total number of power gating cells: 0
+[02/21 22:14:44     63s] Total number of isolation cells: 0
+[02/21 22:14:44     63s] Total number of power switch cells: 0
+[02/21 22:14:44     63s] Total number of pulse generator cells: 0
+[02/21 22:14:44     63s] Total number of always on buffers: 0
+[02/21 22:14:44     63s] Total number of retention cells: 0
+[02/21 22:14:44     63s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 BUFX3 CLKBUFX2 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[02/21 22:14:44     63s] Total number of usable buffers: 16
+[02/21 22:14:44     63s] List of unusable buffers:
+[02/21 22:14:44     63s] Total number of unusable buffers: 0
+[02/21 22:14:44     63s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[02/21 22:14:44     63s] Total number of usable inverters: 19
+[02/21 22:14:44     63s] List of unusable inverters: RFRDX2 RFRDX1 RFRDX4
+[02/21 22:14:44     63s] Total number of unusable inverters: 3
+[02/21 22:14:44     63s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[02/21 22:14:44     63s] Total number of identified usable delay cells: 8
+[02/21 22:14:44     63s] List of identified unusable delay cells:
+[02/21 22:14:44     63s] Total number of identified unusable delay cells: 0
+[02/21 22:14:44     63s] Creating Cell Server, finished. 
+[02/21 22:14:44     63s] 
+[02/21 22:14:44     63s] Deleting Cell Server ...
+[02/21 22:14:44     63s] #% End load design ... (date=02/21 22:14:44, total cpu=0:00:40.5, real=0:00:32.0, peak res=1339.8M, current mem=1330.3M)
+[02/21 22:14:44     63s] 
+[02/21 22:14:44     63s] *** Summary of all messages that are not suppressed in this session:
+[02/21 22:14:44     63s] Severity  ID               Count  Summary                                  
+[02/21 22:14:44     63s] WARNING   IMPLF-44            21  Macro '%s' has no SIZE statement or a ze...
+[02/21 22:14:44     63s] WARNING   IMPLF-200          355  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[02/21 22:14:44     63s] WARNING   IMPLF-201          225  Pin '%s' in macro '%s' has no ANTENNADIF...
+[02/21 22:14:44     63s] WARNING   IMPLF-119           15  LAYER '%s' has been found in the databas...
+[02/21 22:14:44     63s] WARNING   IMPFP-3961           2  The techSite '%s' has no related standar...
+[02/21 22:14:44     63s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[02/21 22:14:44     63s] WARNING   IMPVL-159         1056  Pin '%s' of cell '%s' is defined in LEF ...
+[02/21 22:14:44     63s] WARNING   IMPPP-557            8  A single-layer VIARULE GENERATE for turn...
+[02/21 22:14:44     63s] WARNING   GLOBAL-100           2  Global '%s' has become obsolete. It will...
+[02/21 22:14:44     63s] WARNING   TCLCMD-1014          1  The SDC set_operating_conditions asserti...
+[02/21 22:14:44     63s] WARNING   TCLNL-330            1  set_input_delay on clock root '%s' is no...
+[02/21 22:14:44     63s] WARNING   TECHLIB-302         14  No function defined for cell '%s'. The c...
+[02/21 22:14:44     63s] WARNING   TECHLIB-436         20  Attribute '%s' on '%s' pin '%s' of cell ...
+[02/21 22:14:44     63s] *** Message Summary: 1721 warning(s), 0 error(s)
+[02/21 22:14:44     63s] 
+[02/21 22:16:39     77s] <CMD> uiSetTool move
+[02/21 22:16:41     78s] <CMD> selectPhyPin 3482.2700 0.0000 3482.4700 0.7200 2 {o_acc[995]}
+[02/21 22:16:42     78s] <CMD> editMove -0.2805 0.0195
+[02/21 22:16:48     78s] <CMD> shiftObject -side down -to die_box -group
+[02/21 22:16:49     79s] <CMD> deselectAll
+[02/21 22:16:49     79s] <CMD> selectPhyPin 3482.4000 -0.1000 3483.1200 0.1000 3 {o_acc[994]}
+[02/21 22:16:49     79s] <CMD> editMove -0.0195 0.156
+[02/21 22:16:51     79s] <CMD> shiftObject -side right -to die_box -group
+[02/21 22:16:53     79s] <CMD> fit
+[02/21 22:17:01     81s] <CMD> deselectAll
+[02/21 22:17:01     81s] <CMD> selectPhyPin 0.0000 3477.4500 0.7200 3477.6500 3 {o_acc[4210]}
+[02/21 22:17:02     81s] <CMD> editMove 0.0335 -0.4505
+[02/21 22:17:03     81s] <CMD> shiftObject -side left -to die_box -group
+[02/21 22:17:04     81s] <CMD> deselectAll
+[02/21 22:17:04     81s] <CMD> selectPhyPin -0.1000 3477.3100 0.1000 3478.0300 2 i_clk
+[02/21 22:17:04     81s] <CMD> editMove 0.159 -0.04
+[02/21 22:17:05     81s] <CMD> shiftObject -side up -to die_box -group
+[02/21 22:17:07     81s] <CMD> fit
+[02/21 22:17:13     83s] <CMD> deselectAll
+[02/21 22:17:13     83s] <CMD> selectMarker 0.0000 -0.1000 0.7200 0.0000 3 1 6
+[02/21 22:17:15     83s] <CMD> editMove 0.033 0.02
+[02/21 22:17:16     84s] <CMD> selectPhyPin 0.0000 -0.1000 0.7200 0.1000 3 {i_A[885]}
+[02/21 22:17:16     84s] <CMD> editMove 0.0 0.139
+[02/21 22:17:17     84s] <CMD> shiftObject -side left -to die_box -group
+[02/21 22:17:20     84s] <CMD> editMove 0.0995 0.046
+[02/21 22:17:21     84s] <CMD> shiftObject -side left -to die_box -group
+[02/21 22:17:22     84s] <CMD> deselectAll
+[02/21 22:17:22     84s] <CMD> selectPhyPin 0.9850 0.0000 1.1850 0.7200 2 {o_acc[4208]}
+[02/21 22:17:23     85s] <CMD> editMove 0.477 0.0065
+[02/21 22:17:25     85s] <CMD> shiftObject -side down -to die_box -group
+[02/21 22:17:26     85s] <CMD> deselectAll
+[02/21 22:17:26     85s] <CMD> selectPhyPin -0.1000 0.0000 0.1000 0.7200 2 {o_acc[4209]}
+[02/21 22:17:27     85s] <CMD> editMove 0.888 0.04
+[02/21 22:17:28     85s] <CMD> shiftObject -side down -to die_box -group
+[02/21 22:17:38     86s] <CMD> verify_drc
+[02/21 22:17:38     86s]  *** Starting Verify DRC (MEM: 1602.8) ***
+[02/21 22:17:38     86s] 
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[0] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[1] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[2] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[3] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[4] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[5] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[6] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[7] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[8] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[9] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[10] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[11] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[12] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[13] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[14] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN QA[15] in CELL_VIEW RF2SH64x16 does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRUW24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRUW24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRUW16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRUW16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRUW12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRUW12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRUW08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRUW08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRU24SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRU24SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRU24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRU24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRU16SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRU16SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRU16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRU16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRU12SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRU12SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRU12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRU12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRU08SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRU08SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRU08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRU08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRT24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRT16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRT12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRT08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRO24CDG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRO16CDG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRO12CDG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRO08CDG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRDW24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRDW24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRDW16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRDW16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRDW12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRDW12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRDW08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRDW08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRD24SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRD24SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRD24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRD24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRD16SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRD16SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRD16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRD16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRD12SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRD12SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRD12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRD12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRD08SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRD08SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRD08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRD08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRB24SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRB24SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRB24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRB24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRB16SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRB16SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRB16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRB16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRB12SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRB12SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRB12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRB12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRB08SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRB08SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PRB08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PRB08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN XC in CELL_VIEW PDXOE3DG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN XOUT in CELL_VIEW PDXOE3DG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN XC in CELL_VIEW PDXOE2DG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN XOUT in CELL_VIEW PDXOE2DG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN XC in CELL_VIEW PDXOE1DG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN XOUT in CELL_VIEW PDXOE1DG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN XOUT in CELL_VIEW PDXO03DG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN XC in CELL_VIEW PDXO03DG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN XOUT in CELL_VIEW PDXO02DG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN XC in CELL_VIEW PDXO02DG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN XOUT in CELL_VIEW PDXO01DG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN XC in CELL_VIEW PDXO01DG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDUWDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDUW24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDUW24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDUW16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDUW16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDUW12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDUW12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDUW08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDUW08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDUW04DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDUW04DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDUW02DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDUW02DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDUSDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDUDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDU24SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDU24SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDU24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDU24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDU16SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDU16SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDU16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDU16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDU12SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDU12SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDU12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDU12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDU08SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDU08SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDU08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDU08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDU04SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDU04SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDU04DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDU04DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDU02SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDU02SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDU02DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDU02DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDT24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDT16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDT12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDT08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDT04DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDT02DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDO24CDG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDO16CDG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDO12CDG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDO08CDG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDO04CDG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDO02CDG does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDISDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDIDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDDWDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDDW24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDDW24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDDW16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDDW16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDDW12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDDW12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDDW08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDDW08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDDW04DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDDW04DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDDW02DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDDW02DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDDSDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDDDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDD24SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDD24SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDD24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDD24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDD16SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDD16SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDD16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDD16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDD12SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDD12SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDD12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDD12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDD08SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDD08SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDD08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDD08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDD04SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDD04SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDD04DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDD04DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDD02SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDD02SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDD02DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDD02DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDB24SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDB24SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDB24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDB24DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDB16SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDB16SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDB16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDB16DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDB12SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDB12SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDB12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDB12DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDB08SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDB08SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDB08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDB08DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDB04SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDB04SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDB04DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDB04DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDB02SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDB02SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PDB02DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PDB02DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PCORNERDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PCI66SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PCI66SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PCI66DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PCI66DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PCI33SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PCI33SDGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN C in CELL_VIEW PCI33DGZ does not have antenna diff area.
+[02/21 22:17:38     86s] #WARNING (NRDB-728) PIN PAD in CELL_VIEW PCI33DGZ does not have antenna diff area.
+[02/21 22:17:39     88s]   VERIFY DRC ...... Starting Verification
+[02/21 22:17:39     88s]   VERIFY DRC ...... Initializing
+[02/21 22:17:39     88s]   VERIFY DRC ...... Deleting Existing Violations
+[02/21 22:17:39     88s]   VERIFY DRC ...... Creating Sub-Areas
+[02/21 22:17:39     88s]   VERIFY DRC ...... Using new threading
+[02/21 22:17:39     88s]   VERIFY DRC ...... Sub-Area: {0.000 0.000 195.840 195.840} 1 of 324
+[02/21 22:17:39     88s]   VERIFY DRC ...... Sub-Area : 1 complete 0 Viols.
+[02/21 22:17:39     88s]   VERIFY DRC ...... Sub-Area: {195.840 0.000 391.680 195.840} 2 of 324
+[02/21 22:17:39     88s]   VERIFY DRC ...... Sub-Area : 2 complete 0 Viols.
+[02/21 22:17:39     88s]   VERIFY DRC ...... Sub-Area: {391.680 0.000 587.520 195.840} 3 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 3 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {587.520 0.000 783.360 195.840} 4 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 4 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {783.360 0.000 979.200 195.840} 5 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 5 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {979.200 0.000 1175.040 195.840} 6 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 6 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {1175.040 0.000 1370.880 195.840} 7 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 7 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {1370.880 0.000 1566.720 195.840} 8 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 8 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {1566.720 0.000 1762.560 195.840} 9 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 9 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {1762.560 0.000 1958.400 195.840} 10 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 10 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {1958.400 0.000 2154.240 195.840} 11 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 11 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {2154.240 0.000 2350.080 195.840} 12 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 12 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {2350.080 0.000 2545.920 195.840} 13 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 13 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {2545.920 0.000 2741.760 195.840} 14 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 14 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {2741.760 0.000 2937.600 195.840} 15 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 15 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {2937.600 0.000 3133.440 195.840} 16 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 16 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {3133.440 0.000 3329.280 195.840} 17 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 17 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {3329.280 0.000 3483.120 195.840} 18 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 18 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {0.000 195.840 195.840 391.680} 19 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 19 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {195.840 195.840 391.680 391.680} 20 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 20 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {391.680 195.840 587.520 391.680} 21 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 21 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {587.520 195.840 783.360 391.680} 22 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 22 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {783.360 195.840 979.200 391.680} 23 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 23 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {979.200 195.840 1175.040 391.680} 24 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 24 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {1175.040 195.840 1370.880 391.680} 25 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 25 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {1370.880 195.840 1566.720 391.680} 26 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 26 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {1566.720 195.840 1762.560 391.680} 27 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 27 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {1762.560 195.840 1958.400 391.680} 28 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 28 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {1958.400 195.840 2154.240 391.680} 29 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 29 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {2154.240 195.840 2350.080 391.680} 30 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 30 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {2350.080 195.840 2545.920 391.680} 31 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 31 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {2545.920 195.840 2741.760 391.680} 32 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 32 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {2741.760 195.840 2937.600 391.680} 33 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 33 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {2937.600 195.840 3133.440 391.680} 34 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 34 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {3133.440 195.840 3329.280 391.680} 35 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 35 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {3329.280 195.840 3483.120 391.680} 36 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 36 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {0.000 391.680 195.840 587.520} 37 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 37 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {195.840 391.680 391.680 587.520} 38 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 38 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {391.680 391.680 587.520 587.520} 39 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 39 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {587.520 391.680 783.360 587.520} 40 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 40 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {783.360 391.680 979.200 587.520} 41 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 41 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {979.200 391.680 1175.040 587.520} 42 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 42 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {1175.040 391.680 1370.880 587.520} 43 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 43 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {1370.880 391.680 1566.720 587.520} 44 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 44 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {1566.720 391.680 1762.560 587.520} 45 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 45 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {1762.560 391.680 1958.400 587.520} 46 of 324
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area : 46 complete 0 Viols.
+[02/21 22:17:40     88s]   VERIFY DRC ...... Sub-Area: {1958.400 391.680 2154.240 587.520} 47 of 324
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area : 47 complete 0 Viols.
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area: {2154.240 391.680 2350.080 587.520} 48 of 324
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area : 48 complete 0 Viols.
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area: {2350.080 391.680 2545.920 587.520} 49 of 324
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area : 49 complete 0 Viols.
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area: {2545.920 391.680 2741.760 587.520} 50 of 324
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area : 50 complete 0 Viols.
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area: {2741.760 391.680 2937.600 587.520} 51 of 324
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area : 51 complete 0 Viols.
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area: {2937.600 391.680 3133.440 587.520} 52 of 324
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area : 52 complete 0 Viols.
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area: {3133.440 391.680 3329.280 587.520} 53 of 324
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area : 53 complete 0 Viols.
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area: {3329.280 391.680 3483.120 587.520} 54 of 324
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area : 54 complete 0 Viols.
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area: {0.000 587.520 195.840 783.360} 55 of 324
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area : 55 complete 0 Viols.
+[02/21 22:17:40     89s]   VERIFY DRC ...... Sub-Area: {195.840 587.520 391.680 783.360} 56 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 56 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {391.680 587.520 587.520 783.360} 57 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 57 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {587.520 587.520 783.360 783.360} 58 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 58 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {783.360 587.520 979.200 783.360} 59 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 59 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {979.200 587.520 1175.040 783.360} 60 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 60 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {1175.040 587.520 1370.880 783.360} 61 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 61 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {1370.880 587.520 1566.720 783.360} 62 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 62 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {1566.720 587.520 1762.560 783.360} 63 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 63 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {1762.560 587.520 1958.400 783.360} 64 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 64 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {1958.400 587.520 2154.240 783.360} 65 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 65 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {2154.240 587.520 2350.080 783.360} 66 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 66 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {2350.080 587.520 2545.920 783.360} 67 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 67 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {2545.920 587.520 2741.760 783.360} 68 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 68 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {2741.760 587.520 2937.600 783.360} 69 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 69 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {2937.600 587.520 3133.440 783.360} 70 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 70 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {3133.440 587.520 3329.280 783.360} 71 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 71 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {3329.280 587.520 3483.120 783.360} 72 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 72 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {0.000 783.360 195.840 979.200} 73 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 73 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {195.840 783.360 391.680 979.200} 74 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 74 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {391.680 783.360 587.520 979.200} 75 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 75 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {587.520 783.360 783.360 979.200} 76 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 76 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {783.360 783.360 979.200 979.200} 77 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 77 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {979.200 783.360 1175.040 979.200} 78 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 78 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {1175.040 783.360 1370.880 979.200} 79 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 79 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {1370.880 783.360 1566.720 979.200} 80 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 80 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {1566.720 783.360 1762.560 979.200} 81 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 81 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {1762.560 783.360 1958.400 979.200} 82 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 82 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {1958.400 783.360 2154.240 979.200} 83 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 83 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {2154.240 783.360 2350.080 979.200} 84 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 84 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {2350.080 783.360 2545.920 979.200} 85 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 85 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {2545.920 783.360 2741.760 979.200} 86 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 86 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {2741.760 783.360 2937.600 979.200} 87 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 87 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {2937.600 783.360 3133.440 979.200} 88 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 88 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {3133.440 783.360 3329.280 979.200} 89 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 89 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {3329.280 783.360 3483.120 979.200} 90 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 90 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {0.000 979.200 195.840 1175.040} 91 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 91 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {195.840 979.200 391.680 1175.040} 92 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 92 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {391.680 979.200 587.520 1175.040} 93 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 93 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {587.520 979.200 783.360 1175.040} 94 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 94 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {783.360 979.200 979.200 1175.040} 95 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 95 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {979.200 979.200 1175.040 1175.040} 96 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 96 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {1175.040 979.200 1370.880 1175.040} 97 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 97 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {1370.880 979.200 1566.720 1175.040} 98 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 98 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {1566.720 979.200 1762.560 1175.040} 99 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 99 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {1762.560 979.200 1958.400 1175.040} 100 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 100 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {1958.400 979.200 2154.240 1175.040} 101 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 101 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {2154.240 979.200 2350.080 1175.040} 102 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 102 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {2350.080 979.200 2545.920 1175.040} 103 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 103 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {2545.920 979.200 2741.760 1175.040} 104 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 104 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {2741.760 979.200 2937.600 1175.040} 105 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 105 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {2937.600 979.200 3133.440 1175.040} 106 of 324
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area : 106 complete 0 Viols.
+[02/21 22:17:41     89s]   VERIFY DRC ...... Sub-Area: {3133.440 979.200 3329.280 1175.040} 107 of 324
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area : 107 complete 0 Viols.
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area: {3329.280 979.200 3483.120 1175.040} 108 of 324
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area : 108 complete 0 Viols.
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area: {0.000 1175.040 195.840 1370.880} 109 of 324
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area : 109 complete 0 Viols.
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area: {195.840 1175.040 391.680 1370.880} 110 of 324
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area : 110 complete 0 Viols.
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area: {391.680 1175.040 587.520 1370.880} 111 of 324
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area : 111 complete 0 Viols.
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area: {587.520 1175.040 783.360 1370.880} 112 of 324
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area : 112 complete 0 Viols.
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area: {783.360 1175.040 979.200 1370.880} 113 of 324
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area : 113 complete 0 Viols.
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area: {979.200 1175.040 1175.040 1370.880} 114 of 324
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area : 114 complete 0 Viols.
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area: {1175.040 1175.040 1370.880 1370.880} 115 of 324
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area : 115 complete 0 Viols.
+[02/21 22:17:41     90s]   VERIFY DRC ...... Sub-Area: {1370.880 1175.040 1566.720 1370.880} 116 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 116 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {1566.720 1175.040 1762.560 1370.880} 117 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 117 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {1762.560 1175.040 1958.400 1370.880} 118 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 118 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {1958.400 1175.040 2154.240 1370.880} 119 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 119 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {2154.240 1175.040 2350.080 1370.880} 120 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 120 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {2350.080 1175.040 2545.920 1370.880} 121 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 121 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {2545.920 1175.040 2741.760 1370.880} 122 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 122 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {2741.760 1175.040 2937.600 1370.880} 123 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 123 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {2937.600 1175.040 3133.440 1370.880} 124 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 124 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {3133.440 1175.040 3329.280 1370.880} 125 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 125 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {3329.280 1175.040 3483.120 1370.880} 126 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 126 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {0.000 1370.880 195.840 1566.720} 127 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 127 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {195.840 1370.880 391.680 1566.720} 128 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 128 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {391.680 1370.880 587.520 1566.720} 129 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 129 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {587.520 1370.880 783.360 1566.720} 130 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 130 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {783.360 1370.880 979.200 1566.720} 131 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 131 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {979.200 1370.880 1175.040 1566.720} 132 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 132 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {1175.040 1370.880 1370.880 1566.720} 133 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 133 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {1370.880 1370.880 1566.720 1566.720} 134 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 134 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {1566.720 1370.880 1762.560 1566.720} 135 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 135 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {1762.560 1370.880 1958.400 1566.720} 136 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 136 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {1958.400 1370.880 2154.240 1566.720} 137 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 137 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {2154.240 1370.880 2350.080 1566.720} 138 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 138 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {2350.080 1370.880 2545.920 1566.720} 139 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 139 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {2545.920 1370.880 2741.760 1566.720} 140 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 140 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {2741.760 1370.880 2937.600 1566.720} 141 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 141 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {2937.600 1370.880 3133.440 1566.720} 142 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 142 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {3133.440 1370.880 3329.280 1566.720} 143 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 143 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {3329.280 1370.880 3483.120 1566.720} 144 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 144 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {0.000 1566.720 195.840 1762.560} 145 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 145 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {195.840 1566.720 391.680 1762.560} 146 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 146 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {391.680 1566.720 587.520 1762.560} 147 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 147 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {587.520 1566.720 783.360 1762.560} 148 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 148 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {783.360 1566.720 979.200 1762.560} 149 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 149 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {979.200 1566.720 1175.040 1762.560} 150 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 150 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {1175.040 1566.720 1370.880 1762.560} 151 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 151 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {1370.880 1566.720 1566.720 1762.560} 152 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 152 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {1566.720 1566.720 1762.560 1762.560} 153 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 153 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {1762.560 1566.720 1958.400 1762.560} 154 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 154 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {1958.400 1566.720 2154.240 1762.560} 155 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 155 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {2154.240 1566.720 2350.080 1762.560} 156 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 156 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {2350.080 1566.720 2545.920 1762.560} 157 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 157 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {2545.920 1566.720 2741.760 1762.560} 158 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 158 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {2741.760 1566.720 2937.600 1762.560} 159 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 159 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {2937.600 1566.720 3133.440 1762.560} 160 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 160 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {3133.440 1566.720 3329.280 1762.560} 161 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 161 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {3329.280 1566.720 3483.120 1762.560} 162 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 162 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {0.000 1762.560 195.840 1958.400} 163 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 163 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {195.840 1762.560 391.680 1958.400} 164 of 324
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area : 164 complete 0 Viols.
+[02/21 22:17:42     90s]   VERIFY DRC ...... Sub-Area: {391.680 1762.560 587.520 1958.400} 165 of 324
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area : 165 complete 0 Viols.
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area: {587.520 1762.560 783.360 1958.400} 166 of 324
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area : 166 complete 0 Viols.
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area: {783.360 1762.560 979.200 1958.400} 167 of 324
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area : 167 complete 0 Viols.
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area: {979.200 1762.560 1175.040 1958.400} 168 of 324
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area : 168 complete 0 Viols.
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area: {1175.040 1762.560 1370.880 1958.400} 169 of 324
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area : 169 complete 0 Viols.
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area: {1370.880 1762.560 1566.720 1958.400} 170 of 324
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area : 170 complete 0 Viols.
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area: {1566.720 1762.560 1762.560 1958.400} 171 of 324
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area : 171 complete 0 Viols.
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area: {1762.560 1762.560 1958.400 1958.400} 172 of 324
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area : 172 complete 0 Viols.
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area: {1958.400 1762.560 2154.240 1958.400} 173 of 324
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area : 173 complete 0 Viols.
+[02/21 22:17:42     91s]   VERIFY DRC ...... Sub-Area: {2154.240 1762.560 2350.080 1958.400} 174 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 174 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {2350.080 1762.560 2545.920 1958.400} 175 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 175 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {2545.920 1762.560 2741.760 1958.400} 176 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 176 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {2741.760 1762.560 2937.600 1958.400} 177 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 177 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {2937.600 1762.560 3133.440 1958.400} 178 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 178 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {3133.440 1762.560 3329.280 1958.400} 179 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 179 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {3329.280 1762.560 3483.120 1958.400} 180 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 180 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {0.000 1958.400 195.840 2154.240} 181 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 181 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {195.840 1958.400 391.680 2154.240} 182 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 182 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {391.680 1958.400 587.520 2154.240} 183 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 183 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {587.520 1958.400 783.360 2154.240} 184 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 184 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {783.360 1958.400 979.200 2154.240} 185 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 185 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {979.200 1958.400 1175.040 2154.240} 186 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 186 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {1175.040 1958.400 1370.880 2154.240} 187 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 187 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {1370.880 1958.400 1566.720 2154.240} 188 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 188 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {1566.720 1958.400 1762.560 2154.240} 189 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 189 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {1762.560 1958.400 1958.400 2154.240} 190 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 190 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {1958.400 1958.400 2154.240 2154.240} 191 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 191 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {2154.240 1958.400 2350.080 2154.240} 192 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 192 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {2350.080 1958.400 2545.920 2154.240} 193 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 193 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {2545.920 1958.400 2741.760 2154.240} 194 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 194 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {2741.760 1958.400 2937.600 2154.240} 195 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 195 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {2937.600 1958.400 3133.440 2154.240} 196 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 196 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {3133.440 1958.400 3329.280 2154.240} 197 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 197 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {3329.280 1958.400 3483.120 2154.240} 198 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 198 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {0.000 2154.240 195.840 2350.080} 199 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 199 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {195.840 2154.240 391.680 2350.080} 200 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 200 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {391.680 2154.240 587.520 2350.080} 201 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 201 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {587.520 2154.240 783.360 2350.080} 202 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 202 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {783.360 2154.240 979.200 2350.080} 203 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 203 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {979.200 2154.240 1175.040 2350.080} 204 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 204 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {1175.040 2154.240 1370.880 2350.080} 205 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 205 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {1370.880 2154.240 1566.720 2350.080} 206 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 206 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {1566.720 2154.240 1762.560 2350.080} 207 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 207 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {1762.560 2154.240 1958.400 2350.080} 208 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 208 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {1958.400 2154.240 2154.240 2350.080} 209 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 209 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {2154.240 2154.240 2350.080 2350.080} 210 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 210 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {2350.080 2154.240 2545.920 2350.080} 211 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 211 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {2545.920 2154.240 2741.760 2350.080} 212 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 212 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {2741.760 2154.240 2937.600 2350.080} 213 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 213 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {2937.600 2154.240 3133.440 2350.080} 214 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 214 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {3133.440 2154.240 3329.280 2350.080} 215 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 215 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {3329.280 2154.240 3483.120 2350.080} 216 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 216 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {0.000 2350.080 195.840 2545.920} 217 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 217 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {195.840 2350.080 391.680 2545.920} 218 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 218 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {391.680 2350.080 587.520 2545.920} 219 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 219 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {587.520 2350.080 783.360 2545.920} 220 of 324
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area : 220 complete 0 Viols.
+[02/21 22:17:43     91s]   VERIFY DRC ...... Sub-Area: {783.360 2350.080 979.200 2545.920} 221 of 324
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area : 221 complete 0 Viols.
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area: {979.200 2350.080 1175.040 2545.920} 222 of 324
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area : 222 complete 0 Viols.
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area: {1175.040 2350.080 1370.880 2545.920} 223 of 324
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area : 223 complete 0 Viols.
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area: {1370.880 2350.080 1566.720 2545.920} 224 of 324
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area : 224 complete 0 Viols.
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area: {1566.720 2350.080 1762.560 2545.920} 225 of 324
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area : 225 complete 0 Viols.
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area: {1762.560 2350.080 1958.400 2545.920} 226 of 324
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area : 226 complete 0 Viols.
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area: {1958.400 2350.080 2154.240 2545.920} 227 of 324
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area : 227 complete 0 Viols.
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area: {2154.240 2350.080 2350.080 2545.920} 228 of 324
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area : 228 complete 0 Viols.
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area: {2350.080 2350.080 2545.920 2545.920} 229 of 324
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area : 229 complete 0 Viols.
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area: {2545.920 2350.080 2741.760 2545.920} 230 of 324
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area : 230 complete 0 Viols.
+[02/21 22:17:43     92s]   VERIFY DRC ...... Sub-Area: {2741.760 2350.080 2937.600 2545.920} 231 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 231 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {2937.600 2350.080 3133.440 2545.920} 232 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 232 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {3133.440 2350.080 3329.280 2545.920} 233 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 233 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {3329.280 2350.080 3483.120 2545.920} 234 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 234 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {0.000 2545.920 195.840 2741.760} 235 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 235 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {195.840 2545.920 391.680 2741.760} 236 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 236 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {391.680 2545.920 587.520 2741.760} 237 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 237 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {587.520 2545.920 783.360 2741.760} 238 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 238 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {783.360 2545.920 979.200 2741.760} 239 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 239 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {979.200 2545.920 1175.040 2741.760} 240 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 240 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {1175.040 2545.920 1370.880 2741.760} 241 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 241 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {1370.880 2545.920 1566.720 2741.760} 242 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 242 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {1566.720 2545.920 1762.560 2741.760} 243 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 243 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {1762.560 2545.920 1958.400 2741.760} 244 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 244 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {1958.400 2545.920 2154.240 2741.760} 245 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 245 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {2154.240 2545.920 2350.080 2741.760} 246 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 246 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {2350.080 2545.920 2545.920 2741.760} 247 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 247 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {2545.920 2545.920 2741.760 2741.760} 248 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 248 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {2741.760 2545.920 2937.600 2741.760} 249 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 249 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {2937.600 2545.920 3133.440 2741.760} 250 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 250 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {3133.440 2545.920 3329.280 2741.760} 251 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 251 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {3329.280 2545.920 3483.120 2741.760} 252 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 252 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {0.000 2741.760 195.840 2937.600} 253 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 253 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {195.840 2741.760 391.680 2937.600} 254 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 254 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {391.680 2741.760 587.520 2937.600} 255 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 255 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {587.520 2741.760 783.360 2937.600} 256 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 256 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {783.360 2741.760 979.200 2937.600} 257 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 257 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {979.200 2741.760 1175.040 2937.600} 258 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 258 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {1175.040 2741.760 1370.880 2937.600} 259 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 259 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {1370.880 2741.760 1566.720 2937.600} 260 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 260 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {1566.720 2741.760 1762.560 2937.600} 261 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 261 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {1762.560 2741.760 1958.400 2937.600} 262 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 262 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {1958.400 2741.760 2154.240 2937.600} 263 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 263 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {2154.240 2741.760 2350.080 2937.600} 264 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 264 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {2350.080 2741.760 2545.920 2937.600} 265 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 265 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {2545.920 2741.760 2741.760 2937.600} 266 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 266 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {2741.760 2741.760 2937.600 2937.600} 267 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 267 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {2937.600 2741.760 3133.440 2937.600} 268 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 268 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {3133.440 2741.760 3329.280 2937.600} 269 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 269 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {3329.280 2741.760 3483.120 2937.600} 270 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 270 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {0.000 2937.600 195.840 3133.440} 271 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 271 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {195.840 2937.600 391.680 3133.440} 272 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 272 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {391.680 2937.600 587.520 3133.440} 273 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 273 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {587.520 2937.600 783.360 3133.440} 274 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 274 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {783.360 2937.600 979.200 3133.440} 275 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 275 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {979.200 2937.600 1175.040 3133.440} 276 of 324
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area : 276 complete 0 Viols.
+[02/21 22:17:44     92s]   VERIFY DRC ...... Sub-Area: {1175.040 2937.600 1370.880 3133.440} 277 of 324
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area : 277 complete 0 Viols.
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area: {1370.880 2937.600 1566.720 3133.440} 278 of 324
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area : 278 complete 0 Viols.
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area: {1566.720 2937.600 1762.560 3133.440} 279 of 324
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area : 279 complete 0 Viols.
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area: {1762.560 2937.600 1958.400 3133.440} 280 of 324
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area : 280 complete 0 Viols.
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area: {1958.400 2937.600 2154.240 3133.440} 281 of 324
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area : 281 complete 0 Viols.
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area: {2154.240 2937.600 2350.080 3133.440} 282 of 324
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area : 282 complete 0 Viols.
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area: {2350.080 2937.600 2545.920 3133.440} 283 of 324
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area : 283 complete 0 Viols.
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area: {2545.920 2937.600 2741.760 3133.440} 284 of 324
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area : 284 complete 0 Viols.
+[02/21 22:17:44     93s]   VERIFY DRC ...... Sub-Area: {2741.760 2937.600 2937.600 3133.440} 285 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 285 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {2937.600 2937.600 3133.440 3133.440} 286 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 286 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {3133.440 2937.600 3329.280 3133.440} 287 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 287 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {3329.280 2937.600 3483.120 3133.440} 288 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 288 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {0.000 3133.440 195.840 3329.280} 289 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 289 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {195.840 3133.440 391.680 3329.280} 290 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 290 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {391.680 3133.440 587.520 3329.280} 291 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 291 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {587.520 3133.440 783.360 3329.280} 292 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 292 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {783.360 3133.440 979.200 3329.280} 293 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 293 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {979.200 3133.440 1175.040 3329.280} 294 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 294 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {1175.040 3133.440 1370.880 3329.280} 295 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 295 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {1370.880 3133.440 1566.720 3329.280} 296 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 296 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {1566.720 3133.440 1762.560 3329.280} 297 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 297 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {1762.560 3133.440 1958.400 3329.280} 298 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 298 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {1958.400 3133.440 2154.240 3329.280} 299 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 299 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {2154.240 3133.440 2350.080 3329.280} 300 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 300 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {2350.080 3133.440 2545.920 3329.280} 301 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 301 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {2545.920 3133.440 2741.760 3329.280} 302 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 302 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {2741.760 3133.440 2937.600 3329.280} 303 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 303 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {2937.600 3133.440 3133.440 3329.280} 304 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 304 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {3133.440 3133.440 3329.280 3329.280} 305 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 305 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {3329.280 3133.440 3483.120 3329.280} 306 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 306 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {0.000 3329.280 195.840 3478.030} 307 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 307 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {195.840 3329.280 391.680 3478.030} 308 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 308 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {391.680 3329.280 587.520 3478.030} 309 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 309 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {587.520 3329.280 783.360 3478.030} 310 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 310 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {783.360 3329.280 979.200 3478.030} 311 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 311 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {979.200 3329.280 1175.040 3478.030} 312 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 312 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {1175.040 3329.280 1370.880 3478.030} 313 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 313 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {1370.880 3329.280 1566.720 3478.030} 314 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 314 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {1566.720 3329.280 1762.560 3478.030} 315 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 315 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {1762.560 3329.280 1958.400 3478.030} 316 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 316 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {1958.400 3329.280 2154.240 3478.030} 317 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 317 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {2154.240 3329.280 2350.080 3478.030} 318 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 318 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {2350.080 3329.280 2545.920 3478.030} 319 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 319 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {2545.920 3329.280 2741.760 3478.030} 320 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 320 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {2741.760 3329.280 2937.600 3478.030} 321 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 321 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {2937.600 3329.280 3133.440 3478.030} 322 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 322 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {3133.440 3329.280 3329.280 3478.030} 323 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 323 complete 0 Viols.
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area: {3329.280 3329.280 3483.120 3478.030} 324 of 324
+[02/21 22:17:45     93s]   VERIFY DRC ...... Sub-Area : 324 complete 0 Viols.
+[02/21 22:17:45     93s] 
+[02/21 22:17:45     93s]   Verification Complete : 0 Viols.
+[02/21 22:17:45     93s] 
+[02/21 22:17:45     93s]  *** End Verify DRC (CPU: 0:00:05.9  ELAPSED TIME: 6.00  MEM: 5.0M) ***
+[02/21 22:17:45     93s] 
+[02/21 22:18:02     95s] <CMD> saveDesign DBS/powerplan
+[02/21 22:18:03     95s] #% Begin save design ... (date=02/21 22:18:02, mem=1417.5M)
+[02/21 22:18:03     96s] % Begin Save netlist data ... (date=02/21 22:18:03, mem=1418.1M)
+[02/21 22:18:03     96s] Writing Binary DB to DBS/powerplan.dat.tmp/core.v.bin in single-threaded mode...
+[02/21 22:18:05     98s] % End Save netlist data ... (date=02/21 22:18:05, total cpu=0:00:02.5, real=0:00:02.0, peak res=1445.5M, current mem=1445.5M)
+[02/21 22:18:05     98s] % Begin Save AAE data ... (date=02/21 22:18:05, mem=1445.5M)
+[02/21 22:18:05     98s] Saving AAE Data ...
+[02/21 22:18:05     98s] % End Save AAE data ... (date=02/21 22:18:05, total cpu=0:00:00.0, real=0:00:00.0, peak res=1445.5M, current mem=1445.5M)
+[02/21 22:18:06     98s] % Begin Save clock tree data ... (date=02/21 22:18:06, mem=1445.9M)
+[02/21 22:18:06     98s] % End Save clock tree data ... (date=02/21 22:18:06, total cpu=0:00:00.0, real=0:00:00.0, peak res=1445.9M, current mem=1445.9M)
+[02/21 22:18:06     98s] Saving preference file DBS/powerplan.dat.tmp/gui.pref.tcl ...
+[02/21 22:18:06     98s] Saving mode setting ...
+[02/21 22:18:06     98s] Saving global file ...
+[02/21 22:18:08    100s] % Begin Save floorplan data ... (date=02/21 22:18:08, mem=1446.9M)
+[02/21 22:18:08    100s] Saving floorplan file ...
+[02/21 22:18:10    101s] % End Save floorplan data ... (date=02/21 22:18:10, total cpu=0:00:01.8, real=0:00:02.0, peak res=1447.4M, current mem=1447.4M)
+[02/21 22:18:10    101s] Saving Drc markers ...
+[02/21 22:18:10    101s] ... No Drc file written since there is no markers found.
+[02/21 22:18:10    101s] % Begin Save placement data ... (date=02/21 22:18:10, mem=1447.4M)
+[02/21 22:18:10    101s] ** Saving stdCellPlacement_binary (version# 1) ...
+[02/21 22:18:10    102s] *** Completed savePlace (cpu=0:00:00.1 real=0:00:00.0 mem=1659.3M) ***
+[02/21 22:18:10    102s] % End Save placement data ... (date=02/21 22:18:10, total cpu=0:00:00.2, real=0:00:00.0, peak res=1448.2M, current mem=1448.2M)
+[02/21 22:18:10    102s] % Begin Save routing data ... (date=02/21 22:18:10, mem=1448.2M)
+[02/21 22:18:10    102s] Saving route file ...
+[02/21 22:18:13    104s] *** Completed saveRoute (cpu=0:00:02.0 real=0:00:03.0 mem=1659.3M) ***
+[02/21 22:18:13    104s] % End Save routing data ... (date=02/21 22:18:13, total cpu=0:00:02.1, real=0:00:03.0, peak res=1448.5M, current mem=1448.5M)
+[02/21 22:18:13    104s] Saving property file DBS/powerplan.dat.tmp/core.prop
+[02/21 22:18:15    105s] *** Completed saveProperty (cpu=0:00:01.8 real=0:00:02.0 mem=1659.3M) ***
+[02/21 22:18:15    106s] % Begin Save power constraints data ... (date=02/21 22:18:15, mem=1448.7M)
+[02/21 22:18:15    106s] % End Save power constraints data ... (date=02/21 22:18:15, total cpu=0:00:00.0, real=0:00:00.0, peak res=1448.8M, current mem=1448.8M)
+[02/21 22:18:16    106s] Generated self-contained design powerplan.dat.tmp
+[02/21 22:18:16    106s] #% End save design ... (date=02/21 22:18:16, total cpu=0:00:10.5, real=0:00:13.0, peak res=1448.9M, current mem=1448.9M)
+[02/21 22:18:16    106s] *** Message Summary: 0 warning(s), 0 error(s)
+[02/21 22:18:16    106s] 
+[02/21 22:18:26    107s] 
+[02/21 22:18:26    107s] *** Memory Usage v#1 (Current mem = 1660.953M, initial mem = 179.633M) ***
+[02/21 22:18:26    107s] 
+[02/21 22:18:26    107s] *** Summary of all messages that are not suppressed in this session:
+[02/21 22:18:26    107s] Severity  ID               Count  Summary                                  
+[02/21 22:18:26    107s] WARNING   IMPLF-44            21  Macro '%s' has no SIZE statement or a ze...
+[02/21 22:18:26    107s] WARNING   IMPLF-200          355  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[02/21 22:18:26    107s] WARNING   IMPLF-201          225  Pin '%s' in macro '%s' has no ANTENNADIF...
+[02/21 22:18:26    107s] WARNING   IMPLF-119           15  LAYER '%s' has been found in the databas...
+[02/21 22:18:26    107s] WARNING   IMPFP-3961           2  The techSite '%s' has no related standar...
+[02/21 22:18:26    107s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[02/21 22:18:26    107s] WARNING   IMPVL-159         1056  Pin '%s' of cell '%s' is defined in LEF ...
+[02/21 22:18:26    107s] WARNING   IMPPP-557            8  A single-layer VIARULE GENERATE for turn...
+[02/21 22:18:26    107s] WARNING   GLOBAL-100           2  Global '%s' has become obsolete. It will...
+[02/21 22:18:26    107s] WARNING   TCLCMD-1014          1  The SDC set_operating_conditions asserti...
+[02/21 22:18:26    107s] WARNING   TCLNL-330            1  set_input_delay on clock root '%s' is no...
+[02/21 22:18:26    107s] WARNING   TECHLIB-302         14  No function defined for cell '%s'. The c...
+[02/21 22:18:26    107s] WARNING   TECHLIB-436         20  Attribute '%s' on '%s' pin '%s' of cell ...
+[02/21 22:18:26    107s] *** Message Summary: 1721 warning(s), 0 error(s)
+[02/21 22:18:26    107s] 
+[02/21 22:18:26    107s] --- Ending "Innovus" (totcpu=0:01:48, real=0:04:40, mem=1661.0M) ---

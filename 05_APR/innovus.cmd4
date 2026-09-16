@@ -1,0 +1,99 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Sat Feb 21 22:19:52 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v17.11-s080_1 (64bit) 08/04/2017 11:13 (Linux 2.6.18-194.el5)
+#@(#)CDS: NanoRoute 17.11-s080_1 NR170721-2155/17_11-UB (database version 2.30, 390.7.1) {superthreading v1.44}
+#@(#)CDS: AAE 17.11-s034 (64bit) 08/04/2017 (Linux 2.6.18-194.el5)
+#@(#)CDS: CTE 17.11-s053_1 () Aug  1 2017 23:31:41 ( )
+#@(#)CDS: SYNTECH 17.11-s012_1 () Jul 21 2017 02:29:12 ( )
+#@(#)CDS: CPE v17.11-s095
+#@(#)CDS: IQRC/TQRC 16.1.1-s215 (64bit) Thu Jul  6 20:18:10 PDT 2017 (Linux 2.6.18-194.el5)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+restoreDesign DBS/powerplan.dat core
+createBasicPathGroups -expanded
+place_opt_design
+saveDesign DBS/place core
+setOptMode -fixCap true -fixTran true -fixFanoutLoad true
+optDesign -preCTS
+saveDesign DBS/place core
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -preCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix core_preCTS -outDir timingReports
+update_constraint_mode -name func_mode -sdc_files design_data/core_cts.sdc
+create_ccopt_clock_tree_spec -file ./ccopt.spec
+ccopt_check_and_flatten_ilms_no_restore
+create_ccopt_clock_tree -name i_clk -source i_clk -no_skew_group
+set_ccopt_property clock_period -pin i_clk 6.25
+create_ccopt_skew_group -name i_clk/func_mode -sources i_clk -auto_sinks
+set_ccopt_property include_source_latency -skew_group i_clk/func_mode true
+set_ccopt_property extracted_from_clock_name -skew_group i_clk/func_mode i_clk
+set_ccopt_property extracted_from_constraint_mode_name -skew_group i_clk/func_mode func_mode
+set_ccopt_property extracted_from_delay_corners -skew_group i_clk/func_mode {Delay_Corner_max Delay_Corner_min}
+check_ccopt_clock_tree_convergence
+get_ccopt_property auto_design_state_for_ilms
+ccopt_design -cts
+saveDesign DBS/cts core
+setOptMode -fixCap true -fixTran true -fixFanoutLoad true
+optDesign -postCTS
+saveDesign DBS/cts core
+setOptMode -fixCap true -fixTran true -fixFanoutLoad true
+optDesign -postCTS -hold
+saveDesign DBS/cts core
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix core_postCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -hold -pathReports -slackReports -numPaths 50 -prefix core_postCTS -outDir timingReports
+addTieHiLo -cell {TIEHI TIELO} -prefix LTIE
+setNanoRouteMode -quiet -routeInsertAntennaDiode 1
+setNanoRouteMode -quiet -routeAntennaCellName ANTENNA
+setNanoRouteMode -quiet -timingEngine {}
+setNanoRouteMode -quiet -routeWithTimingDriven 1
+setNanoRouteMode -quiet -routeWithSiDriven 1
+setNanoRouteMode -quiet -routeTdrEffort 10
+setNanoRouteMode -quiet -routeWithSiPostRouteFix 0
+setNanoRouteMode -quiet -drouteStartIteration default
+setNanoRouteMode -quiet -routeTopRoutingLayer default
+setNanoRouteMode -quiet -routeBottomRoutingLayer default
+setNanoRouteMode -quiet -drouteEndIteration default
+setNanoRouteMode -quiet -routeWithTimingDriven true
+setNanoRouteMode -quiet -routeWithSiDriven true
+setNanoRouteMode -drouteFixAntenna 1
+routeDesign -globalDetail -viaOpt -wireOpt
+clearDrc
+saveDesign DBS/route core
+setAnalysisMode -cppr both -clockGatingCheck true -timeBorrowing true -useOutputPinCap true -sequentialConstProp false -timingSelfLoopsNoSkew false -enableMultipleDriveNet true -clkSrcPath true -warn true -usefulSkew true -analysisType onChipVariation -log true
+setOptMode -fixCap true -fixTran true -fixFanoutLoad true
+optDesign -postRoute
+saveDesign DBS/route core
+setAnalysisMode -cppr both -clockGatingCheck true -timeBorrowing true -useOutputPinCap true -sequentialConstProp false -timingSelfLoopsNoSkew false -enableMultipleDriveNet true -clkSrcPath true -warn true -usefulSkew true -analysisType onChipVariation -log true
+setOptMode -fixCap true -fixTran true -fixFanoutLoad true
+optDesign -postRoute -hold
+saveDesign DBS/route core
+setAnalysisMode -cppr both -clockGatingCheck true -timeBorrowing true -useOutputPinCap true -sequentialConstProp false -timingSelfLoopsNoSkew false -enableMultipleDriveNet true -clkSrcPath true -warn true -usefulSkew true -analysisType onChipVariation -log true
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postRoute -pathReports -drvReports -slackReports -numPaths 50 -prefix core_postRoute -outDir timingReports
+setAnalysisMode -cppr both -clockGatingCheck true -timeBorrowing true -useOutputPinCap true -sequentialConstProp false -timingSelfLoopsNoSkew false -enableMultipleDriveNet true -clkSrcPath true -warn true -usefulSkew true -analysisType onChipVariation -log true
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postRoute -hold -pathReports -slackReports -numPaths 50 -prefix core_postRoute -outDir timingReports
+addFiller -cell FILL1 FILL2 FILL4 FILL8 FILL16 FILL32 FILL64 -prefix FILLER
+clearDrc
+verify_drc
+verifyConnectivity -type all -error 1000 -warning 50
+verifyProcessAntenna -reportfile core.antenna.rpt -error 1000
+saveNetlist Netlist/core_apr.v
+saveDesign DBS/final core
+setAnalysisMode -analysisType bcwc
+write_sdf  -max_view av_func_mode_max -min_view av_func_mode_min -edges noedge -splitsetuphold -remashold -splitrecrem -min_period_edges none Netlist/core_apr.sdf
+report_area -depth 5 > ./Report/area_hierarchy.rpt
+report_timing -max_path 5   > ./Report/timing_report.rpt
+report_area -depth 5
+report_timing -max_path 5   
+summaryReport -noHtml -outfile ./Report/summaryReport.rpt
+get_proto_model -type_match {flex_module flex_instgroup blackbox} -committed -name -tcl
+unplaceAllInsts
+editDelete -type signal

@@ -1,0 +1,871 @@
+[02/22 18:43:19      0s] 
+[02/22 18:43:19      0s] Cadence Innovus(TM) Implementation System.
+[02/22 18:43:19      0s] Copyright 2017 Cadence Design Systems, Inc. All rights reserved worldwide.
+[02/22 18:43:19      0s] 
+[02/22 18:43:19      0s] Version:	v17.11-s080_1, built Fri Aug 4 11:13:11 PDT 2017
+[02/22 18:43:19      0s] Options:	
+[02/22 18:43:19      0s] Date:		Sun Feb 22 18:43:19 2026
+[02/22 18:43:19      0s] Host:		cad39 (x86_64 w/Linux 3.10.0-1160.88.1.el7.x86_64) (6cores*24cpus*Intel(R) Xeon(R) CPU E5-2620 v2 @ 2.10GHz 15360KB)
+[02/22 18:43:19      0s] OS:		CentOS Linux release 7.9.2009 (Core)
+[02/22 18:43:19      0s] 
+[02/22 18:43:19      0s] License:
+[02/22 18:43:19      1s] 		invs	Innovus Implementation System	17.1	checkout succeeded
+[02/22 18:43:19      1s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[02/22 18:43:42     22s] @(#)CDS: Innovus v17.11-s080_1 (64bit) 08/04/2017 11:13 (Linux 2.6.18-194.el5)
+[02/22 18:43:42     22s] @(#)CDS: NanoRoute 17.11-s080_1 NR170721-2155/17_11-UB (database version 2.30, 390.7.1) {superthreading v1.44}
+[02/22 18:43:42     22s] @(#)CDS: AAE 17.11-s034 (64bit) 08/04/2017 (Linux 2.6.18-194.el5)
+[02/22 18:43:42     22s] @(#)CDS: CTE 17.11-s053_1 () Aug  1 2017 23:31:41 ( )
+[02/22 18:43:42     22s] @(#)CDS: SYNTECH 17.11-s012_1 () Jul 21 2017 02:29:12 ( )
+[02/22 18:43:42     22s] @(#)CDS: CPE v17.11-s095
+[02/22 18:43:42     22s] @(#)CDS: IQRC/TQRC 16.1.1-s215 (64bit) Thu Jul  6 20:18:10 PDT 2017 (Linux 2.6.18-194.el5)
+[02/22 18:43:42     22s] @(#)CDS: OA 22.50-p063 Fri Feb  3 19:45:13 2017
+[02/22 18:43:42     22s] @(#)CDS: SGN 10.10-p124 (19-Aug-2014) (64 bit executable)
+[02/22 18:43:42     22s] @(#)CDS: RCDB 11.10
+[02/22 18:43:42     22s] --- Running on cad39 (x86_64 w/Linux 3.10.0-1160.88.1.el7.x86_64) (6cores*24cpus*Intel(R) Xeon(R) CPU E5-2620 v2 @ 2.10GHz 15360KB) ---
+[02/22 18:43:42     22s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_9111_cad39_b0504072_Jo5MFG.
+
+[02/22 18:43:42     22s] Change the soft stacksize limit to 0.2%RAM (257 mbytes). Set global soft_stack_size_limit to change the value.
+[02/22 18:43:43     23s] 
+[02/22 18:43:43     23s] **INFO:  MMMC transition support version v31-84 
+[02/22 18:43:43     23s] 
+[02/22 18:43:43     23s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[02/22 18:43:43     23s] <CMD> suppressMessage ENCEXT-2799
+[02/22 18:43:43     23s] <CMD> getDrawView
+[02/22 18:43:43     23s] <CMD> loadWorkspace -name Physical
+[02/22 18:43:43     23s] <CMD> win
+[02/22 18:44:13     26s] <CMD> encMessage warning 0
+[02/22 18:44:13     26s] Suppress "**WARN ..." messages.
+[02/22 18:44:13     26s] <CMD> encMessage debug 0
+[02/22 18:44:13     26s] <CMD> encMessage info 0
+[02/22 18:44:14     26s] **WARN: (GLOBAL-100):	Global 'timing_enable_default_delay_arc' has become obsolete. It will be removed in the next release.
+[02/22 18:44:14     27s] **WARN: (IMPLF-119):	LAYER 'METAL1' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/22 18:44:14     27s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/22 18:44:14     27s] **WARN: (IMPLF-119):	LAYER 'METAL2' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/22 18:44:14     27s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/22 18:44:14     27s] **WARN: (IMPLF-119):	LAYER 'METAL3' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/22 18:44:14     27s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/22 18:44:14     27s] **WARN: (IMPLF-119):	LAYER 'METAL4' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/22 18:44:14     27s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/22 18:44:14     27s] **WARN: (IMPLF-119):	LAYER 'METAL5' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/22 18:44:14     27s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/22 18:44:14     27s] **WARN: (IMPLF-119):	LAYER 'METAL6' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/22 18:44:14     27s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/22 18:44:14     27s] **WARN: (IMPLF-119):	LAYER 'METAL7' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/22 18:44:14     27s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/22 18:44:14     27s] **WARN: (IMPLF-119):	LAYER 'METAL8' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/22 18:44:14     27s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/22 18:44:14     27s] **WARN: (IMPLF-119):	LAYER 'VIA12' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/22 18:44:14     27s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/22 18:44:14     27s] **WARN: (IMPLF-119):	LAYER 'VIA23' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/22 18:44:14     27s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/22 18:44:14     27s] **WARN: (IMPLF-119):	LAYER 'VIA34' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/22 18:44:14     27s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/22 18:44:14     27s] **WARN: (IMPLF-119):	LAYER 'VIA45' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/22 18:44:14     27s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/22 18:44:14     27s] **WARN: (IMPLF-119):	LAYER 'VIA56' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/22 18:44:14     27s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/22 18:44:14     27s] **WARN: (IMPLF-119):	LAYER 'VIA67' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/22 18:44:14     27s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/22 18:44:14     27s] **WARN: (IMPLF-119):	LAYER 'VIA78' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/22 18:44:14     27s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PDC0102CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PDC0204CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PDC0408CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PDC1216CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PDS0102CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PDS0204CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PDS0408CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PDS1216CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PRC0102CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PRC0204CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PRC0408CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PRC1216CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PRS0102CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PRS0204CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PRS0408CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PRS1216CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PVDD1CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PVSS1CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PVSS3CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (IMPLF-44):	Macro 'PXOE1CDG' has no SIZE statement or a zero SIZE
+[02/22 18:44:14     27s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/22 18:44:14     27s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/22 18:44:14     27s] is not loaded in the Innovus database and cannot be used in the
+[02/22 18:44:14     27s] netlist.
+[02/22 18:44:14     27s] **WARN: (EMS-27):	Message (IMPLF-44) has exceeded the current message display limit of 20.
+[02/22 18:44:14     27s] To increase the message display limit, refer to the product command reference manual.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'AA[0]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'AA[1]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'AA[2]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'AA[3]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'AA[4]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'AA[5]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'AB[0]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'AB[1]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'AB[2]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'AB[3]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'AB[4]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'AB[5]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'CENA' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'CENB' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'CLKA' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'CLKB' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'DB[0]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'DB[10]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'DB[11]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-200):	Pin 'DB[12]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (EMS-27):	Message (IMPLF-200) has exceeded the current message display limit of 20.
+[02/22 18:44:14     27s] To increase the message display limit, refer to the product command reference manual.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[0]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[10]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[11]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[12]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[13]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[14]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[15]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[1]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[2]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[3]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[4]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[5]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[6]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[7]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[8]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'QA[9]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'PAD' in macro 'PRUW24DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'C' in macro 'PRUW24DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'PAD' in macro 'PRUW16DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (IMPLF-201):	Pin 'C' in macro 'PRUW16DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/22 18:44:14     27s] **WARN: (EMS-27):	Message (IMPLF-201) has exceeded the current message display limit of 20.
+[02/22 18:44:14     27s] To increase the message display limit, refer to the product command reference manual.
+[02/22 18:44:14     27s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM1 GENERATE.
+[02/22 18:44:14     27s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM2 GENERATE.
+[02/22 18:44:14     27s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM3 GENERATE.
+[02/22 18:44:14     27s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM4 GENERATE.
+[02/22 18:44:14     27s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM5 GENERATE.
+[02/22 18:44:14     27s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM6 GENERATE.
+[02/22 18:44:14     27s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM7 GENERATE.
+[02/22 18:44:14     27s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM8 GENERATE.
+[02/22 18:44:14     27s] Loading view definition file from /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/viewDefinition.tcl
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0' of cell 'ACCSHCINX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1' of cell 'ACCSHCINX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0' of cell 'ACCSHCINX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1' of cell 'ACCSHCINX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSIHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSIHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSIHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSIHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ACHCINX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ACHCINX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CON' of cell 'ACHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CON' of cell 'ACHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'S' of cell 'ADDFHX1' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ADDFHX1' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'S' of cell 'ADDFHX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:14     27s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ADDFHX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:15     28s] **WARN: (TECHLIB-302):	No function defined for cell 'HOLDX1'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/22 18:44:16     28s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS3DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/22 18:44:16     28s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/22 18:44:16     28s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/22 18:44:16     28s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD2POC'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/22 18:44:16     28s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/22 18:44:16     28s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/22 18:44:17     30s] **WARN: (TECHLIB-302):	No function defined for cell 'HOLDX1'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/fast.lib)
+[02/22 18:44:17     30s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS3DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/22 18:44:17     30s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/22 18:44:17     30s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/22 18:44:17     30s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD2POC'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/22 18:44:17     30s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/22 18:44:17     30s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/22 18:44:17     30s] *** End library_loading (cpu=0.05min, real=0.05min, mem=21.0M, fe_cpu=0.51min, fe_real=0.98min, fe_mem=549.9M) ***
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X4' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X4' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X2' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X2' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X4' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X4' is defined in LEF but not in the timing library.
+[02/22 18:44:17     30s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[02/22 18:44:17     30s] To increase the message display limit, refer to the product command reference manual.
+[02/22 18:44:23     39s] *** Netlist is unique.
+[02/22 18:44:25     40s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[02/22 18:44:25     40s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[02/22 18:44:26     42s] Loading preference file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/gui.pref.tcl ...
+[02/22 18:44:26     42s] **WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+[02/22 18:44:26     42s] **WARN: (IMPOPT-3602):	The specified path group name reg2out is not defined.
+[02/22 18:44:26     42s] **WARN: (IMPOPT-3602):	The specified path group name in2reg is not defined.
+[02/22 18:44:26     42s] **WARN: (IMPOPT-3602):	The specified path group name in2out is not defined.
+[02/22 18:44:26     42s] **WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+[02/22 18:44:27     43s] **WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
+[02/22 18:44:34     50s] **WARN: (IMPSYC-2):	Timing information is not defined for cell ANTENNA; Check the timing library (.lib) file and make sure the timing information exists for the cell and you can run the checkTimingLibrary command to verify if the timing library has complete information after the design is loaded.
+[02/22 18:45:06     94s] **WARN: (GLOBAL-100):	Global 'timing_enable_default_delay_arc' has become obsolete. It will be removed in the next release.
+[02/22 18:45:10     97s] Loading path group file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/mmmc/pathgroup.sdc ...
+[02/22 18:45:35    114s] <CMD> setDrawView place
+[02/22 18:45:38    116s] <CMD> selectWire 376.4100 1090.7050 376.6100 1149.5350 4 u_mac/n87967
+[02/22 18:45:44    117s] <CMD> deselectAll
+[02/22 18:45:44    117s] <CMD> selectWire 373.6500 1084.1450 373.8500 1114.2750 4 u_mac/n175033
+[02/22 18:45:50    120s] <CMD> deselectAll
+[02/22 18:45:50    120s] <CMD> selectWire 64.8600 15.5800 72.8600 3462.4500 2 VDD
+[02/22 18:45:51    120s] <CMD> deselectAll
+[02/22 18:45:51    120s] <CMD> selectWire 92.3600 816.0050 92.5600 825.6350 6 {i_A[217]}
+[02/22 18:45:54    120s] <CMD> deselectAll
+[02/22 18:45:54    120s] **ERROR: (IMPSYT-6000):	No Object Selected.
+[02/22 18:45:58    120s] <CMD> selectWire 379.6300 1020.5950 379.8300 1189.7150 6 u_mac/n166703
+[02/22 18:46:07    121s] <CMD> setLayerPreference violation -isVisible 1
+[02/22 18:46:07    121s] <CMD> violationBrowser -all -no_display_false
+[02/22 18:47:10    143s] <CMD> deselectAll
+[02/22 18:47:10    143s] <CMD> selectWire 373.6500 1118.5850 375.2300 1118.7850 3 u_mac/FE_OFN5841_n317435
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM0 -isVisible 0
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM1 -isVisible 0
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM2Cont -isVisible 0
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM2 -isVisible 0
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM3Cont -isVisible 0
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM3 -isVisible 0
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM4Cont -isVisible 0
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM4 -isVisible 0
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM5Cont -isVisible 0
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM5 -isVisible 0
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM6Cont -isVisible 0
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM6 -isVisible 0
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM7Cont -isVisible 0
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM7 -isVisible 0
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM8Cont -isVisible 0
+[02/22 18:48:25    160s] <CMD> setLayerPreference allM8 -isVisible 0
+[02/22 18:48:31    161s] <CMD> setLayerPreference allM3 -isVisible 1
+[02/22 18:48:34    162s] <CMD> setLayerPreference allM4Cont -isVisible 1
+[02/22 18:48:37    163s] <CMD> setLayerPreference allM4 -isVisible 1
+[02/22 18:48:40    164s] <CMD> setLayerPreference allM4 -isVisible 0
+[02/22 18:49:03    168s] <CMD> setLayerPreference pinObj -isVisible 1
+[02/22 18:49:03    168s] <CMD> setLayerPreference cellBlkgObj -isVisible 1
+[02/22 18:49:03    168s] <CMD> setLayerPreference layoutObj -isVisible 1
+[02/22 18:49:05    169s] <CMD> setLayerPreference pinObj -isVisible 0
+[02/22 18:49:05    169s] <CMD> setLayerPreference cellBlkgObj -isVisible 0
+[02/22 18:49:05    169s] <CMD> setLayerPreference layoutObj -isVisible 0
+[02/22 18:49:12    171s] <CMD> setLayerPreference obstruct -isVisible 0
+[02/22 18:49:12    171s] <CMD> setLayerPreference screen -isVisible 0
+[02/22 18:49:12    171s] <CMD> setLayerPreference macroOnly -isVisible 0
+[02/22 18:49:12    171s] <CMD> setLayerPreference layerBlk -isVisible 0
+[02/22 18:49:12    171s] <CMD> setLayerPreference fillBlk -isVisible 0
+[02/22 18:49:12    171s] <CMD> setLayerPreference trimBlk -isVisible 0
+[02/22 18:49:12    171s] <CMD> setLayerPreference drcRegion -isVisible 0
+[02/22 18:49:12    171s] <CMD> setLayerPreference blockHalo -isVisible 0
+[02/22 18:49:12    171s] <CMD> setLayerPreference routingHalo -isVisible 0
+[02/22 18:49:12    171s] <CMD> setLayerPreference lithoHalo -isVisible 0
+[02/22 18:49:12    171s] <CMD> setLayerPreference blkLink -isVisible 0
+[02/22 18:49:13    172s] <CMD> setLayerPreference sitePattern -isVisible 1
+[02/22 18:49:13    172s] <CMD> setLayerPreference macroSitePattern -isVisible 1
+[02/22 18:49:15    173s] <CMD> setLayerPreference overlapMacro -isVisible 1
+[02/22 18:49:15    173s] <CMD> setLayerPreference overlapGuide -isVisible 1
+[02/22 18:49:15    173s] <CMD> setLayerPreference overlapBlk -isVisible 1
+[02/22 18:49:17    174s] <CMD> setLayerPreference relFPlan -isVisible 0
+[02/22 18:49:17    174s] <CMD> setLayerPreference sdpGroup -isVisible 0
+[02/22 18:49:17    174s] <CMD> setLayerPreference sdpConnect -isVisible 0
+[02/22 18:49:17    174s] <CMD> setLayerPreference sizeBlkg -isVisible 0
+[02/22 18:49:17    174s] <CMD> setLayerPreference resizeFPLine1 -isVisible 0
+[02/22 18:49:17    174s] <CMD> setLayerPreference resizeFPLine2 -isVisible 0
+[02/22 18:49:17    174s] <CMD> setLayerPreference congTag -isVisible 0
+[02/22 18:49:17    174s] <CMD> setLayerPreference ioSlot -isVisible 0
+[02/22 18:49:17    174s] <CMD> setLayerPreference overlapMacro -isVisible 0
+[02/22 18:49:17    174s] <CMD> setLayerPreference overlapGuide -isVisible 0
+[02/22 18:49:17    174s] <CMD> setLayerPreference overlapBlk -isVisible 0
+[02/22 18:49:17    174s] <CMD> setLayerPreference datapath -isVisible 0
+[02/22 18:49:19    174s] <CMD> setLayerPreference hinst -isVisible 0
+[02/22 18:49:19    174s] <CMD> setLayerPreference guide -isVisible 0
+[02/22 18:49:19    174s] <CMD> setLayerPreference fence -isVisible 0
+[02/22 18:49:19    174s] <CMD> setLayerPreference region -isVisible 0
+[02/22 18:49:19    174s] <CMD> setLayerPreference partition -isVisible 0
+[02/22 18:49:28    176s] <CMD> setLayerPreference instanceCell -isVisible 0
+[02/22 18:49:28    176s] <CMD> setLayerPreference instanceFunction -isVisible 0
+[02/22 18:49:28    176s] <CMD> setLayerPreference instanceStatus -isVisible 0
+[02/22 18:49:52    179s] <CMD> setLayerPreference allM0 -isVisible 1
+[02/22 18:49:52    179s] <CMD> setLayerPreference allM1 -isVisible 1
+[02/22 18:49:52    179s] <CMD> setLayerPreference allM2Cont -isVisible 1
+[02/22 18:49:52    179s] <CMD> setLayerPreference allM2 -isVisible 1
+[02/22 18:49:52    179s] <CMD> setLayerPreference allM3Cont -isVisible 1
+[02/22 18:49:52    179s] <CMD> setLayerPreference allM4 -isVisible 1
+[02/22 18:49:52    179s] <CMD> setLayerPreference allM5Cont -isVisible 1
+[02/22 18:49:52    179s] <CMD> setLayerPreference allM5 -isVisible 1
+[02/22 18:49:52    179s] <CMD> setLayerPreference allM6Cont -isVisible 1
+[02/22 18:49:52    179s] <CMD> setLayerPreference allM6 -isVisible 1
+[02/22 18:49:52    179s] <CMD> setLayerPreference allM7Cont -isVisible 1
+[02/22 18:49:52    179s] <CMD> setLayerPreference allM7 -isVisible 1
+[02/22 18:49:52    179s] <CMD> setLayerPreference allM8Cont -isVisible 1
+[02/22 18:49:52    179s] <CMD> setLayerPreference allM8 -isVisible 1
+[02/22 18:51:08    197s] <CMD> deselectAll
+[02/22 18:51:08    197s] <CMD> selectWire 375.0300 985.7450 375.2300 1420.1350 6 u_mac/FE_OFN5285_n5061
+[02/22 18:51:27    200s] <CMD> deselectAll
+[02/22 18:51:27    200s] <CMD> selectWire 375.0300 985.7450 375.2300 1420.1350 6 u_mac/FE_OFN5285_n5061
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM0 -isVisible 0
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM1 -isVisible 0
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM2Cont -isVisible 0
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM2 -isVisible 0
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM3Cont -isVisible 0
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM3 -isVisible 0
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM4Cont -isVisible 0
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM4 -isVisible 0
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM5Cont -isVisible 0
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM5 -isVisible 0
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM6Cont -isVisible 0
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM6 -isVisible 0
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM7Cont -isVisible 0
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM7 -isVisible 0
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM8Cont -isVisible 0
+[02/22 18:51:32    201s] <CMD> setLayerPreference allM8 -isVisible 0
+[02/22 18:51:34    201s] <CMD> setLayerPreference allM4 -isVisible 1
+[02/22 18:51:35    201s] <CMD> deselectAll
+[02/22 18:51:35    201s] <CMD> selectWire 375.0300 1112.8450 375.2300 1121.2450 4 u_mac/mult_x_2147_a_2_
+[02/22 18:51:48    203s] <CMD> zoomBox 374.525 1118.28 375.795 1119.745
+[02/22 18:51:49    203s] <CMD> gui_select -rect {375.117 1119.626 375.098 1119.645}
+[02/22 18:52:36    208s] <CMD> selectWire 375.0300 1112.8450 375.2300 1121.2450 4 u_mac/mult_x_2147_a_2_
+[02/22 18:52:59    213s] <CMD> setLayerPreference allM0 -isVisible 1
+[02/22 18:52:59    213s] <CMD> setLayerPreference allM1 -isVisible 1
+[02/22 18:52:59    213s] <CMD> setLayerPreference allM2Cont -isVisible 1
+[02/22 18:52:59    213s] <CMD> setLayerPreference allM2 -isVisible 1
+[02/22 18:52:59    213s] <CMD> setLayerPreference allM3Cont -isVisible 1
+[02/22 18:52:59    213s] <CMD> setLayerPreference allM3 -isVisible 1
+[02/22 18:52:59    213s] <CMD> setLayerPreference allM4Cont -isVisible 1
+[02/22 18:52:59    213s] <CMD> setLayerPreference allM5Cont -isVisible 1
+[02/22 18:52:59    213s] <CMD> setLayerPreference allM5 -isVisible 1
+[02/22 18:52:59    213s] <CMD> setLayerPreference allM6Cont -isVisible 1
+[02/22 18:52:59    213s] <CMD> setLayerPreference allM6 -isVisible 1
+[02/22 18:52:59    213s] <CMD> setLayerPreference allM7Cont -isVisible 1
+[02/22 18:52:59    213s] <CMD> setLayerPreference allM7 -isVisible 1
+[02/22 18:52:59    213s] <CMD> setLayerPreference allM8Cont -isVisible 1
+[02/22 18:52:59    213s] <CMD> setLayerPreference allM8 -isVisible 1
+[02/22 18:53:21    215s] <CMD> deselectAll
+[02/22 18:53:21    215s] <CMD> selectWire 367.2100 1118.3800 373.8500 1118.5800 3 u_mac/FE_OFN5841_n317435
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM0 -isVisible 0
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM1 -isVisible 0
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM2Cont -isVisible 0
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM2 -isVisible 0
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM3Cont -isVisible 0
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM3 -isVisible 0
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM4Cont -isVisible 0
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM4 -isVisible 0
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM5Cont -isVisible 0
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM5 -isVisible 0
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM6Cont -isVisible 0
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM6 -isVisible 0
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM7Cont -isVisible 0
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM7 -isVisible 0
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM8Cont -isVisible 0
+[02/22 18:53:57    222s] <CMD> setLayerPreference allM8 -isVisible 0
+[02/22 18:53:59    222s] <CMD> setLayerPreference allM4 -isVisible 1
+[02/22 18:54:12    225s] <CMD> uiSetTool cutWire
+[02/22 18:54:13    225s] <CMD> set layerNameNoAbbreviation 0
+[02/22 18:54:13    225s] <CMD> set layerNameNoAbbreviation 1
+[02/22 18:54:15    225s] <CMD> editCutWire -only_visible_wires -line { 351.824 1077.122 352.551 1077.122 }
+[02/22 18:54:15    225s] Cut-line is auto-snapped from (351.824000 1077.122000 352.551000 1077.122000) to (351.825000 1077.120000 352.550000 1077.120000).
+[02/22 18:54:16    225s] <CMD> set layerNameNoAbbreviation 0
+[02/22 18:54:16    225s] <CMD> set layerNameNoAbbreviation 1
+[02/22 18:54:17    225s] <CMD> editCutWire -only_visible_wires -line { 351.851 1067.109 352.443 1067.109 }
+[02/22 18:54:17    225s] Cut-line is auto-snapped from (351.851000 1067.109000 352.443000 1067.109000) to (351.850000 1067.110000 352.445000 1067.110000).
+[02/22 18:54:20    225s] <CMD> uiSetTool select
+[02/22 18:54:21    226s] <CMD> deselectAll
+[02/22 18:54:21    226s] <CMD> selectWire 352.0300 1066.9250 352.2300 1077.3750 4 u_mac/FE_OFN5841_n317435
+[02/22 18:54:28    226s] <CMD> setEdit -layer_horizontal METAL1
+[02/22 18:54:28    226s] <CMD> setEdit -layer_vertical METAL1
+[02/22 18:54:32    227s] <CMD> setEdit -layer_vertical METAL6
+[02/22 18:54:35    227s] <CMD> editChangeLayer
+[02/22 18:54:46    228s] <CMD> setLayerPreference allM5Cont -isVisible 1
+[02/22 18:54:47    229s] <CMD> setLayerPreference allM5 -isVisible 1
+[02/22 18:54:47    229s] <CMD> setLayerPreference allM6Cont -isVisible 1
+[02/22 18:54:49    229s] <CMD> setLayerPreference allM6 -isVisible 1
+[02/22 18:54:55    229s] <CMD> undo
+[02/22 18:55:14    232s] <CMD> uiSetTool move
+[02/22 18:55:16    232s] <CMD> deselectAll
+[02/22 18:55:16    232s] <CMD> selectWire 352.0300 1039.8650 352.2300 1735.4250 6 u_mac/n137265
+[02/22 18:55:18    232s] <CMD> editMove 0.4395 -0.01
+[02/22 18:55:29    235s] <CMD> undo
+[02/22 18:55:35    236s] <CMD> setLayerPreference allM5Cont -isVisible 0
+[02/22 18:55:36    236s] <CMD> setLayerPreference allM5 -isVisible 0
+[02/22 18:55:36    236s] <CMD> setLayerPreference allM6Cont -isVisible 0
+[02/22 18:55:36    236s] <CMD> setLayerPreference allM6 -isVisible 0
+[02/22 18:55:45    238s] <CMD> selectWire 352.0300 1044.7850 352.2300 1067.1250 4 u_mac/FE_OFN5841_n317435
+[02/22 18:55:51    239s] <CMD> editMove -0.5795 0.055
+[02/22 18:55:56    240s] <CMD> undo
+[02/22 18:56:06    242s] <CMD> uiSetTool select
+[02/22 18:56:07    242s] <CMD> selectWire 352.0300 1044.7850 352.2300 1067.1250 4 u_mac/FE_OFN5841_n317435
+[02/22 18:56:30    244s] <CMD> uiSetTool addWire
+[02/22 18:56:31    244s] <CMD> set layerNameNoAbbreviation 0
+[02/22 18:56:31    244s] <CMD> getEdit -force_patch
+[02/22 18:56:31    244s] <CMD> getEdit -layer_horizontal
+[02/22 18:56:31    244s] <CMD> getEdit -layer_vertical
+[02/22 18:56:31    244s] <CMD> setLayerPreference M1 -isVisible 1
+[02/22 18:56:31    244s] <CMD> setLayerPreference M6 -isVisible 1
+[02/22 18:56:31    244s] <CMD> redraw
+[02/22 18:56:31    244s] <CMD> set layerNameNoAbbreviation 1
+[02/22 18:56:31    244s] **ERROR: (IMPSPR-55):	<e> to open Edit Route form to input net name(s).
+[02/22 18:56:34    245s] **ERROR: (IMPSPR-55):	<e> to open Edit Route form to input net name(s).
+[02/22 18:56:38    245s] <CMD_INTERNAL> editCancelRoute
+[02/22 18:56:39    245s] <CMD> set layerNameNoAbbreviation 0
+[02/22 18:56:39    245s] <CMD> getEdit -force_patch
+[02/22 18:56:39    245s] <CMD> getEdit -layer_horizontal
+[02/22 18:56:39    245s] <CMD> getEdit -layer_vertical
+[02/22 18:56:39    245s] <CMD> set layerNameNoAbbreviation 1
+[02/22 18:56:39    245s] **ERROR: (IMPSPR-55):	<e> to open Edit Route form to input net name(s).
+[02/22 18:56:41    246s] <CMD_INTERNAL> editCancelRoute
+[02/22 18:56:45    246s] <CMD> setEdit -layer_vertical METAL2
+[02/22 18:56:47    246s] <CMD> uiSetTool select
+[02/22 18:56:47    246s] <CMD> editChangeLayer
+[02/22 18:56:50    247s] <CMD> setLayerPreference allM3 -isVisible 1
+[02/22 18:56:51    247s] <CMD> setLayerPreference allM4Cont -isVisible 1
+[02/22 18:56:52    247s] <CMD> setLayerPreference allM3Cont -isVisible 1
+[02/22 18:57:04    249s] <CMD> setLayerPreference allM2 -isVisible 1
+[02/22 18:57:09    249s] <CMD> undo
+[02/22 18:57:13    250s] <CMD> undo
+[02/22 18:57:22    251s] <CMD> setLayerPreference allM2Cont -isVisible 1
+[02/22 18:57:24    251s] <CMD> setLayerPreference allM2Cont -isVisible 0
+[02/22 18:57:28    252s] <CMD> setLayerPreference allM2Cont -isVisible 1
+[02/22 18:57:30    252s] <CMD> setLayerPreference allM0 -isVisible 1
+[02/22 18:57:41    254s] <CMD> setLayerPreference allM6 -isVisible 1
+[02/22 18:57:42    254s] <CMD> setLayerPreference allM6 -isVisible 0
+[02/22 18:57:52    255s] <CMD> uiSetTool cutWire
+[02/22 18:57:54    255s] <CMD> set layerNameNoAbbreviation 0
+[02/22 18:57:54    255s] <CMD> set layerNameNoAbbreviation 1
+[02/22 18:57:55    255s] <CMD> editCutWire -only_visible_wires -line { 351.9025 1065.133 352.4875 1065.133 }
+[02/22 18:57:55    255s] Cut-line is auto-snapped from (351.902500 1065.133000 352.487500 1065.133000) to (351.900000 1065.135000 352.485000 1065.135000).
+[02/22 18:57:56    256s] <CMD> set layerNameNoAbbreviation 0
+[02/22 18:57:56    256s] <CMD> set layerNameNoAbbreviation 1
+[02/22 18:57:58    256s] <CMD> editCutWire -only_visible_wires -line { 351.8595 1063.8935 352.4355 1063.8935 }
+[02/22 18:57:58    256s] Cut-line is auto-snapped from (351.859500 1063.893500 352.435500 1063.893500) to (351.860000 1063.895000 352.435000 1063.895000).
+[02/22 18:58:01    256s] <CMD> undo
+[02/22 18:58:03    256s] <CMD> set layerNameNoAbbreviation 0
+[02/22 18:58:03    256s] <CMD> set layerNameNoAbbreviation 1
+[02/22 18:58:04    256s] <CMD> editCutWire -only_visible_wires -line { 351.832 1064.1175 352.502 1064.1175 }
+[02/22 18:58:04    256s] Cut-line is auto-snapped from (351.832000 1064.117500 352.502000 1064.117500) to (351.830000 1064.115000 352.500000 1064.115000).
+[02/22 18:58:08    257s] <CMD> uiSetTool select
+[02/22 18:58:09    257s] <CMD> deselectAll
+[02/22 18:58:09    257s] <CMD> selectWire 352.0300 1064.0550 352.2300 1065.0750 4 u_mac/FE_OFN5841_n317435
+[02/22 18:58:10    257s] <CMD> editChangeLayer
+[02/22 18:58:21    258s] <CMD> redraw
+[02/22 18:58:22    258s] <CMD> zoomBox 83.345 812.175 84.615 813.64
+[02/22 18:58:23    259s] <CMD> deselectAll
+[02/22 18:58:32    259s] <CMD> selectWire 77.8900 812.7450 83.9500 812.9050 1 {i_A[266]}
+[02/22 18:58:37    260s] <CMD> setLayerPreference allM3Cont -isVisible 0
+[02/22 18:58:38    260s] <CMD> setLayerPreference allM2 -isVisible 0
+[02/22 18:58:38    260s] <CMD> setLayerPreference allM2Cont -isVisible 0
+[02/22 18:58:38    260s] <CMD> setLayerPreference allM1 -isVisible 1
+[02/22 18:58:40    260s] <CMD> setLayerPreference allM0 -isVisible 0
+[02/22 18:58:40    260s] <CMD> setLayerPreference allM1 -isVisible 0
+[02/22 18:58:42    260s] <CMD> setLayerPreference allM4 -isVisible 0
+[02/22 18:58:42    261s] <CMD> setLayerPreference allM4Cont -isVisible 0
+[02/22 18:59:12    265s] <CMD> setLayerPreference allM0 -isVisible 1
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM1 -isVisible 1
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM2Cont -isVisible 1
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM2 -isVisible 1
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM3Cont -isVisible 1
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM4Cont -isVisible 1
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM4 -isVisible 1
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM5Cont -isVisible 1
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM5 -isVisible 1
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM6Cont -isVisible 1
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM6 -isVisible 1
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM7Cont -isVisible 1
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM7 -isVisible 1
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM8Cont -isVisible 1
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM8 -isVisible 1
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM0 -isVisible 0
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM1 -isVisible 0
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM2Cont -isVisible 0
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM2 -isVisible 0
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM3Cont -isVisible 0
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM3 -isVisible 0
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM4Cont -isVisible 0
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM4 -isVisible 0
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM5Cont -isVisible 0
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM5 -isVisible 0
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM6Cont -isVisible 0
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM6 -isVisible 0
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM7Cont -isVisible 0
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM7 -isVisible 0
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM8Cont -isVisible 0
+[02/22 18:59:13    265s] <CMD> setLayerPreference allM8 -isVisible 0
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM0 -isVisible 1
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM1 -isVisible 1
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM2Cont -isVisible 1
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM2 -isVisible 1
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM3Cont -isVisible 1
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM3 -isVisible 1
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM4Cont -isVisible 1
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM4 -isVisible 1
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM5Cont -isVisible 1
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM5 -isVisible 1
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM6Cont -isVisible 1
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM6 -isVisible 1
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM7Cont -isVisible 1
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM7 -isVisible 1
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM8Cont -isVisible 1
+[02/22 18:59:14    265s] <CMD> setLayerPreference allM8 -isVisible 1
+[02/22 18:59:18    266s] <CMD> deselectAll
+[02/22 18:59:18    266s] <CMD> selectWire 77.8900 812.7450 83.9500 812.9050 1 {i_A[266]}
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM0 -isVisible 0
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM1 -isVisible 0
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM2Cont -isVisible 0
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM2 -isVisible 0
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM3Cont -isVisible 0
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM3 -isVisible 0
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM4Cont -isVisible 0
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM4 -isVisible 0
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM5Cont -isVisible 0
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM5 -isVisible 0
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM6Cont -isVisible 0
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM6 -isVisible 0
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM7Cont -isVisible 0
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM7 -isVisible 0
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM8Cont -isVisible 0
+[02/22 19:00:14    273s] <CMD> setLayerPreference allM8 -isVisible 0
+[02/22 19:00:16    273s] <CMD> setLayerPreference allM1 -isVisible 1
+[02/22 19:00:19    274s] <CMD> uiSetTool cutWire
+[02/22 19:00:28    275s] <CMD> set layerNameNoAbbreviation 0
+[02/22 19:00:28    275s] <CMD> set layerNameNoAbbreviation 1
+[02/22 19:00:29    275s] <CMD> editCutWire -only_visible_wires -line { 37.822 801.6185 37.822 801.061 }
+[02/22 19:00:29    275s] Cut-line is auto-snapped from (37.822000 801.618500 37.822000 801.061000) to (37.820000 801.620000 37.820000 801.060000).
+[02/22 19:00:29    276s] <CMD> set layerNameNoAbbreviation 0
+[02/22 19:00:29    276s] <CMD> set layerNameNoAbbreviation 1
+[02/22 19:00:30    276s] <CMD> editCutWire -only_visible_wires -line { 39.993 801.5595 39.993 801.0095 }
+[02/22 19:00:30    276s] Cut-line is auto-snapped from (39.993000 801.559500 39.993000 801.009500) to (39.995000 801.560000 39.995000 801.010000).
+[02/22 19:00:34    276s] <CMD> set layerNameNoAbbreviation 0
+[02/22 19:00:34    276s] <CMD> set layerNameNoAbbreviation 1
+[02/22 19:00:36    276s] <CMD> setEdit -layer_horizontal METAL3
+[02/22 19:00:38    276s] <CMD> uiSetTool select
+[02/22 19:00:41    277s] <CMD> deselectAll
+[02/22 19:00:41    277s] <CMD> selectWire 37.8700 801.2650 39.8700 801.4250 1 {i_A[266]}
+[02/22 19:00:42    277s] <CMD> editChangeLayer
+[02/22 19:00:45    277s] <CMD> setLayerPreference allM2Cont -isVisible 1
+[02/22 19:00:46    277s] <CMD> setLayerPreference allM2 -isVisible 1
+[02/22 19:00:49    278s] <CMD> setLayerPreference allM3Cont -isVisible 1
+[02/22 19:00:50    278s] <CMD> setLayerPreference allM3 -isVisible 1
+[02/22 19:00:56    278s] <CMD> undo
+[02/22 19:00:57    279s] <CMD> undo
+[02/22 19:00:57    279s] <CMD> undo
+[02/22 19:01:29    283s] <CMD> setLayerPreference allM4 -isVisible 1
+[02/22 19:01:29    283s] <CMD> setLayerPreference allM4Cont -isVisible 1
+[02/22 19:01:54    286s] <CMD> uiSetTool cutWire
+[02/22 19:01:55    286s] <CMD> set layerNameNoAbbreviation 0
+[02/22 19:01:55    286s] <CMD> set layerNameNoAbbreviation 1
+[02/22 19:01:55    286s] <CMD> editCutWire -only_visible_wires -line { 2.782 737.521 3.226 737.521 }
+[02/22 19:01:55    286s] Cut-line is auto-snapped from (2.782000 737.521000 3.226000 737.521000) to (2.780000 737.520000 3.225000 737.520000).
+[02/22 19:01:56    287s] <CMD> set layerNameNoAbbreviation 0
+[02/22 19:01:56    287s] <CMD> set layerNameNoAbbreviation 1
+[02/22 19:01:56    287s] <CMD> editCutWire -only_visible_wires -line { 2.801 736.3515 3.195 736.3515 }
+[02/22 19:01:56    287s] Cut-line is auto-snapped from (2.801000 736.351500 3.195000 736.351500) to (2.800000 736.350000 3.195000 736.350000).
+[02/22 19:02:00    287s] <CMD> setEdit -layer_vertical METAL4
+[02/22 19:02:01    287s] <CMD> uiSetTool select
+[02/22 19:02:02    287s] <CMD> deselectAll
+[02/22 19:02:02    287s] <CMD> selectWire 2.8900 736.0550 3.0900 737.4850 2 {i_A[266]}
+[02/22 19:02:03    287s] <CMD> editChangeLayer
+[02/22 19:02:07    288s] <CMD> setLayerPreference allM5Cont -isVisible 1
+[02/22 19:02:08    288s] <CMD> setLayerPreference allM5 -isVisible 1
+[02/22 19:02:10    288s] <CMD> deselectAll
+[02/22 19:02:12    288s] <CMD> setLayerPreference allM0 -isVisible 1
+[02/22 19:02:20    289s] <CMD> undo
+[02/22 19:02:20    289s] <CMD> undo
+[02/22 19:02:21    289s] <CMD> undo
+[02/22 19:02:24    290s] <CMD> uiSetTool cutWire
+[02/22 19:02:25    290s] <CMD> set layerNameNoAbbreviation 0
+[02/22 19:02:25    290s] <CMD> set layerNameNoAbbreviation 1
+[02/22 19:02:25    290s] <CMD> editCutWire -only_visible_wires -line { 2.8555 737.5405 3.1955 737.5405 }
+[02/22 19:02:25    290s] Cut-line is auto-snapped from (2.855500 737.540500 3.195500 737.540500) to (2.855000 737.540000 3.195000 737.540000).
+[02/22 19:02:27    290s] <CMD> set layerNameNoAbbreviation 0
+[02/22 19:02:27    290s] <CMD> set layerNameNoAbbreviation 1
+[02/22 19:02:27    290s] <CMD> editCutWire -only_visible_wires -line { 2.86 736.4835 3.232 736.4835 }
+[02/22 19:02:27    290s] Cut-line is auto-snapped from (2.860000 736.483500 3.232000 736.483500) to (2.860000 736.485000 3.230000 736.485000).
+[02/22 19:02:29    290s] <CMD> uiSetTool select
+[02/22 19:02:29    290s] <CMD> deselectAll
+[02/22 19:02:29    290s] <CMD> selectWire 2.8900 736.4650 3.0900 737.4850 2 {i_A[266]}
+[02/22 19:02:31    291s] <CMD> editChangeLayer
+[02/22 19:02:47    292s] <CMD> verifyProcessAntenna -reportfile core.antenna.rpt -error 1000
+[02/22 19:02:47    292s] 
+[02/22 19:02:47    292s] ******* START VERIFY ANTENNA ********
+[02/22 19:02:47    292s] Report File: core.antenna.rpt
+[02/22 19:02:47    292s] LEF Macro File: core.antenna.lef
+[02/22 19:02:48    294s] 5000 nets processed: 0 violations
+[02/22 19:02:50    295s] 10000 nets processed: 0 violations
+[02/22 19:02:54    299s] 15000 nets processed: 0 violations
+[02/22 19:02:58    303s] 20000 nets processed: 0 violations
+[02/22 19:03:00    305s] 25000 nets processed: 0 violations
+[02/22 19:03:00    305s] 30000 nets processed: 0 violations
+[02/22 19:03:01    306s] 35000 nets processed: 0 violations
+[02/22 19:03:02    307s] 40000 nets processed: 0 violations
+[02/22 19:03:02    307s] 45000 nets processed: 0 violations
+[02/22 19:03:03    308s] 50000 nets processed: 0 violations
+[02/22 19:03:03    308s] 55000 nets processed: 0 violations
+[02/22 19:03:04    309s] 60000 nets processed: 0 violations
+[02/22 19:03:04    309s] 65000 nets processed: 0 violations
+[02/22 19:03:05    310s] 70000 nets processed: 0 violations
+[02/22 19:03:05    310s] 75000 nets processed: 0 violations
+[02/22 19:03:05    311s] 80000 nets processed: 0 violations
+[02/22 19:03:06    311s] 85000 nets processed: 0 violations
+[02/22 19:03:06    311s] 90000 nets processed: 0 violations
+[02/22 19:03:07    312s] 95000 nets processed: 0 violations
+[02/22 19:03:07    312s] 100000 nets processed: 0 violations
+[02/22 19:03:08    313s] 105000 nets processed: 0 violations
+[02/22 19:03:08    313s] 110000 nets processed: 0 violations
+[02/22 19:03:08    314s] 115000 nets processed: 0 violations
+[02/22 19:03:09    314s] 120000 nets processed: 0 violations
+[02/22 19:03:09    315s] 125000 nets processed: 0 violations
+[02/22 19:03:10    315s] 130000 nets processed: 0 violations
+[02/22 19:03:10    315s] 135000 nets processed: 0 violations
+[02/22 19:03:11    316s] 140000 nets processed: 0 violations
+[02/22 19:03:11    316s] 145000 nets processed: 0 violations
+[02/22 19:03:12    317s] 150000 nets processed: 0 violations
+[02/22 19:03:12    317s] 155000 nets processed: 0 violations
+[02/22 19:03:12    318s] 160000 nets processed: 0 violations
+[02/22 19:03:13    318s] 165000 nets processed: 0 violations
+[02/22 19:03:13    318s] 170000 nets processed: 0 violations
+[02/22 19:03:14    319s] 175000 nets processed: 0 violations
+[02/22 19:03:14    319s] 180000 nets processed: 0 violations
+[02/22 19:03:15    320s] 185000 nets processed: 0 violations
+[02/22 19:03:15    320s] 190000 nets processed: 0 violations
+[02/22 19:03:16    321s] 195000 nets processed: 0 violations
+[02/22 19:03:16    321s] 200000 nets processed: 0 violations
+[02/22 19:03:17    322s] 205000 nets processed: 0 violations
+[02/22 19:03:17    322s] 210000 nets processed: 0 violations
+[02/22 19:03:17    323s] 215000 nets processed: 0 violations
+[02/22 19:03:18    323s] 220000 nets processed: 0 violations
+[02/22 19:03:18    323s] 225000 nets processed: 0 violations
+[02/22 19:03:19    324s] 230000 nets processed: 0 violations
+[02/22 19:03:19    324s] 235000 nets processed: 0 violations
+[02/22 19:03:20    325s] 240000 nets processed: 0 violations
+[02/22 19:03:20    325s] 245000 nets processed: 0 violations
+[02/22 19:03:21    325s] 250000 nets processed: 0 violations
+[02/22 19:03:21    326s] 255000 nets processed: 0 violations
+[02/22 19:03:21    326s] 260000 nets processed: 0 violations
+[02/22 19:03:22    327s] 265000 nets processed: 0 violations
+[02/22 19:03:22    327s] 270000 nets processed: 0 violations
+[02/22 19:03:23    327s] 275000 nets processed: 0 violations
+[02/22 19:03:23    328s] 280000 nets processed: 0 violations
+[02/22 19:03:23    328s] 285000 nets processed: 0 violations
+[02/22 19:03:24    329s] 290000 nets processed: 0 violations
+[02/22 19:03:24    329s] 295000 nets processed: 0 violations
+[02/22 19:03:24    329s] 300000 nets processed: 0 violations
+[02/22 19:03:25    330s] 305000 nets processed: 0 violations
+[02/22 19:03:25    330s] 310000 nets processed: 0 violations
+[02/22 19:03:26    331s] 315000 nets processed: 0 violations
+[02/22 19:03:26    331s] 320000 nets processed: 0 violations
+[02/22 19:03:27    332s] 325000 nets processed: 0 violations
+[02/22 19:03:28    332s] 330000 nets processed: 0 violations
+[02/22 19:03:28    333s] 335000 nets processed: 0 violations
+[02/22 19:03:28    333s] 340000 nets processed: 0 violations
+[02/22 19:03:29    334s] 345000 nets processed: 0 violations
+[02/22 19:03:31    336s] 350000 nets processed: 0 violations
+[02/22 19:03:31    336s] 355000 nets processed: 0 violations
+[02/22 19:03:32    336s] 360000 nets processed: 0 violations
+[02/22 19:03:32    337s] 365000 nets processed: 0 violations
+[02/22 19:03:33    337s] 370000 nets processed: 0 violations
+[02/22 19:03:35    340s] 375000 nets processed: 0 violations
+[02/22 19:03:35    340s] 380000 nets processed: 0 violations
+[02/22 19:03:36    341s] 385000 nets processed: 0 violations
+[02/22 19:03:36    341s] 390000 nets processed: 0 violations
+[02/22 19:03:37    342s] 395000 nets processed: 0 violations
+[02/22 19:03:38    342s] 400000 nets processed: 0 violations
+[02/22 19:03:38    343s] 405000 nets processed: 0 violations
+[02/22 19:03:39    343s] 410000 nets processed: 0 violations
+[02/22 19:03:40    344s] 415000 nets processed: 0 violations
+[02/22 19:03:40    345s] 420000 nets processed: 0 violations
+[02/22 19:03:41    346s] 425000 nets processed: 0 violations
+[02/22 19:03:41    346s] 430000 nets processed: 0 violations
+[02/22 19:03:42    347s] 435000 nets processed: 0 violations
+[02/22 19:03:46    351s] 440000 nets processed: 0 violations
+[02/22 19:03:47    352s] 445000 nets processed: 0 violations
+[02/22 19:03:47    352s] 450000 nets processed: 0 violations
+[02/22 19:03:48    352s] 455000 nets processed: 0 violations
+[02/22 19:03:48    353s] 460000 nets processed: 0 violations
+[02/22 19:03:48    353s] 465000 nets processed: 0 violations
+[02/22 19:03:49    354s] 470000 nets processed: 0 violations
+[02/22 19:03:49    354s] 475000 nets processed: 0 violations
+[02/22 19:03:56    361s] 480000 nets processed: 0 violations
+[02/22 19:03:56    361s] 485000 nets processed: 0 violations
+[02/22 19:03:57    361s] 490000 nets processed: 0 violations
+[02/22 19:03:57    362s] 495000 nets processed: 0 violations
+[02/22 19:03:57    362s] 500000 nets processed: 0 violations
+[02/22 19:03:57    362s] 505000 nets processed: 0 violations
+[02/22 19:03:58    363s] 510000 nets processed: 0 violations
+[02/22 19:03:58    363s] 515000 nets processed: 0 violations
+[02/22 19:03:58    363s] 520000 nets processed: 0 violations
+[02/22 19:03:59    363s] 525000 nets processed: 0 violations
+[02/22 19:03:59    364s] 530000 nets processed: 0 violations
+[02/22 19:03:59    364s] 535000 nets processed: 0 violations
+[02/22 19:04:00    365s] 540000 nets processed: 0 violations
+[02/22 19:04:00    365s] 545000 nets processed: 0 violations
+[02/22 19:04:01    365s] 550000 nets processed: 0 violations
+[02/22 19:04:01    366s] 555000 nets processed: 0 violations
+[02/22 19:04:03    368s] 560000 nets processed: 0 violations
+[02/22 19:04:03    368s] 565000 nets processed: 0 violations
+[02/22 19:04:04    369s] 570000 nets processed: 0 violations
+[02/22 19:04:04    369s] 575000 nets processed: 0 violations
+[02/22 19:04:05    370s] 580000 nets processed: 0 violations
+[02/22 19:04:05    370s] 585000 nets processed: 0 violations
+[02/22 19:04:06    370s] 590000 nets processed: 0 violations
+[02/22 19:04:06    371s] 595000 nets processed: 0 violations
+[02/22 19:04:07    371s] 600000 nets processed: 0 violations
+[02/22 19:04:07    372s] 605000 nets processed: 0 violations
+[02/22 19:04:08    372s] 610000 nets processed: 0 violations
+[02/22 19:04:08    373s] 615000 nets processed: 0 violations
+[02/22 19:04:09    373s] 620000 nets processed: 0 violations
+[02/22 19:04:09    374s] 625000 nets processed: 0 violations
+[02/22 19:04:10    375s] 630000 nets processed: 0 violations
+[02/22 19:04:10    375s] 635000 nets processed: 0 violations
+[02/22 19:04:11    376s] 640000 nets processed: 0 violations
+[02/22 19:04:12    377s] 645000 nets processed: 0 violations
+[02/22 19:04:13    377s] 650000 nets processed: 0 violations
+[02/22 19:04:13    378s] 655000 nets processed: 0 violations
+[02/22 19:04:14    379s] 660000 nets processed: 0 violations
+[02/22 19:04:15    380s] 665000 nets processed: 0 violations
+[02/22 19:04:16    380s] Verification Complete: 0 Violations
+[02/22 19:04:16    380s] ******* DONE VERIFY ANTENNA ********
+[02/22 19:04:16    380s] (CPU Time: 0:01:28  MEM: 0.000M)
+[02/22 19:04:16    380s] 
+[02/22 19:04:36    383s] <CMD> saveDesign DBS/final
+[02/22 19:04:36    383s] #% Begin save design ... (date=02/22 19:04:36, mem=2778.8M)
+[02/22 19:04:50    397s] % Begin Save netlist data ... (date=02/22 19:04:50, mem=2780.2M)
+[02/22 19:04:50    397s] Writing Binary DB to DBS/final.dat.tmp/core.v.bin in single-threaded mode...
+[02/22 19:04:53    399s] % End Save netlist data ... (date=02/22 19:04:53, total cpu=0:00:02.4, real=0:00:03.0, peak res=2797.5M, current mem=2797.3M)
+[02/22 19:04:53    399s] % Begin Save AAE data ... (date=02/22 19:04:53, mem=2797.3M)
+[02/22 19:04:53    399s] Saving AAE Data ...
+[02/22 19:04:54    400s] % End Save AAE data ... (date=02/22 19:04:53, total cpu=0:00:00.6, real=0:00:01.0, peak res=2797.3M, current mem=2797.3M)
+[02/22 19:05:09    415s] % Begin Save clock tree data ... (date=02/22 19:05:09, mem=2885.0M)
+[02/22 19:05:09    415s] % End Save clock tree data ... (date=02/22 19:05:09, total cpu=0:00:00.1, real=0:00:00.0, peak res=2885.0M, current mem=2885.0M)
+[02/22 19:05:09    415s] Saving preference file DBS/final.dat.tmp/gui.pref.tcl ...
+[02/22 19:05:09    415s] Saving mode setting ...
+[02/22 19:05:09    415s] Saving global file ...
+[02/22 19:05:12    417s] % Begin Save floorplan data ... (date=02/22 19:05:12, mem=2890.2M)
+[02/22 19:05:12    417s] Saving floorplan file ...
+[02/22 19:05:19    424s] % End Save floorplan data ... (date=02/22 19:05:19, total cpu=0:00:07.3, real=0:00:07.0, peak res=2890.6M, current mem=2890.6M)
+[02/22 19:05:19    424s] Saving Drc markers ...
+[02/22 19:05:19    424s] ... No Drc file written since there is no markers found.
+[02/22 19:05:20    424s] % Begin Save placement data ... (date=02/22 19:05:19, mem=2890.7M)
+[02/22 19:05:20    424s] ** Saving stdCellPlacement_binary (version# 1) ...
+[02/22 19:05:21    425s] *** Completed savePlace (cpu=0:00:01.0 real=0:00:01.0 mem=3130.8M) ***
+[02/22 19:05:21    425s] % End Save placement data ... (date=02/22 19:05:21, total cpu=0:00:01.1, real=0:00:01.0, peak res=2893.9M, current mem=2893.9M)
+[02/22 19:05:21    425s] % Begin Save routing data ... (date=02/22 19:05:21, mem=2893.3M)
+[02/22 19:05:21    425s] Saving route file ...
+[02/22 19:06:02    442s] *** Completed saveRoute (cpu=0:00:16.4 real=0:00:41.0 mem=3130.8M) ***
+[02/22 19:06:02    442s] % End Save routing data ... (date=02/22 19:06:02, total cpu=0:00:16.5, real=0:00:41.0, peak res=2894.4M, current mem=2894.4M)
+[02/22 19:06:02    442s] Saving property file DBS/final.dat.tmp/core.prop
+[02/22 19:06:05    445s] *** Completed saveProperty (cpu=0:00:02.9 real=0:00:03.0 mem=3130.8M) ***
+[02/22 19:06:05    445s] % Begin Save power constraints data ... (date=02/22 19:06:05, mem=2894.6M)
+[02/22 19:06:05    445s] % End Save power constraints data ... (date=02/22 19:06:05, total cpu=0:00:00.1, real=0:00:00.0, peak res=2894.6M, current mem=2894.6M)
+[02/22 19:06:06    445s] Generated self-contained design final.dat.tmp
+[02/22 19:06:06    446s] #% End save design ... (date=02/22 19:06:06, total cpu=0:01:03, real=0:01:30, peak res=2894.8M, current mem=2894.8M)
+[02/22 19:06:06    446s] *** Message Summary: 0 warning(s), 0 error(s)
+[02/22 19:06:06    446s] 
+[02/22 19:06:16    447s] <CMD_INTERNAL> violationBrowserClose
+[02/22 19:06:32    448s] 
+[02/22 19:06:32    448s] *** Memory Usage v#1 (Current mem = 3152.004M, initial mem = 179.633M) ***
+[02/22 19:06:32    448s] 
+[02/22 19:06:32    448s] *** Summary of all messages that are not suppressed in this session:
+[02/22 19:06:32    448s] Severity  ID               Count  Summary                                  
+[02/22 19:06:32    448s] WARNING   IMPLF-44            21  Macro '%s' has no SIZE statement or a ze...
+[02/22 19:06:32    448s] WARNING   IMPLF-200          355  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[02/22 19:06:32    448s] WARNING   IMPLF-201          225  Pin '%s' in macro '%s' has no ANTENNADIF...
+[02/22 19:06:32    448s] WARNING   IMPLF-119           15  LAYER '%s' has been found in the databas...
+[02/22 19:06:32    448s] WARNING   IMPFP-3961           2  The techSite '%s' has no related standar...
+[02/22 19:06:32    448s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[02/22 19:06:32    448s] ERROR     IMPSYT-6000          2  No Object Selected.                      
+[02/22 19:06:32    448s] WARNING   IMPSYC-2             1  Timing information is not defined for ce...
+[02/22 19:06:32    448s] WARNING   IMPVL-159         1056  Pin '%s' of cell '%s' is defined in LEF ...
+[02/22 19:06:32    448s] ERROR     IMPSPR-55            6  <e> to open Edit Route form to input net...
+[02/22 19:06:32    448s] WARNING   IMPPP-557            8  A single-layer VIARULE GENERATE for turn...
+[02/22 19:06:32    448s] WARNING   IMPOPT-3602          4  The specified path group name %s is not ...
+[02/22 19:06:32    448s] WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+[02/22 19:06:32    448s] WARNING   GLOBAL-100           2  Global '%s' has become obsolete. It will...
+[02/22 19:06:32    448s] WARNING   TECHLIB-302         14  No function defined for cell '%s'. The c...
+[02/22 19:06:32    448s] WARNING   TECHLIB-436         20  Attribute '%s' on '%s' pin '%s' of cell ...
+[02/22 19:06:32    448s] *** Message Summary: 1725 warning(s), 8 error(s)
+[02/22 19:06:32    448s] 
+[02/22 19:06:32    448s] --- Ending "Innovus" (totcpu=0:07:29, real=0:23:13, mem=3152.0M) ---

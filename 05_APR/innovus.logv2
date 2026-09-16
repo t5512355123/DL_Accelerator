@@ -1,0 +1,650 @@
+[02/21 22:11:18      0s] 
+[02/21 22:11:18      0s] Cadence Innovus(TM) Implementation System.
+[02/21 22:11:18      0s] Copyright 2017 Cadence Design Systems, Inc. All rights reserved worldwide.
+[02/21 22:11:18      0s] 
+[02/21 22:11:18      0s] Version:	v17.11-s080_1, built Fri Aug 4 11:13:11 PDT 2017
+[02/21 22:11:18      0s] Options:	
+[02/21 22:11:18      0s] Date:		Sat Feb 21 22:11:18 2026
+[02/21 22:11:18      0s] Host:		cad39 (x86_64 w/Linux 3.10.0-1160.88.1.el7.x86_64) (6cores*24cpus*Intel(R) Xeon(R) CPU E5-2620 v2 @ 2.10GHz 15360KB)
+[02/21 22:11:18      0s] OS:		CentOS Linux release 7.9.2009 (Core)
+[02/21 22:11:18      0s] 
+[02/21 22:11:18      0s] License:
+[02/21 22:11:19      1s] 		invs	Innovus Implementation System	17.1	checkout succeeded
+[02/21 22:11:19      1s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[02/21 22:12:32     20s] @(#)CDS: Innovus v17.11-s080_1 (64bit) 08/04/2017 11:13 (Linux 2.6.18-194.el5)
+[02/21 22:12:32     20s] @(#)CDS: NanoRoute 17.11-s080_1 NR170721-2155/17_11-UB (database version 2.30, 390.7.1) {superthreading v1.44}
+[02/21 22:12:32     20s] @(#)CDS: AAE 17.11-s034 (64bit) 08/04/2017 (Linux 2.6.18-194.el5)
+[02/21 22:12:32     20s] @(#)CDS: CTE 17.11-s053_1 () Aug  1 2017 23:31:41 ( )
+[02/21 22:12:32     20s] @(#)CDS: SYNTECH 17.11-s012_1 () Jul 21 2017 02:29:12 ( )
+[02/21 22:12:32     20s] @(#)CDS: CPE v17.11-s095
+[02/21 22:12:32     20s] @(#)CDS: IQRC/TQRC 16.1.1-s215 (64bit) Thu Jul  6 20:18:10 PDT 2017 (Linux 2.6.18-194.el5)
+[02/21 22:12:32     20s] @(#)CDS: OA 22.50-p063 Fri Feb  3 19:45:13 2017
+[02/21 22:12:32     20s] @(#)CDS: SGN 10.10-p124 (19-Aug-2014) (64 bit executable)
+[02/21 22:12:32     20s] @(#)CDS: RCDB 11.10
+[02/21 22:12:32     20s] --- Running on cad39 (x86_64 w/Linux 3.10.0-1160.88.1.el7.x86_64) (6cores*24cpus*Intel(R) Xeon(R) CPU E5-2620 v2 @ 2.10GHz 15360KB) ---
+[02/21 22:12:32     20s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_27385_cad39_b0504072_iWFrhG.
+
+[02/21 22:12:32     20s] Change the soft stacksize limit to 0.2%RAM (257 mbytes). Set global soft_stack_size_limit to change the value.
+[02/21 22:12:33     21s] 
+[02/21 22:12:33     21s] **INFO:  MMMC transition support version v31-84 
+[02/21 22:12:33     21s] 
+[02/21 22:12:33     21s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[02/21 22:12:33     21s] <CMD> suppressMessage ENCEXT-2799
+[02/21 22:12:33     21s] <CMD> getDrawView
+[02/21 22:12:33     21s] <CMD> loadWorkspace -name Physical
+[02/21 22:12:33     21s] <CMD> win
+[02/21 22:12:35     21s] <CMD> restoreDesign DBS/powerplan.dat core
+[02/21 22:12:35     21s] #% Begin load design ... (date=02/21 22:12:35, mem=422.5M)
+[02/21 22:12:35     21s] Set Default Input Pin Transition as 0.1 ps.
+[02/21 22:12:35     22s] **WARN: (GLOBAL-100):	Global 'timing_enable_default_delay_arc' has become obsolete. It will be removed in the next release.
+[02/21 22:12:35     22s] % Begin Load MMMC data ... (date=02/21 22:12:35, mem=424.1M)
+[02/21 22:12:35     22s] % End Load MMMC data ... (date=02/21 22:12:35, total cpu=0:00:00.0, real=0:00:00.0, peak res=424.2M, current mem=424.2M)
+[02/21 22:12:35     22s] 
+[02/21 22:12:35     22s] Loading LEF file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/tsmc13fsg_8lm_cic.lef ...
+[02/21 22:12:35     22s] Set DBUPerIGU to M2 pitch 920.
+[02/21 22:12:35     22s] 
+[02/21 22:12:35     22s] Loading LEF file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/tpz013g3_8lm_cic.lef ...
+[02/21 22:12:35     22s] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/tpz013g3_8lm_cic.lef at line 20304.
+[02/21 22:12:35     22s] 
+[02/21 22:12:35     22s] Loading LEF file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/RF2SH64x16.vclef ...
+[02/21 22:12:35     22s] WARNING (LEFPARS-2007): NAMESCASESENSITIVE statement is obsolete in version 5.6 and later.
+[02/21 22:12:35     22s] The LEF parser will ignore this statement.
+[02/21 22:12:35     22s] To avoid this warning in the future, remove this statement from the LEF file with version 5.6 or later. See file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/RF2SH64x16.vclef at line 12.
+[02/21 22:12:35     22s] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/RF2SH64x16.vclef at line 1855.
+[02/21 22:12:35     22s] 
+[02/21 22:12:35     22s] Loading LEF file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/antenna_8.lef ...
+[02/21 22:12:35     22s] **WARN: (IMPLF-119):	LAYER 'METAL1' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:12:35     22s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:12:35     22s] Type 'man IMPLF-119' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-119):	LAYER 'METAL2' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:12:35     22s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:12:35     22s] Type 'man IMPLF-119' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-119):	LAYER 'METAL3' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:12:35     22s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:12:35     22s] Type 'man IMPLF-119' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-119):	LAYER 'METAL4' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:12:35     22s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:12:35     22s] Type 'man IMPLF-119' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-119):	LAYER 'METAL5' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:12:35     22s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:12:35     22s] Type 'man IMPLF-119' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-119):	LAYER 'METAL6' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:12:35     22s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:12:35     22s] Type 'man IMPLF-119' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-119):	LAYER 'METAL7' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:12:35     22s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:12:35     22s] Type 'man IMPLF-119' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-119):	LAYER 'METAL8' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:12:35     22s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:12:35     22s] Type 'man IMPLF-119' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-119):	LAYER 'VIA12' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:12:35     22s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:12:35     22s] Type 'man IMPLF-119' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-119):	LAYER 'VIA23' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:12:35     22s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:12:35     22s] Type 'man IMPLF-119' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-119):	LAYER 'VIA34' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:12:35     22s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:12:35     22s] Type 'man IMPLF-119' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-119):	LAYER 'VIA45' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:12:35     22s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:12:35     22s] Type 'man IMPLF-119' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-119):	LAYER 'VIA56' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:12:35     22s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:12:35     22s] Type 'man IMPLF-119' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-119):	LAYER 'VIA67' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:12:35     22s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:12:35     22s] Type 'man IMPLF-119' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-119):	LAYER 'VIA78' has been found in the database. Its content except ANTENNA* data will be ignored.
+[02/21 22:12:35     22s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[02/21 22:12:35     22s] Type 'man IMPLF-119' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PDC0102CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PDC0204CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PDC0408CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PDC1216CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PDS0102CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PDS0204CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PDS0408CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PDS1216CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PRC0102CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PRC0204CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PRC0408CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PRC1216CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PRS0102CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PRS0204CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PRS0408CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PRS1216CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PVDD1CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PVSS1CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PVSS3CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (IMPLF-44):	Macro 'PXOE1CDG' has no SIZE statement or a zero SIZE
+[02/21 22:12:35     22s] statement and it is a class CORE macro so it needs a correct SIZE. There
+[02/21 22:12:35     22s] is no SITE statement, so a useful SIZE cannot be computed, so this macro
+[02/21 22:12:35     22s] is not loaded in the Innovus database and cannot be used in the
+[02/21 22:12:35     22s] netlist.
+[02/21 22:12:35     22s] **WARN: (EMS-27):	Message (IMPLF-44) has exceeded the current message display limit of 20.
+[02/21 22:12:35     22s] To increase the message display limit, refer to the product command reference manual.
+[02/21 22:12:35     22s] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/lef/antenna_8.lef at line 606.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'AA[0]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'AA[1]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'AA[2]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'AA[3]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'AA[4]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'AA[5]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'AB[0]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'AB[1]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'AB[2]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'AB[3]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'AB[4]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'AB[5]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'CENA' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'CENB' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'CLKA' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'CLKB' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'DB[0]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'DB[10]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'DB[11]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-200):	Pin 'DB[12]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-200' for more detail.
+[02/21 22:12:35     22s] **WARN: (EMS-27):	Message (IMPLF-200) has exceeded the current message display limit of 20.
+[02/21 22:12:35     22s] To increase the message display limit, refer to the product command reference manual.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[0]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[10]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[11]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[12]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[13]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[14]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[15]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[1]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[2]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[3]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[4]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[5]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[6]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[7]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[8]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'QA[9]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'PAD' in macro 'PRUW24DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'C' in macro 'PRUW24DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'PAD' in macro 'PRUW16DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPLF-201):	Pin 'C' in macro 'PRUW16DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[02/21 22:12:35     22s] Type 'man IMPLF-201' for more detail.
+[02/21 22:12:35     22s] **WARN: (EMS-27):	Message (IMPLF-201) has exceeded the current message display limit of 20.
+[02/21 22:12:35     22s] To increase the message display limit, refer to the product command reference manual.
+[02/21 22:12:35     22s] 
+[02/21 22:12:35     22s] viaInitial starts at Sat Feb 21 22:12:35 2026
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM1 GENERATE.
+[02/21 22:12:35     22s] Type 'man IMPPP-557' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM2 GENERATE.
+[02/21 22:12:35     22s] Type 'man IMPPP-557' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM3 GENERATE.
+[02/21 22:12:35     22s] Type 'man IMPPP-557' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM4 GENERATE.
+[02/21 22:12:35     22s] Type 'man IMPPP-557' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM5 GENERATE.
+[02/21 22:12:35     22s] Type 'man IMPPP-557' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM6 GENERATE.
+[02/21 22:12:35     22s] Type 'man IMPPP-557' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM7 GENERATE.
+[02/21 22:12:35     22s] Type 'man IMPPP-557' for more detail.
+[02/21 22:12:35     22s] **WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM8 GENERATE.
+[02/21 22:12:35     22s] Type 'man IMPPP-557' for more detail.
+[02/21 22:12:35     22s] viaInitial ends at Sat Feb 21 22:12:35 2026
+Loading view definition file from DBS/powerplan.dat/viewDefinition.tcl
+[02/21 22:12:35     22s] Reading lib_max timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib' ...
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0' of cell 'ACCSHCINX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1' of cell 'ACCSHCINX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0' of cell 'ACCSHCINX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1' of cell 'ACCSHCINX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSIHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSIHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSIHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSIHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ACHCINX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ACHCINX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CON' of cell 'ACHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:35     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CON' of cell 'ACHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:36     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'S' of cell 'ADDFHX1' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:36     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ADDFHX1' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:36     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'S' of cell 'ADDFHX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:36     22s] **WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ADDFHX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:36     22s] Message <TECHLIB-436> has exceeded the message display limit of '20'. Use 'set_message -no_limit -id list_of_msgIDs' to reset the message limit.
+[02/21 22:12:37     23s] **WARN: (TECHLIB-302):	No function defined for cell 'HOLDX1'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+[02/21 22:12:37     23s] Read 527 cells in library 'slow' 
+[02/21 22:12:37     23s] Reading lib_max timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib' ...
+[02/21 22:12:37     23s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS3DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/21 22:12:37     23s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/21 22:12:37     23s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/21 22:12:37     23s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD2POC'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/21 22:12:37     23s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/21 22:12:37     23s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+[02/21 22:12:37     23s] Read 124 cells in library 'tpz013g3wc' 
+[02/21 22:12:37     23s] Reading lib_max timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/RF2SH64x16_slow_syn.lib' ...
+[02/21 22:12:37     23s] Read 1 cells in library 'USERLIB' 
+[02/21 22:12:37     23s] Reading lib_min timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/fast.lib' ...
+[02/21 22:12:38     24s] **WARN: (TECHLIB-302):	No function defined for cell 'HOLDX1'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/fast.lib)
+[02/21 22:12:38     24s] Read 527 cells in library 'fast' 
+[02/21 22:12:38     24s] Reading lib_min timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib' ...
+[02/21 22:12:38     25s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS3DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/21 22:12:38     25s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/21 22:12:38     25s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/21 22:12:38     25s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD2POC'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/21 22:12:38     25s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/21 22:12:38     25s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+[02/21 22:12:38     25s] Read 124 cells in library 'tpz013g3lt' 
+[02/21 22:12:38     25s] Reading lib_min timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/RF2SH64x16_fast@0C_syn.lib' ...
+[02/21 22:12:38     25s] Read 1 cells in library 'USERLIB' 
+[02/21 22:12:38     25s] *** End library_loading (cpu=0.04min, real=0.05min, mem=28.5M, fe_cpu=0.42min, fe_real=1.33min, fe_mem=539.5M) ***
+[02/21 22:12:38     25s] % Begin Load netlist data ... (date=02/21 22:12:38, mem=506.9M)
+[02/21 22:12:38     25s] *** Begin netlist parsing (mem=539.5M) ***
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X4' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X4' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X2' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X2' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X4' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X4' is defined in LEF but not in the timing library.
+[02/21 22:12:38     25s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[02/21 22:12:38     25s] To increase the message display limit, refer to the product command reference manual.
+[02/21 22:12:38     25s] Pin 'VSS' of cell 'PVSS3DGZ' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[02/21 22:12:38     25s] Pin 'VSS' of cell 'PVSS1DGZ' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[02/21 22:12:38     25s] Pin 'VDD' of cell 'PVDD1DGZ' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[02/21 22:12:38     25s] Created 652 new cells from 6 timing libraries.
+[02/21 22:12:38     25s] Reading netlist ...
+[02/21 22:12:38     25s] Backslashed names will retain backslash and a trailing blank character.
+[02/21 22:12:38     25s] Reading verilogBinary netlist '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/core.v.bin'
+[02/21 22:12:38     25s] Reading binary database version 1
+[02/21 22:12:41     28s] 
+[02/21 22:12:41     28s] *** Memory Usage v#1 (Current mem = 704.898M, initial mem = 179.633M) ***
+[02/21 22:12:42     28s] *** End netlist parsing (cpu=0:00:03.5, real=0:00:04.0, mem=704.9M) ***
+[02/21 22:12:42     28s] % End Load netlist data ... (date=02/21 22:12:42, total cpu=0:00:03.5, real=0:00:04.0, peak res=621.5M, current mem=621.5M)
+[02/21 22:12:42     28s] Set top cell to core.
+[02/21 22:12:43     29s] Hooked 1304 DB cells to tlib cells.
+[02/21 22:12:44     29s] Starting recursive module instantiation check.
+[02/21 22:12:44     29s] No recursion found.
+[02/21 22:12:44     29s] Building hierarchical netlist for Cell core ...
+[02/21 22:12:45     33s] *** Netlist is unique.
+[02/21 22:12:45     33s] ** info: there are 1376 modules.
+[02/21 22:12:45     33s] ** info: there are 641409 stdCell insts.
+[02/21 22:12:45     33s] 
+[02/21 22:12:45     33s] *** Memory Usage v#1 (Current mem = 1112.582M, initial mem = 179.633M) ***
+[02/21 22:12:47     34s] *info: set bottom ioPad orient R0
+[02/21 22:12:47     35s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[02/21 22:12:47     35s] Type 'man IMPFP-3961' for more detail.
+[02/21 22:12:47     35s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[02/21 22:12:47     35s] Type 'man IMPFP-3961' for more detail.
+[02/21 22:12:47     35s] Generated pitch 0.41 in METAL7 is different from 0.615 defined in technology file in preferred direction.
+[02/21 22:12:47     35s] Set Default Net Delay as 1000 ps.
+[02/21 22:12:47     35s] Set Default Net Load as 0.5 pF. 
+[02/21 22:12:47     35s] Set Default Input Pin Transition as 0.1 ps.
+[02/21 22:12:48     36s] Loading preference file DBS/powerplan.dat/gui.pref.tcl ...
+[02/21 22:12:48     36s] Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+[02/21 22:12:48     36s] 	These values will be used by all post-route extraction engines, including tQuantus, IQRC and Quantus QRC extraction.
+[02/21 22:12:48     36s] 	Capacitance filtering mode(-capFilterMode option of the setExtractRCMode) is 'relAndCoup' for all engines.
+[02/21 22:12:48     36s] 	The accuracy mode for postRoute effortLevel low extraction will be set to 'standard'.
+[02/21 22:12:48     36s] 	Default value for EffortLevel(-effortLevel option of the setExtractRCMode) in postRoute extraction mode is 'low'.
+[02/21 22:12:48     36s] Updating process node dependent CCOpt properties for the 130nm process node.
+[02/21 22:12:48     36s] addRing command will ignore shorts while creating rings.
+[02/21 22:12:48     36s] addRing command will disallow rings to go over rows.
+[02/21 22:12:48     36s] addRing command will consider rows while creating rings.
+[02/21 22:12:48     36s] The ring targets are set to core/block ring wires.
+[02/21 22:12:48     36s] addStripe will allow jog to connect padcore ring and block ring.
+[02/21 22:12:48     36s] Stripes will not extend to closest target.
+[02/21 22:12:48     36s] When breaking rings, the power planner will consider the existence of blocks.
+[02/21 22:12:48     36s] addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+[02/21 22:12:48     36s] The entire stripe set will break at the domain if one of the nets is not in the domain.
+[02/21 22:12:48     36s] Stripes will not be created over regions without power planning wires.
+[02/21 22:12:48     36s] Offset for stripe breaking is set to 0.
+[02/21 22:12:48     36s] Stripes will stop at the boundary of the specified area.
+[02/21 22:12:48     36s] AddStripe segment minimum length set to 1
+[02/21 22:12:48     36s] The power planner will set stripe antenna targets to none (no trimming allowed).
+[02/21 22:12:49     36s] Extraction setup Started 
+[02/21 22:12:49     36s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[02/21 22:12:49     36s] **WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
+[02/21 22:12:49     36s] Type 'man IMPEXT-6202' for more detail.
+[02/21 22:12:49     36s] Reading Capacitance Table File /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/tsmc013.capTbl ...
+[02/21 22:12:49     36s] Cap table was created using Encounter 04.20-s274_1.
+[02/21 22:12:49     36s] Process name: t013s8ml_fsg.
+[02/21 22:12:49     37s] Importing multi-corner RC tables ... 
+[02/21 22:12:49     37s] Summary of Active RC-Corners : 
+[02/21 22:12:49     37s]  
+[02/21 22:12:49     37s]  Analysis View: av_func_mode_max
+[02/21 22:12:49     37s]     RC-Corner Name        : RC_Corner
+[02/21 22:12:49     37s]     RC-Corner Index       : 0
+[02/21 22:12:49     37s]     RC-Corner Temperature : 25 Celsius
+[02/21 22:12:49     37s]     RC-Corner Cap Table   : '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/tsmc013.capTbl'
+[02/21 22:12:49     37s]     RC-Corner PreRoute Res Factor         : 1
+[02/21 22:12:49     37s]     RC-Corner PreRoute Cap Factor         : 1
+[02/21 22:12:49     37s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[02/21 22:12:49     37s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[02/21 22:12:49     37s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[02/21 22:12:49     37s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[02/21 22:12:49     37s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[02/21 22:12:49     37s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[02/21 22:12:49     37s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[02/21 22:12:49     37s]     RC-Corner Technology file: '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/RC_Corner/icecaps_8lm.tch'
+[02/21 22:12:49     37s]  
+[02/21 22:12:49     37s]  Analysis View: av_func_mode_min
+[02/21 22:12:49     37s]     RC-Corner Name        : RC_Corner
+[02/21 22:12:49     37s]     RC-Corner Index       : 0
+[02/21 22:12:49     37s]     RC-Corner Temperature : 25 Celsius
+[02/21 22:12:49     37s]     RC-Corner Cap Table   : '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/tsmc013.capTbl'
+[02/21 22:12:49     37s]     RC-Corner PreRoute Res Factor         : 1
+[02/21 22:12:49     37s]     RC-Corner PreRoute Cap Factor         : 1
+[02/21 22:12:49     37s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[02/21 22:12:49     37s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[02/21 22:12:49     37s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[02/21 22:12:49     37s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[02/21 22:12:49     37s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[02/21 22:12:49     37s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[02/21 22:12:49     37s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[02/21 22:12:49     37s]     RC-Corner Technology file: '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/RC_Corner/icecaps_8lm.tch'
+[02/21 22:12:49     37s] *Info: initialize multi-corner CTS.
+[02/21 22:12:50     38s] Reading timing constraints file '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/core_syn.sdc' ...
+[02/21 22:12:50     38s] Current (total cpu=0:00:38.1, real=0:01:32, peak res=1162.0M, current mem=1162.0M)
+[02/21 22:12:50     38s] **WARN: (TCLCMD-1014):	The SDC set_operating_conditions assertion is not supported. Please use the create_delay_corner command to specify the desired operating enviroment. Use the setAnalysisMode command to control single vs. bestCase/worstCase vs. on-chip variation timing analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/core_syn.sdc, Line 9).
+[02/21 22:12:50     38s] 
+[02/21 22:12:52     40s] **WARN: (TCLNL-330):	set_input_delay on clock root 'i_clk' is not supported. You should use the -source option to set_clock_latency to provide this offset. You can also use the global timing_allow_input_delay_on_clock_source to allow set_input_delay assertion to have an effect on clock source paths beginning at this clock root. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/core_syn.sdc, Line 12874).
+[02/21 22:12:52     40s] 
+[02/21 22:12:53     41s] INFO (CTE): Reading of timing constraints file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/core_syn.sdc completed, with 2 WARNING
+[02/21 22:12:53     41s] WARNING (CTE-25): Line: 11 of File /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/core_syn.sdc : Skipped unsupported command: set_max_area
+[02/21 22:12:53     41s] 
+[02/21 22:12:53     41s] 
+[02/21 22:12:53     41s] WARNING (CTE-25): Line: 8 of File /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/powerplan.dat/libs/mmmc/core_syn.sdc : Skipped unsupported command: set_units
+[02/21 22:12:53     41s] 
+[02/21 22:12:53     41s] 
+[02/21 22:12:53     41s] Ending "Constraint file reading stats" (total cpu=0:00:03.6, real=0:00:03.0, peak res=1189.5M, current mem=1189.5M)
+[02/21 22:12:53     41s] Current (total cpu=0:00:41.8, real=0:01:35, peak res=1189.5M, current mem=1189.5M)
+[02/21 22:12:53     41s] Creating Cell Server ...(0, 1, 1, 1)
+[02/21 22:12:53     41s] Summary for sequential cells identification: 
+[02/21 22:12:53     41s]   Identified SBFF number: 112
+[02/21 22:12:53     41s]   Identified MBFF number: 0
+[02/21 22:12:53     41s]   Identified SB Latch number: 0
+[02/21 22:12:53     41s]   Identified MB Latch number: 0
+[02/21 22:12:53     41s]   Not identified SBFF number: 8
+[02/21 22:12:53     41s]   Not identified MBFF number: 0
+[02/21 22:12:53     41s]   Not identified SB Latch number: 0
+[02/21 22:12:53     41s]   Not identified MB Latch number: 0
+[02/21 22:12:53     41s]   Number of sequential cells which are not FFs: 34
+[02/21 22:12:53     41s] Total number of combinational cells: 363
+[02/21 22:12:53     41s] Total number of sequential cells: 154
+[02/21 22:12:53     41s] Total number of tristate cells: 10
+[02/21 22:12:53     41s] Total number of level shifter cells: 0
+[02/21 22:12:53     41s] Total number of power gating cells: 0
+[02/21 22:12:53     41s] Total number of isolation cells: 0
+[02/21 22:12:53     41s] Total number of power switch cells: 0
+[02/21 22:12:53     41s] Total number of pulse generator cells: 0
+[02/21 22:12:53     41s] Total number of always on buffers: 0
+[02/21 22:12:53     41s] Total number of retention cells: 0
+[02/21 22:12:53     41s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 BUFX3 CLKBUFX2 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[02/21 22:12:53     41s] Total number of usable buffers: 16
+[02/21 22:12:53     41s] List of unusable buffers:
+[02/21 22:12:53     41s] Total number of unusable buffers: 0
+[02/21 22:12:53     41s] List of usable inverters: RFRDX2 RFRDX1 RFRDX4 CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[02/21 22:12:53     41s] Total number of usable inverters: 22
+[02/21 22:12:53     41s] List of unusable inverters:
+[02/21 22:12:53     41s] Total number of unusable inverters: 0
+[02/21 22:12:53     41s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[02/21 22:12:53     41s] Total number of identified usable delay cells: 8
+[02/21 22:12:53     41s] List of identified unusable delay cells:
+[02/21 22:12:53     41s] Total number of identified unusable delay cells: 0
+[02/21 22:12:53     41s] Creating Cell Server, finished. 
+[02/21 22:12:53     41s] 
+[02/21 22:12:53     41s] Deleting Cell Server ...
+[02/21 22:12:54     42s] % Begin Load floorplan data ... (date=02/21 22:12:54, mem=1192.1M)
+[02/21 22:12:54     42s] Reading floorplan file - DBS/powerplan.dat/core.fp.gz (mem = 1293.6M).
+[02/21 22:12:54     42s] % Begin Load floorplan data ... (date=02/21 22:12:54, mem=1192.2M)
+[02/21 22:12:54     42s] *info: reset 677269 existing net BottomPreferredLayer and AvoidDetour
+[02/21 22:12:55     43s] Deleting old partition specification.
+[02/21 22:12:55     43s] Set FPlanBox to (0 0 6966240 6956060)
+[02/21 22:12:55     43s] Generated pitch 0.41 in METAL7 is different from 0.615 defined in technology file in preferred direction.
+[02/21 22:12:55     43s]  ... processed partition successfully.
+[02/21 22:12:55     43s] Reading binary special route file DBS/powerplan.dat/core.fp.spr.gz (Created by Innovus v17.11-s080_1 on Sat Feb 21 21:58:02 2026, version: 1)
+[02/21 22:12:56     44s] Extracting standard cell pins and blockage ...... 
+[02/21 22:12:56     44s] Pin and blockage extraction finished
+[02/21 22:12:56     44s] % End Load floorplan data ... (date=02/21 22:12:56, total cpu=0:00:02.5, real=0:00:02.0, peak res=1278.1M, current mem=1278.1M)
+[02/21 22:12:56     44s] % End Load floorplan data ... (date=02/21 22:12:56, total cpu=0:00:02.6, real=0:00:02.0, peak res=1278.1M, current mem=1278.1M)
+[02/21 22:12:57     44s] % Begin Load SymbolTable ... (date=02/21 22:12:56, mem=1278.1M)
+[02/21 22:12:58     49s] % End Load SymbolTable ... (date=02/21 22:12:58, total cpu=0:00:04.5, real=0:00:01.0, peak res=1318.6M, current mem=1318.6M)
+[02/21 22:12:58     49s] % Begin Load placement data ... (date=02/21 22:12:58, mem=1316.8M)
+[02/21 22:12:58     49s] Reading placement file - DBS/powerplan.dat/core.place.gz.
+[02/21 22:12:58     49s] *** Checked 4 GNC rules.
+[02/21 22:12:58     49s] *** applyConnectGlobalNets disabled.
+[02/21 22:12:58     49s] ** Reading stdCellPlacement_binary (Created by Innovus v17.11-s080_1 on Sat Feb 21 21:58:04 2026, version# 1) ...
+[02/21 22:12:59     50s] *** Completed restorePlace (cpu=0:00:00.7 real=0:00:01.0 mem=1411.3M) ***
+[02/21 22:12:59     50s] Total net length = 6.626e+02 (3.313e+02 3.313e+02) (ext = 0.000e+00)
+[02/21 22:12:59     50s] % End Load placement data ... (date=02/21 22:12:59, total cpu=0:00:00.8, real=0:00:01.0, peak res=1318.9M, current mem=1318.9M)
+[02/21 22:12:59     50s] *** Checked 4 GNC rules.
+[02/21 22:12:59     50s] *** Applying global-net connections...
+[02/21 22:13:00     51s] *** Applied 4 GNC rules (cpu = 0:00:00.4)
+[02/21 22:13:00     51s] % Begin Load routing data ... (date=02/21 22:13:00, mem=1320.6M)
+[02/21 22:13:00     51s] Reading routing file - DBS/powerplan.dat/core.route.gz.
+[02/21 22:13:00     51s] Reading Innovus routing data (Created by Innovus v17.11-s080_1 on Sat Feb 21 21:58:05 2026 Format: 16.2) ...
+[02/21 22:13:02     55s] *** Total 675472 nets are successfully restored.
+[02/21 22:13:02     55s] *** Completed restoreRoute (cpu=0:00:03.6 real=0:00:02.0 mem=1422.2M) ***
+[02/21 22:13:02     55s] % End Load routing data ... (date=02/21 22:13:02, total cpu=0:00:03.7, real=0:00:02.0, peak res=1332.2M, current mem=1332.2M)
+[02/21 22:13:02     55s] Loading Drc markers ...
+[02/21 22:13:02     55s] ... 4 markers are loaded ...
+[02/21 22:13:02     55s] ... 4 geometry drc markers are loaded ...
+[02/21 22:13:02     55s] ... 0 antenna drc markers are loaded ...
+[02/21 22:13:02     55s] Reading property file DBS/powerplan.dat/core.prop
+[02/21 22:13:02     55s] *** Completed restoreProperty (cpu=0:00:00.2 real=0:00:00.0 mem=1422.2M) ***
+[02/21 22:13:06     59s] Set Default Input Pin Transition as 0.1 ps.
+[02/21 22:13:06     59s] **WARN: (GLOBAL-100):	Global 'timing_enable_default_delay_arc' has become obsolete. It will be removed in the next release.
+[02/21 22:13:07     59s] Updating RC grid for preRoute extraction ...
+[02/21 22:13:07     59s] Initializing multi-corner capacitance tables ... 
+[02/21 22:13:07     59s] Initializing multi-corner resistance tables ...
+[02/21 22:13:07     59s] % Begin Load power constraints ... (date=02/21 22:13:07, mem=1325.0M)
+[02/21 22:13:07     59s] % End Load power constraints ... (date=02/21 22:13:07, total cpu=0:00:00.0, real=0:00:00.0, peak res=1325.0M, current mem=1325.0M)
+[02/21 22:13:07     59s] Start generating vias ...
+[02/21 22:13:07     60s] #Skip building auto via since it is not turned on.
+[02/21 22:13:07     60s] Via generation completed.
+[02/21 22:13:07     60s] % Begin load AAE data ... (date=02/21 22:13:07, mem=1343.1M)
+[02/21 22:13:07     60s] % End load AAE data ... (date=02/21 22:13:07, total cpu=0:00:00.0, real=0:00:00.0, peak res=1343.1M, current mem=1332.9M)
+[02/21 22:13:07     60s] Creating Cell Server ...(0, 1, 1, 1)
+[02/21 22:13:07     60s] Summary for sequential cells identification: 
+[02/21 22:13:07     60s]   Identified SBFF number: 112
+[02/21 22:13:07     60s]   Identified MBFF number: 0
+[02/21 22:13:07     60s]   Identified SB Latch number: 0
+[02/21 22:13:07     60s]   Identified MB Latch number: 0
+[02/21 22:13:07     60s]   Not identified SBFF number: 8
+[02/21 22:13:07     60s]   Not identified MBFF number: 0
+[02/21 22:13:07     60s]   Not identified SB Latch number: 0
+[02/21 22:13:07     60s]   Not identified MB Latch number: 0
+[02/21 22:13:07     60s]   Number of sequential cells which are not FFs: 34
+[02/21 22:13:07     60s] Total number of combinational cells: 363
+[02/21 22:13:07     60s] Total number of sequential cells: 154
+[02/21 22:13:07     60s] Total number of tristate cells: 10
+[02/21 22:13:07     60s] Total number of level shifter cells: 0
+[02/21 22:13:07     60s] Total number of power gating cells: 0
+[02/21 22:13:07     60s] Total number of isolation cells: 0
+[02/21 22:13:07     60s] Total number of power switch cells: 0
+[02/21 22:13:07     60s] Total number of pulse generator cells: 0
+[02/21 22:13:07     60s] Total number of always on buffers: 0
+[02/21 22:13:07     60s] Total number of retention cells: 0
+[02/21 22:13:07     60s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 BUFX3 CLKBUFX2 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[02/21 22:13:07     60s] Total number of usable buffers: 16
+[02/21 22:13:07     60s] List of unusable buffers:
+[02/21 22:13:07     60s] Total number of unusable buffers: 0
+[02/21 22:13:07     60s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[02/21 22:13:07     60s] Total number of usable inverters: 19
+[02/21 22:13:07     60s] List of unusable inverters: RFRDX2 RFRDX1 RFRDX4
+[02/21 22:13:07     60s] Total number of unusable inverters: 3
+[02/21 22:13:07     60s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[02/21 22:13:07     60s] Total number of identified usable delay cells: 8
+[02/21 22:13:07     60s] List of identified unusable delay cells:
+[02/21 22:13:07     60s] Total number of identified unusable delay cells: 0
+[02/21 22:13:07     60s] Creating Cell Server, finished. 
+[02/21 22:13:07     60s] 
+[02/21 22:13:07     60s] Deleting Cell Server ...
+[02/21 22:13:07     60s] #% End load design ... (date=02/21 22:13:07, total cpu=0:00:38.6, real=0:00:32.0, peak res=1343.1M, current mem=1333.5M)
+[02/21 22:13:07     60s] 
+[02/21 22:13:07     60s] *** Summary of all messages that are not suppressed in this session:
+[02/21 22:13:07     60s] Severity  ID               Count  Summary                                  
+[02/21 22:13:07     60s] WARNING   IMPLF-44            21  Macro '%s' has no SIZE statement or a ze...
+[02/21 22:13:07     60s] WARNING   IMPLF-200          355  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[02/21 22:13:07     60s] WARNING   IMPLF-201          225  Pin '%s' in macro '%s' has no ANTENNADIF...
+[02/21 22:13:07     60s] WARNING   IMPLF-119           15  LAYER '%s' has been found in the databas...
+[02/21 22:13:07     60s] WARNING   IMPFP-3961           2  The techSite '%s' has no related standar...
+[02/21 22:13:07     60s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[02/21 22:13:07     60s] WARNING   IMPVL-159         1056  Pin '%s' of cell '%s' is defined in LEF ...
+[02/21 22:13:07     60s] WARNING   IMPPP-557            8  A single-layer VIARULE GENERATE for turn...
+[02/21 22:13:07     60s] WARNING   GLOBAL-100           2  Global '%s' has become obsolete. It will...
+[02/21 22:13:07     60s] WARNING   TCLCMD-1014          1  The SDC set_operating_conditions asserti...
+[02/21 22:13:07     60s] WARNING   TCLNL-330            1  set_input_delay on clock root '%s' is no...
+[02/21 22:13:07     60s] WARNING   TECHLIB-302         14  No function defined for cell '%s'. The c...
+[02/21 22:13:07     60s] WARNING   TECHLIB-436         20  Attribute '%s' on '%s' pin '%s' of cell ...
+[02/21 22:13:07     60s] *** Message Summary: 1721 warning(s), 0 error(s)
+[02/21 22:13:07     60s] 
+[02/21 22:28:40     62s] 
+[02/21 22:28:40     62s] *** Memory Usage v#1 (Current mem = 1566.457M, initial mem = 179.633M) ***
+[02/21 22:28:40     62s] 
+[02/21 22:28:40     62s] *** Summary of all messages that are not suppressed in this session:
+[02/21 22:28:40     62s] Severity  ID               Count  Summary                                  
+[02/21 22:28:40     62s] WARNING   IMPLF-44            21  Macro '%s' has no SIZE statement or a ze...
+[02/21 22:28:40     62s] WARNING   IMPLF-200          355  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[02/21 22:28:40     62s] WARNING   IMPLF-201          225  Pin '%s' in macro '%s' has no ANTENNADIF...
+[02/21 22:28:40     62s] WARNING   IMPLF-119           15  LAYER '%s' has been found in the databas...
+[02/21 22:28:40     62s] WARNING   IMPFP-3961           2  The techSite '%s' has no related standar...
+[02/21 22:28:40     62s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[02/21 22:28:40     62s] WARNING   IMPVL-159         1056  Pin '%s' of cell '%s' is defined in LEF ...
+[02/21 22:28:40     62s] WARNING   IMPPP-557            8  A single-layer VIARULE GENERATE for turn...
+[02/21 22:28:40     62s] WARNING   GLOBAL-100           2  Global '%s' has become obsolete. It will...
+[02/21 22:28:40     62s] WARNING   TCLCMD-1014          1  The SDC set_operating_conditions asserti...
+[02/21 22:28:40     62s] WARNING   TCLNL-330            1  set_input_delay on clock root '%s' is no...
+[02/21 22:28:40     62s] WARNING   TECHLIB-302         14  No function defined for cell '%s'. The c...
+[02/21 22:28:40     62s] WARNING   TECHLIB-436         20  Attribute '%s' on '%s' pin '%s' of cell ...
+[02/21 22:28:40     62s] *** Message Summary: 1721 warning(s), 0 error(s)
+[02/21 22:28:40     62s] 
+[02/21 22:28:40     62s] --- Ending "Innovus" (totcpu=0:01:03, real=0:17:22, mem=1566.5M) ---

@@ -1,0 +1,317 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : core
+Version: U-2022.12
+Date   : Thu Feb 12 16:46:54 2026
+****************************************
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: u_mac/i_clk_r_REG74970_S2
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: u_mac/i_clk_r_REG66771_S1
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  u_mac/i_clk_r_REG74970_S2/CK (DFFHQX8)                  0.00       0.50 r
+  u_mac/i_clk_r_REG74970_S2/Q (DFFHQX8)                   0.23       0.73 r
+  u_mac/U41511/Y (BUFX20)                                 0.17       0.89 r
+  u_mac/U42967/Y (BUFX20)                                 0.15       1.04 r
+  u_mac/U129482/Y (AND2X8)                                0.18       1.22 r
+  u_mac/U151901/Y (BUFX20)                                0.19       1.40 r
+  u_mac/U175253/Y (XNOR2X1)                               0.29       1.70 f
+  u_mac/U175308/Y (AO21X1)                                0.40       2.09 f
+  u_mac/U175357/CO (ADDFX2)                               0.48       2.57 f
+  u_mac/U175410/S (ADDFX2)                                0.61       3.18 f
+  u_mac/U175359/Y (NOR2X4)                                0.23       3.41 r
+  u_mac/U175402/Y (OAI21X4)                               0.16       3.56 f
+  u_mac/U175465/Y (INVX1)                                 0.17       3.74 r
+  u_mac/U41951/Y (OAI21X1)                                0.17       3.90 f
+  u_mac/U175466/Y (AOI21X2)                               0.19       4.09 r
+  u_mac/U175477/Y (XOR2X2)                                0.20       4.29 f
+  u_mac/U109021/Y (AND2X2)                                0.26       4.55 f
+  u_mac/U67180/Y (AND2X8)                                 0.19       4.74 f
+  u_mac/U67178/Y (INVX2)                                  0.10       4.85 r
+  u_mac/U83579/Y (NAND2X4)                                0.08       4.93 f
+  u_mac/U78510/Y (XNOR2X4)                                0.16       5.09 f
+  u_mac/U10936/Y (AND2X4)                                 0.19       5.29 f
+  u_mac/U398/Y (NOR2X4)                                   0.15       5.43 r
+  u_mac/U32576/Y (NAND2BX2)                               0.17       5.60 r
+  u_mac/U68587/Y (XOR2X1)                                 0.21       5.81 f
+  u_mac/U202311/Y (AND2X4)                                0.22       6.03 f
+  u_mac/U202312/Y (OR2X4)                                 0.22       6.25 f
+  u_mac/U202314/Y (NAND2X4)                               0.09       6.34 r
+  u_mac/U8589/Y (XNOR2X4)                                 0.16       6.50 r
+  u_mac/i_clk_r_REG66771_S1/D (DFFHQX8)                   0.00       6.50 r
+  data arrival time                                                  6.50
+
+  clock i_clk (rise edge)                                 6.25       6.25
+  clock network delay (ideal)                             0.50       6.75
+  clock uncertainty                                      -0.10       6.65
+  u_mac/i_clk_r_REG66771_S1/CK (DFFHQX8)                  0.00       6.65 r
+  library setup time                                     -0.15       6.50
+  data required time                                                 6.50
+  --------------------------------------------------------------------------
+  data required time                                                 6.50
+  data arrival time                                                 -6.50
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: u_softmax/softmax_core_inst/i_clk_r_REG45583_S11
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: u_softmax/softmax_core_inst/i_clk_r_REG45507_S14
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  u_softmax/softmax_core_inst/i_clk_r_REG45583_S11/CK (DFFHQX4)
+                                                          0.00       0.50 r
+  u_softmax/softmax_core_inst/i_clk_r_REG45583_S11/Q (DFFHQX4)
+                                                          0.23       0.73 r
+  u_softmax/softmax_core_inst/U1639/Y (INVX8)             0.10       0.83 f
+  u_softmax/softmax_core_inst/U6643/Y (INVX12)            0.16       0.99 r
+  u_softmax/softmax_core_inst/U7620/Y (XNOR2X4)           0.18       1.16 r
+  u_softmax/softmax_core_inst/U11018/Y (BUFX12)           0.26       1.42 r
+  u_softmax/softmax_core_inst/U19828/Y (AND2X8)           0.19       1.61 r
+  u_softmax/softmax_core_inst/U1147/Y (INVX12)            0.12       1.72 f
+  u_softmax/softmax_core_inst/U7635/Y (OAI22X1)           0.25       1.97 r
+  u_softmax/softmax_core_inst/U19166/S (ADDFHX2)          0.38       2.36 r
+  u_softmax/softmax_core_inst/U22297/CO (ADDFX2)          0.48       2.84 r
+  u_softmax/softmax_core_inst/U22308/S (ADDFX2)           0.50       3.33 f
+  u_softmax/softmax_core_inst/U19092/S (ADDFHX4)          0.33       3.67 r
+  u_softmax/softmax_core_inst/U741/Y (NAND2X4)            0.13       3.80 f
+  u_softmax/softmax_core_inst/U22520/Y (OAI21X4)          0.22       4.02 r
+  u_softmax/softmax_core_inst/U15496/Y (AND2X8)           0.17       4.19 r
+  u_softmax/softmax_core_inst/U14183/Y (NOR2X8)           0.07       4.26 f
+  u_softmax/softmax_core_inst/U8859/Y (NOR2X6)            0.12       4.38 r
+  u_softmax/softmax_core_inst/U8215/Y (NOR2X6)            0.08       4.46 f
+  u_softmax/softmax_core_inst/U7136/Y (NAND2X8)           0.18       4.64 r
+  u_softmax/softmax_core_inst/U7135/Y (INVX20)            0.14       4.78 f
+  u_softmax/softmax_core_inst/U22656/Y (OAI21X4)          0.14       4.92 r
+  u_softmax/softmax_core_inst/U22674/Y (XNOR2X4)          0.20       5.12 f
+  u_softmax/softmax_core_inst/U62126/Y (NAND2X1)          0.27       5.39 r
+  u_softmax/softmax_core_inst/U62128/Y (NAND4X4)          0.25       5.64 f
+  u_softmax/softmax_core_inst/U62129/Y (CLKINVX1)         0.18       5.82 r
+  u_softmax/softmax_core_inst/U18177/Y (AOI21X2)          0.14       5.96 f
+  u_softmax/softmax_core_inst/U18176/Y (NAND2BX4)         0.12       6.08 r
+  u_softmax/softmax_core_inst/U18174/Y (AOI21X4)          0.10       6.18 f
+  u_softmax/softmax_core_inst/U18171/Y (OAI21X4)          0.15       6.33 r
+  u_softmax/softmax_core_inst/U18170/Y (OAI2BB1X4)        0.08       6.42 f
+  u_softmax/softmax_core_inst/i_clk_r_REG45507_S14/D (DFFQX4)
+                                                          0.00       6.42 f
+  data arrival time                                                  6.42
+
+  clock i_clk (rise edge)                                 6.25       6.25
+  clock network delay (ideal)                             0.50       6.75
+  clock uncertainty                                      -0.10       6.65
+  u_softmax/softmax_core_inst/i_clk_r_REG45507_S14/CK (DFFQX4)
+                                                          0.00       6.65 r
+  library setup time                                     -0.23       6.42
+  data required time                                                 6.42
+  --------------------------------------------------------------------------
+  data required time                                                 6.42
+  data arrival time                                                 -6.42
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: u_mac/i_clk_r_REG71618_S6
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: u_acc/i_clk_r_REG27737_S6
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  u_mac/i_clk_r_REG71618_S6/CK (DFFQX2)                   0.00       0.50 r
+  u_mac/i_clk_r_REG71618_S6/Q (DFFQX2)                    0.34       0.84 r
+  u_mac/U162335/Y (XNOR2X1)                               0.24       1.08 f
+  u_mac/U162336/Y (CLKBUFX8)                              0.37       1.45 f
+  u_mac/U109103/Y (AND2X2)                                0.34       1.79 f
+  u_mac/U162337/Y (INVX3)                                 0.35       2.14 r
+  u_mac/U204649/Y (OAI22X1)                               0.26       2.40 f
+  u_mac/U204687/CO (ADDHX1)                               0.31       2.71 f
+  u_mac/DP_OP_7834J1_126_7580/U240/S (CMPR42X1)           0.79       3.50 f
+  u_mac/U12581/Y (NOR2XL)                                 0.87       4.37 r
+  u_mac/U204696/Y (OAI21X4)                               0.24       4.61 f
+  u_mac/U204700/Y (AOI21X2)                               0.29       4.90 r
+  u_mac/U28457/Y (INVX1)                                  0.22       5.12 f
+  u_mac/U266522/Y (AOI21X1)                               0.27       5.39 r
+  u_mac/U266524/Y (XOR2X1)                                0.27       5.66 f
+  u_mac/U40109/Y (AOI222XL)                               0.52       6.18 r
+  u_mac/U266525/Y (INVXL)                                 0.25       6.43 f
+  u_mac/o_mac[251] (mac_VS_int464_VS_int832_VL16_WIDTH_int44_WIDTH_int88)
+                                                          0.00       6.43 f
+  u_acc/i_mac[251] (acc_K256_VS_int464_VL16_AD16)         0.00       6.43 f
+  u_acc/i_clk_r_REG27737_S6/D (DFFHQX4)                   0.00       6.43 f
+  data arrival time                                                  6.43
+
+  clock i_clk (rise edge)                                 6.25       6.25
+  clock network delay (ideal)                             0.50       6.75
+  clock uncertainty                                      -0.10       6.65
+  u_acc/i_clk_r_REG27737_S6/CK (DFFHQX4)                  0.00       6.65 r
+  library setup time                                     -0.22       6.43
+  data required time                                                 6.43
+  --------------------------------------------------------------------------
+  data required time                                                 6.43
+  data arrival time                                                 -6.43
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: u_mac/i_clk_r_REG74971_S2
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: u_mac/i_clk_r_REG65468_S2
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  u_mac/i_clk_r_REG74971_S2/CK (DFFHQX8)                  0.00       0.50 r
+  u_mac/i_clk_r_REG74971_S2/Q (DFFHQX8)                   0.22       0.72 r
+  u_mac/U48671/Y (INVX16)                                 0.07       0.79 f
+  u_mac/U40663/Y (INVX20)                                 0.11       0.89 r
+  u_mac/U43699/Y (BUFX20)                                 0.24       1.13 r
+  u_mac/U125943/Y (AND2X8)                                0.22       1.36 r
+  u_mac/U128163/Y (BUFX20)                                0.21       1.57 r
+  u_mac/U174487/Y (XNOR2X1)                               0.29       1.86 f
+  u_mac/U174488/Y (OAI22X1)                               0.49       2.34 r
+  u_mac/U174489/Y (CLKINVX1)                              0.25       2.59 f
+  u_mac/U174533/S (ADDFX2)                                0.62       3.22 f
+  u_mac/U148133/Y (NAND2X1)                               0.31       3.53 r
+  u_mac/U62894/Y (OAI21X2)                                0.18       3.71 f
+  u_mac/U77861/Y (AOI21X4)                                0.15       3.86 r
+  u_mac/U174532/Y (OAI21X4)                               0.16       4.02 f
+  u_mac/U174632/Y (AOI21X1)                               0.26       4.28 r
+  u_mac/U7127/Y (XOR2X1)                                  0.27       4.55 f
+  u_mac/U174638/Y (AND2X2)                                0.28       4.84 f
+  u_mac/U737/Y (NOR2X4)                                   0.17       5.01 r
+  u_mac/U83163/Y (NAND2BX2)                               0.19       5.20 r
+  u_mac/U174641/Y (XOR2X4)                                0.18       5.38 f
+  u_mac/U106310/Y (AND2X6)                                0.18       5.56 f
+  u_mac/U174642/Y (OR2X8)                                 0.19       5.75 f
+  u_mac/U21228/Y (NAND2X4)                                0.08       5.83 r
+  u_mac/U57105/Y (NAND2X4)                                0.11       5.94 f
+  u_mac/U34538/Y (NAND2X4)                                0.12       6.07 r
+  u_mac/U41377/Y (NAND3X8)                                0.10       6.16 f
+  u_mac/U41376/Y (XOR2X4)                                 0.14       6.30 f
+  u_mac/U7125/Y (NOR2X8)                                  0.12       6.43 r
+  u_mac/U44002/Y (NAND2X4)                                0.08       6.51 f
+  u_mac/i_clk_r_REG65468_S2/D (DFFHQX8)                   0.00       6.51 f
+  data arrival time                                                  6.51
+
+  clock i_clk (rise edge)                                 6.25       6.25
+  clock network delay (ideal)                             0.50       6.75
+  clock uncertainty                                      -0.10       6.65
+  u_mac/i_clk_r_REG65468_S2/CK (DFFHQX8)                  0.00       6.65 r
+  library setup time                                     -0.14       6.51
+  data required time                                                 6.51
+  --------------------------------------------------------------------------
+  data required time                                                 6.51
+  data arrival time                                                 -6.51
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: u_softmax/softmax_core_inst/i_clk_r_REG33008_S13
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: u_softmax/softmax_core_inst/i_clk_r_REG32958_S14
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  u_softmax/softmax_core_inst/i_clk_r_REG33008_S13/CK (DFFQX1)
+                                                          0.00       0.50 r
+  u_softmax/softmax_core_inst/i_clk_r_REG33008_S13/Q (DFFQX1)
+                                                          0.54       1.04 r
+  u_softmax/softmax_core_inst/U53703/Y (AO22X4)           0.31       1.35 r
+  u_softmax/softmax_core_inst/U1046/Y (BUFX16)            0.17       1.53 r
+  u_softmax/softmax_core_inst/U45092/Y (XNOR2X1)          0.38       1.91 r
+  u_softmax/softmax_core_inst/U54216/Y (OAI22X2)          0.22       2.13 f
+  u_softmax/softmax_core_inst/U7708/CO (ADDFX2)           0.47       2.60 f
+  u_softmax/softmax_core_inst/U3342/CO (ADDFHX4)          0.34       2.94 f
+  u_softmax/softmax_core_inst/U3341/Y (OAI21X4)           0.14       3.07 r
+  u_softmax/softmax_core_inst/U16619/Y (OAI2BB1X2)        0.10       3.18 f
+  u_softmax/softmax_core_inst/U54260/S (ADDFX2)           0.54       3.71 f
+  u_softmax/softmax_core_inst/U19627/S (ADDFHX4)          0.33       4.04 f
+  u_softmax/softmax_core_inst/U34108/Y (NAND2X2)          0.16       4.20 r
+  u_softmax/softmax_core_inst/U16635/Y (OAI21X2)          0.14       4.34 f
+  u_softmax/softmax_core_inst/U14553/Y (AOI21X4)          0.14       4.48 r
+  u_softmax/softmax_core_inst/U14844/Y (OAI21X4)          0.11       4.59 f
+  u_softmax/softmax_core_inst/U8195/Y (INVX6)             0.11       4.69 r
+  u_softmax/softmax_core_inst/U521/Y (INVX16)             0.09       4.79 f
+  u_softmax/softmax_core_inst/U16778/Y (AOI21X4)          0.14       4.92 r
+  u_softmax/softmax_core_inst/U16777/Y (OAI21X4)          0.10       5.02 f
+  u_softmax/softmax_core_inst/U16776/Y (XNOR2X4)          0.19       5.22 f
+  u_softmax/softmax_core_inst/U2820/Y (NAND2X2)           0.19       5.40 r
+  u_softmax/softmax_core_inst/U62656/Y (NAND4X4)          0.19       5.60 f
+  u_softmax/softmax_core_inst/U67311/Y (NOR2X1)           0.23       5.83 r
+  u_softmax/softmax_core_inst/U5087/Y (NAND3BX2)          0.21       6.04 r
+  u_softmax/softmax_core_inst/U17801/Y (AOI21X2)          0.13       6.17 f
+  u_softmax/softmax_core_inst/U7782/Y (OAI21X2)           0.21       6.38 r
+  u_softmax/softmax_core_inst/U17799/Y (OAI2BB1X2)        0.11       6.49 f
+  u_softmax/softmax_core_inst/i_clk_r_REG32958_S14/D (DFFHQX4)
+                                                          0.00       6.49 f
+  data arrival time                                                  6.49
+
+  clock i_clk (rise edge)                                 6.25       6.25
+  clock network delay (ideal)                             0.50       6.75
+  clock uncertainty                                      -0.10       6.65
+  u_softmax/softmax_core_inst/i_clk_r_REG32958_S14/CK (DFFHQX4)
+                                                          0.00       6.65 r
+  library setup time                                     -0.16       6.49
+  data required time                                                 6.49
+  --------------------------------------------------------------------------
+  data required time                                                 6.49
+  data arrival time                                                 -6.49
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1

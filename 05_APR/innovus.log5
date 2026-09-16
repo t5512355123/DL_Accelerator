@@ -1,0 +1,844 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2017 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v17.11-s080_1, built Fri Aug 4 11:13:11 PDT 2017
+Options:	
+Date:		Sun Feb 22 18:43:19 2026
+Host:		cad39 (x86_64 w/Linux 3.10.0-1160.88.1.el7.x86_64) (6cores*24cpus*Intel(R) Xeon(R) CPU E5-2620 v2 @ 2.10GHz 15360KB)
+OS:		CentOS Linux release 7.9.2009 (Core)
+
+License:
+		invs	Innovus Implementation System	17.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (257 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+<CMD> getDrawView
+<CMD> loadWorkspace -name Physical
+<CMD> win
+<CMD> encMessage warning 0
+Suppress "**WARN ..." messages.
+<CMD> encMessage debug 0
+<CMD> encMessage info 0
+**WARN: (GLOBAL-100):	Global 'timing_enable_default_delay_arc' has become obsolete. It will be removed in the next release.
+RC_Corner
+**WARN: (IMPLF-119):	LAYER 'METAL1' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+**WARN: (IMPLF-119):	LAYER 'METAL2' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+**WARN: (IMPLF-119):	LAYER 'METAL3' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+**WARN: (IMPLF-119):	LAYER 'METAL4' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+**WARN: (IMPLF-119):	LAYER 'METAL5' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+**WARN: (IMPLF-119):	LAYER 'METAL6' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+**WARN: (IMPLF-119):	LAYER 'METAL7' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+**WARN: (IMPLF-119):	LAYER 'METAL8' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+**WARN: (IMPLF-119):	LAYER 'VIA12' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+**WARN: (IMPLF-119):	LAYER 'VIA23' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+**WARN: (IMPLF-119):	LAYER 'VIA34' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+**WARN: (IMPLF-119):	LAYER 'VIA45' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+**WARN: (IMPLF-119):	LAYER 'VIA56' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+**WARN: (IMPLF-119):	LAYER 'VIA67' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+**WARN: (IMPLF-119):	LAYER 'VIA78' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+**WARN: (IMPLF-44):	Macro 'PDC0102CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PDC0204CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PDC0408CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PDC1216CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PDS0102CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PDS0204CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PDS0408CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PDS1216CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRC0102CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRC0204CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRC0408CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRC1216CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRS0102CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRS0204CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRS0408CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRS1216CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PVDD1CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PVSS1CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PVSS3CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PXOE1CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (EMS-27):	Message (IMPLF-44) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (IMPLF-200):	Pin 'AA[0]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'AA[1]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'AA[2]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'AA[3]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'AA[4]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'AA[5]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'AB[0]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'AB[1]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'AB[2]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'AB[3]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'AB[4]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'AB[5]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'CENA' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'CENB' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'CLKA' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'CLKB' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'DB[0]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'DB[10]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'DB[11]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'DB[12]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (EMS-27):	Message (IMPLF-200) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (IMPLF-201):	Pin 'QA[0]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'QA[10]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'QA[11]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'QA[12]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'QA[13]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'QA[14]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'QA[15]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'QA[1]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'QA[2]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'QA[3]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'QA[4]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'QA[5]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'QA[6]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'QA[7]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'QA[8]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'QA[9]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'PAD' in macro 'PRUW24DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'C' in macro 'PRUW24DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'PAD' in macro 'PRUW16DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-201):	Pin 'C' in macro 'PRUW16DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (EMS-27):	Message (IMPLF-201) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM1 GENERATE.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM2 GENERATE.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM3 GENERATE.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM4 GENERATE.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM5 GENERATE.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM6 GENERATE.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM7 GENERATE.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM8 GENERATE.
+Loading view definition file from /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/viewDefinition.tcl
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0' of cell 'ACCSHCINX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1' of cell 'ACCSHCINX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0' of cell 'ACCSHCINX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1' of cell 'ACCSHCINX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSIHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSIHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSIHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSIHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ACHCINX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ACHCINX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CON' of cell 'ACHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CON' of cell 'ACHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'S' of cell 'ADDFHX1' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ADDFHX1' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'S' of cell 'ADDFHX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ADDFHX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'HOLDX1'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS3DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD2POC'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'HOLDX1'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/fast.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS3DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD2POC'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+*** End library_loading (cpu=0.05min, real=0.05min, mem=21.0M, fe_cpu=0.51min, fe_real=0.98min, fe_mem=549.9M) ***
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X4' is defined in LEF but not in the timing library.
+**WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+*** Netlist is unique.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+Loading preference file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/gui.pref.tcl ...
+**WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+**WARN: (IMPOPT-3602):	The specified path group name reg2out is not defined.
+**WARN: (IMPOPT-3602):	The specified path group name in2reg is not defined.
+**WARN: (IMPOPT-3602):	The specified path group name in2out is not defined.
+**WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+**WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
+core
+**WARN: (IMPSYC-2):	Timing information is not defined for cell ANTENNA; Check the timing library (.lib) file and make sure the timing information exists for the cell and you can run the checkTimingLibrary command to verify if the timing library has complete information after the design is loaded.
+**WARN: (GLOBAL-100):	Global 'timing_enable_default_delay_arc' has become obsolete. It will be removed in the next release.
+'set_default_switching_activity' finished successfully.
+Loading path group file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/mmmc/pathgroup.sdc ...
+<CMD> setDrawView place
+<CMD> selectWire 376.4100 1090.7050 376.6100 1149.5350 4 u_mac/n87967
+<CMD> deselectAll
+<CMD> selectWire 373.6500 1084.1450 373.8500 1114.2750 4 u_mac/n175033
+<CMD> deselectAll
+<CMD> selectWire 64.8600 15.5800 72.8600 3462.4500 2 VDD
+<CMD> deselectAll
+<CMD> selectWire 92.3600 816.0050 92.5600 825.6350 6 {i_A[217]}
+<CMD> deselectAll
+**ERROR: (IMPSYT-6000):	No Object Selected.
+<CMD> selectWire 379.6300 1020.5950 379.8300 1189.7150 6 u_mac/n166703
+<CMD> setLayerPreference violation -isVisible 1
+<CMD> violationBrowser -all -no_display_false
+<CMD> deselectAll
+<CMD> selectWire 373.6500 1118.5850 375.2300 1118.7850 3 u_mac/FE_OFN5841_n317435
+<CMD> setLayerPreference allM0 -isVisible 0
+<CMD> setLayerPreference allM1 -isVisible 0
+<CMD> setLayerPreference allM2Cont -isVisible 0
+<CMD> setLayerPreference allM2 -isVisible 0
+<CMD> setLayerPreference allM3Cont -isVisible 0
+<CMD> setLayerPreference allM3 -isVisible 0
+<CMD> setLayerPreference allM4Cont -isVisible 0
+<CMD> setLayerPreference allM4 -isVisible 0
+<CMD> setLayerPreference allM5Cont -isVisible 0
+<CMD> setLayerPreference allM5 -isVisible 0
+<CMD> setLayerPreference allM6Cont -isVisible 0
+<CMD> setLayerPreference allM6 -isVisible 0
+<CMD> setLayerPreference allM7Cont -isVisible 0
+<CMD> setLayerPreference allM7 -isVisible 0
+<CMD> setLayerPreference allM8Cont -isVisible 0
+<CMD> setLayerPreference allM8 -isVisible 0
+<CMD> setLayerPreference allM3 -isVisible 1
+<CMD> setLayerPreference allM4Cont -isVisible 1
+<CMD> setLayerPreference allM4 -isVisible 1
+<CMD> setLayerPreference allM4 -isVisible 0
+<CMD> setLayerPreference pinObj -isVisible 1
+<CMD> setLayerPreference cellBlkgObj -isVisible 1
+<CMD> setLayerPreference layoutObj -isVisible 1
+<CMD> setLayerPreference pinObj -isVisible 0
+<CMD> setLayerPreference cellBlkgObj -isVisible 0
+<CMD> setLayerPreference layoutObj -isVisible 0
+<CMD> setLayerPreference obstruct -isVisible 0
+<CMD> setLayerPreference screen -isVisible 0
+<CMD> setLayerPreference macroOnly -isVisible 0
+<CMD> setLayerPreference layerBlk -isVisible 0
+<CMD> setLayerPreference fillBlk -isVisible 0
+<CMD> setLayerPreference trimBlk -isVisible 0
+<CMD> setLayerPreference drcRegion -isVisible 0
+<CMD> setLayerPreference blockHalo -isVisible 0
+<CMD> setLayerPreference routingHalo -isVisible 0
+<CMD> setLayerPreference lithoHalo -isVisible 0
+<CMD> setLayerPreference blkLink -isVisible 0
+<CMD> setLayerPreference sitePattern -isVisible 1
+<CMD> setLayerPreference macroSitePattern -isVisible 1
+<CMD> setLayerPreference overlapMacro -isVisible 1
+<CMD> setLayerPreference overlapGuide -isVisible 1
+<CMD> setLayerPreference overlapBlk -isVisible 1
+<CMD> setLayerPreference relFPlan -isVisible 0
+<CMD> setLayerPreference sdpGroup -isVisible 0
+<CMD> setLayerPreference sdpConnect -isVisible 0
+<CMD> setLayerPreference sizeBlkg -isVisible 0
+<CMD> setLayerPreference resizeFPLine1 -isVisible 0
+<CMD> setLayerPreference resizeFPLine2 -isVisible 0
+<CMD> setLayerPreference congTag -isVisible 0
+<CMD> setLayerPreference ioSlot -isVisible 0
+<CMD> setLayerPreference overlapMacro -isVisible 0
+<CMD> setLayerPreference overlapGuide -isVisible 0
+<CMD> setLayerPreference overlapBlk -isVisible 0
+<CMD> setLayerPreference datapath -isVisible 0
+<CMD> setLayerPreference hinst -isVisible 0
+<CMD> setLayerPreference guide -isVisible 0
+<CMD> setLayerPreference fence -isVisible 0
+<CMD> setLayerPreference region -isVisible 0
+<CMD> setLayerPreference partition -isVisible 0
+<CMD> setLayerPreference instanceCell -isVisible 0
+<CMD> setLayerPreference instanceFunction -isVisible 0
+<CMD> setLayerPreference instanceStatus -isVisible 0
+<CMD> setLayerPreference allM0 -isVisible 1
+<CMD> setLayerPreference allM1 -isVisible 1
+<CMD> setLayerPreference allM2Cont -isVisible 1
+<CMD> setLayerPreference allM2 -isVisible 1
+<CMD> setLayerPreference allM3Cont -isVisible 1
+<CMD> setLayerPreference allM4 -isVisible 1
+<CMD> setLayerPreference allM5Cont -isVisible 1
+<CMD> setLayerPreference allM5 -isVisible 1
+<CMD> setLayerPreference allM6Cont -isVisible 1
+<CMD> setLayerPreference allM6 -isVisible 1
+<CMD> setLayerPreference allM7Cont -isVisible 1
+<CMD> setLayerPreference allM7 -isVisible 1
+<CMD> setLayerPreference allM8Cont -isVisible 1
+<CMD> setLayerPreference allM8 -isVisible 1
+<CMD> deselectAll
+<CMD> selectWire 375.0300 985.7450 375.2300 1420.1350 6 u_mac/FE_OFN5285_n5061
+<CMD> deselectAll
+<CMD> selectWire 375.0300 985.7450 375.2300 1420.1350 6 u_mac/FE_OFN5285_n5061
+<CMD> setLayerPreference allM0 -isVisible 0
+<CMD> setLayerPreference allM1 -isVisible 0
+<CMD> setLayerPreference allM2Cont -isVisible 0
+<CMD> setLayerPreference allM2 -isVisible 0
+<CMD> setLayerPreference allM3Cont -isVisible 0
+<CMD> setLayerPreference allM3 -isVisible 0
+<CMD> setLayerPreference allM4Cont -isVisible 0
+<CMD> setLayerPreference allM4 -isVisible 0
+<CMD> setLayerPreference allM5Cont -isVisible 0
+<CMD> setLayerPreference allM5 -isVisible 0
+<CMD> setLayerPreference allM6Cont -isVisible 0
+<CMD> setLayerPreference allM6 -isVisible 0
+<CMD> setLayerPreference allM7Cont -isVisible 0
+<CMD> setLayerPreference allM7 -isVisible 0
+<CMD> setLayerPreference allM8Cont -isVisible 0
+<CMD> setLayerPreference allM8 -isVisible 0
+<CMD> setLayerPreference allM4 -isVisible 1
+<CMD> deselectAll
+<CMD> selectWire 375.0300 1112.8450 375.2300 1121.2450 4 u_mac/mult_x_2147_a_2_
+<CMD> zoomBox 374.525 1118.28 375.795 1119.745
+<CMD> gui_select -rect {375.117 1119.626 375.098 1119.645}
+<CMD> selectWire 375.0300 1112.8450 375.2300 1121.2450 4 u_mac/mult_x_2147_a_2_
+<CMD> setLayerPreference allM0 -isVisible 1
+<CMD> setLayerPreference allM1 -isVisible 1
+<CMD> setLayerPreference allM2Cont -isVisible 1
+<CMD> setLayerPreference allM2 -isVisible 1
+<CMD> setLayerPreference allM3Cont -isVisible 1
+<CMD> setLayerPreference allM3 -isVisible 1
+<CMD> setLayerPreference allM4Cont -isVisible 1
+<CMD> setLayerPreference allM5Cont -isVisible 1
+<CMD> setLayerPreference allM5 -isVisible 1
+<CMD> setLayerPreference allM6Cont -isVisible 1
+<CMD> setLayerPreference allM6 -isVisible 1
+<CMD> setLayerPreference allM7Cont -isVisible 1
+<CMD> setLayerPreference allM7 -isVisible 1
+<CMD> setLayerPreference allM8Cont -isVisible 1
+<CMD> setLayerPreference allM8 -isVisible 1
+<CMD> deselectAll
+<CMD> selectWire 367.2100 1118.3800 373.8500 1118.5800 3 u_mac/FE_OFN5841_n317435
+<CMD> setLayerPreference allM0 -isVisible 0
+<CMD> setLayerPreference allM1 -isVisible 0
+<CMD> setLayerPreference allM2Cont -isVisible 0
+<CMD> setLayerPreference allM2 -isVisible 0
+<CMD> setLayerPreference allM3Cont -isVisible 0
+<CMD> setLayerPreference allM3 -isVisible 0
+<CMD> setLayerPreference allM4Cont -isVisible 0
+<CMD> setLayerPreference allM4 -isVisible 0
+<CMD> setLayerPreference allM5Cont -isVisible 0
+<CMD> setLayerPreference allM5 -isVisible 0
+<CMD> setLayerPreference allM6Cont -isVisible 0
+<CMD> setLayerPreference allM6 -isVisible 0
+<CMD> setLayerPreference allM7Cont -isVisible 0
+<CMD> setLayerPreference allM7 -isVisible 0
+<CMD> setLayerPreference allM8Cont -isVisible 0
+<CMD> setLayerPreference allM8 -isVisible 0
+<CMD> setLayerPreference allM4 -isVisible 1
+<CMD> uiSetTool cutWire
+<CMD> set layerNameNoAbbreviation 0
+<CMD> set layerNameNoAbbreviation 1
+<CMD> editCutWire -only_visible_wires -line { 351.824 1077.122 352.551 1077.122 }
+Cut-line is auto-snapped from (351.824000 1077.122000 352.551000 1077.122000) to (351.825000 1077.120000 352.550000 1077.120000).
+<CMD> set layerNameNoAbbreviation 0
+<CMD> set layerNameNoAbbreviation 1
+<CMD> editCutWire -only_visible_wires -line { 351.851 1067.109 352.443 1067.109 }
+Cut-line is auto-snapped from (351.851000 1067.109000 352.443000 1067.109000) to (351.850000 1067.110000 352.445000 1067.110000).
+<CMD> uiSetTool select
+<CMD> deselectAll
+<CMD> selectWire 352.0300 1066.9250 352.2300 1077.3750 4 u_mac/FE_OFN5841_n317435
+<CMD> setEdit -layer_horizontal METAL1
+<CMD> setEdit -layer_vertical METAL1
+<CMD> setEdit -layer_vertical METAL6
+<CMD> editChangeLayer
+<CMD> setLayerPreference allM5Cont -isVisible 1
+<CMD> setLayerPreference allM5 -isVisible 1
+<CMD> setLayerPreference allM6Cont -isVisible 1
+<CMD> setLayerPreference allM6 -isVisible 1
+<CMD> undo
+<CMD> uiSetTool move
+<CMD> deselectAll
+<CMD> selectWire 352.0300 1039.8650 352.2300 1735.4250 6 u_mac/n137265
+<CMD> editMove 0.4395 -0.01
+<CMD> undo
+<CMD> setLayerPreference allM5Cont -isVisible 0
+<CMD> setLayerPreference allM5 -isVisible 0
+<CMD> setLayerPreference allM6Cont -isVisible 0
+<CMD> setLayerPreference allM6 -isVisible 0
+<CMD> selectWire 352.0300 1044.7850 352.2300 1067.1250 4 u_mac/FE_OFN5841_n317435
+<CMD> editMove -0.5795 0.055
+<CMD> undo
+<CMD> uiSetTool select
+<CMD> selectWire 352.0300 1044.7850 352.2300 1067.1250 4 u_mac/FE_OFN5841_n317435
+<CMD> uiSetTool addWire
+<CMD> set layerNameNoAbbreviation 0
+<CMD> getEdit -force_patch
+<CMD> getEdit -layer_horizontal
+<CMD> getEdit -layer_vertical
+<CMD> setLayerPreference M1 -isVisible 1
+<CMD> setLayerPreference M6 -isVisible 1
+<CMD> redraw
+<CMD> set layerNameNoAbbreviation 1
+**ERROR: (IMPSPR-55):	<e> to open Edit Route form to input net name(s).
+**ERROR: (IMPSPR-55):	<e> to open Edit Route form to input net name(s).
+<CMD_INTERNAL> editCancelRoute
+<CMD> set layerNameNoAbbreviation 0
+<CMD> getEdit -force_patch
+<CMD> getEdit -layer_horizontal
+<CMD> getEdit -layer_vertical
+<CMD> set layerNameNoAbbreviation 1
+**ERROR: (IMPSPR-55):	<e> to open Edit Route form to input net name(s).
+<CMD_INTERNAL> editCancelRoute
+<CMD> setEdit -layer_vertical METAL2
+<CMD> uiSetTool select
+<CMD> editChangeLayer
+<CMD> setLayerPreference allM3 -isVisible 1
+<CMD> setLayerPreference allM4Cont -isVisible 1
+<CMD> setLayerPreference allM3Cont -isVisible 1
+<CMD> setLayerPreference allM2 -isVisible 1
+<CMD> undo
+<CMD> undo
+<CMD> setLayerPreference allM2Cont -isVisible 1
+<CMD> setLayerPreference allM2Cont -isVisible 0
+<CMD> setLayerPreference allM2Cont -isVisible 1
+<CMD> setLayerPreference allM0 -isVisible 1
+<CMD> setLayerPreference allM6 -isVisible 1
+<CMD> setLayerPreference allM6 -isVisible 0
+<CMD> uiSetTool cutWire
+<CMD> set layerNameNoAbbreviation 0
+<CMD> set layerNameNoAbbreviation 1
+<CMD> editCutWire -only_visible_wires -line { 351.9025 1065.133 352.4875 1065.133 }
+Cut-line is auto-snapped from (351.902500 1065.133000 352.487500 1065.133000) to (351.900000 1065.135000 352.485000 1065.135000).
+<CMD> set layerNameNoAbbreviation 0
+<CMD> set layerNameNoAbbreviation 1
+<CMD> editCutWire -only_visible_wires -line { 351.8595 1063.8935 352.4355 1063.8935 }
+Cut-line is auto-snapped from (351.859500 1063.893500 352.435500 1063.893500) to (351.860000 1063.895000 352.435000 1063.895000).
+<CMD> undo
+<CMD> set layerNameNoAbbreviation 0
+<CMD> set layerNameNoAbbreviation 1
+<CMD> editCutWire -only_visible_wires -line { 351.832 1064.1175 352.502 1064.1175 }
+Cut-line is auto-snapped from (351.832000 1064.117500 352.502000 1064.117500) to (351.830000 1064.115000 352.500000 1064.115000).
+<CMD> uiSetTool select
+<CMD> deselectAll
+<CMD> selectWire 352.0300 1064.0550 352.2300 1065.0750 4 u_mac/FE_OFN5841_n317435
+<CMD> editChangeLayer
+<CMD> redraw
+<CMD> zoomBox 83.345 812.175 84.615 813.64
+<CMD> deselectAll
+<CMD> selectWire 77.8900 812.7450 83.9500 812.9050 1 {i_A[266]}
+<CMD> setLayerPreference allM3Cont -isVisible 0
+<CMD> setLayerPreference allM2 -isVisible 0
+<CMD> setLayerPreference allM2Cont -isVisible 0
+<CMD> setLayerPreference allM1 -isVisible 1
+<CMD> setLayerPreference allM0 -isVisible 0
+<CMD> setLayerPreference allM1 -isVisible 0
+<CMD> setLayerPreference allM4 -isVisible 0
+<CMD> setLayerPreference allM4Cont -isVisible 0
+<CMD> setLayerPreference allM0 -isVisible 1
+<CMD> setLayerPreference allM1 -isVisible 1
+<CMD> setLayerPreference allM2Cont -isVisible 1
+<CMD> setLayerPreference allM2 -isVisible 1
+<CMD> setLayerPreference allM3Cont -isVisible 1
+<CMD> setLayerPreference allM4Cont -isVisible 1
+<CMD> setLayerPreference allM4 -isVisible 1
+<CMD> setLayerPreference allM5Cont -isVisible 1
+<CMD> setLayerPreference allM5 -isVisible 1
+<CMD> setLayerPreference allM6Cont -isVisible 1
+<CMD> setLayerPreference allM6 -isVisible 1
+<CMD> setLayerPreference allM7Cont -isVisible 1
+<CMD> setLayerPreference allM7 -isVisible 1
+<CMD> setLayerPreference allM8Cont -isVisible 1
+<CMD> setLayerPreference allM8 -isVisible 1
+<CMD> setLayerPreference allM0 -isVisible 0
+<CMD> setLayerPreference allM1 -isVisible 0
+<CMD> setLayerPreference allM2Cont -isVisible 0
+<CMD> setLayerPreference allM2 -isVisible 0
+<CMD> setLayerPreference allM3Cont -isVisible 0
+<CMD> setLayerPreference allM3 -isVisible 0
+<CMD> setLayerPreference allM4Cont -isVisible 0
+<CMD> setLayerPreference allM4 -isVisible 0
+<CMD> setLayerPreference allM5Cont -isVisible 0
+<CMD> setLayerPreference allM5 -isVisible 0
+<CMD> setLayerPreference allM6Cont -isVisible 0
+<CMD> setLayerPreference allM6 -isVisible 0
+<CMD> setLayerPreference allM7Cont -isVisible 0
+<CMD> setLayerPreference allM7 -isVisible 0
+<CMD> setLayerPreference allM8Cont -isVisible 0
+<CMD> setLayerPreference allM8 -isVisible 0
+<CMD> setLayerPreference allM0 -isVisible 1
+<CMD> setLayerPreference allM1 -isVisible 1
+<CMD> setLayerPreference allM2Cont -isVisible 1
+<CMD> setLayerPreference allM2 -isVisible 1
+<CMD> setLayerPreference allM3Cont -isVisible 1
+<CMD> setLayerPreference allM3 -isVisible 1
+<CMD> setLayerPreference allM4Cont -isVisible 1
+<CMD> setLayerPreference allM4 -isVisible 1
+<CMD> setLayerPreference allM5Cont -isVisible 1
+<CMD> setLayerPreference allM5 -isVisible 1
+<CMD> setLayerPreference allM6Cont -isVisible 1
+<CMD> setLayerPreference allM6 -isVisible 1
+<CMD> setLayerPreference allM7Cont -isVisible 1
+<CMD> setLayerPreference allM7 -isVisible 1
+<CMD> setLayerPreference allM8Cont -isVisible 1
+<CMD> setLayerPreference allM8 -isVisible 1
+<CMD> deselectAll
+<CMD> selectWire 77.8900 812.7450 83.9500 812.9050 1 {i_A[266]}
+<CMD> setLayerPreference allM0 -isVisible 0
+<CMD> setLayerPreference allM1 -isVisible 0
+<CMD> setLayerPreference allM2Cont -isVisible 0
+<CMD> setLayerPreference allM2 -isVisible 0
+<CMD> setLayerPreference allM3Cont -isVisible 0
+<CMD> setLayerPreference allM3 -isVisible 0
+<CMD> setLayerPreference allM4Cont -isVisible 0
+<CMD> setLayerPreference allM4 -isVisible 0
+<CMD> setLayerPreference allM5Cont -isVisible 0
+<CMD> setLayerPreference allM5 -isVisible 0
+<CMD> setLayerPreference allM6Cont -isVisible 0
+<CMD> setLayerPreference allM6 -isVisible 0
+<CMD> setLayerPreference allM7Cont -isVisible 0
+<CMD> setLayerPreference allM7 -isVisible 0
+<CMD> setLayerPreference allM8Cont -isVisible 0
+<CMD> setLayerPreference allM8 -isVisible 0
+<CMD> setLayerPreference allM1 -isVisible 1
+<CMD> uiSetTool cutWire
+<CMD> set layerNameNoAbbreviation 0
+<CMD> set layerNameNoAbbreviation 1
+<CMD> editCutWire -only_visible_wires -line { 37.822 801.6185 37.822 801.061 }
+Cut-line is auto-snapped from (37.822000 801.618500 37.822000 801.061000) to (37.820000 801.620000 37.820000 801.060000).
+<CMD> set layerNameNoAbbreviation 0
+<CMD> set layerNameNoAbbreviation 1
+<CMD> editCutWire -only_visible_wires -line { 39.993 801.5595 39.993 801.0095 }
+Cut-line is auto-snapped from (39.993000 801.559500 39.993000 801.009500) to (39.995000 801.560000 39.995000 801.010000).
+<CMD> set layerNameNoAbbreviation 0
+<CMD> set layerNameNoAbbreviation 1
+<CMD> setEdit -layer_horizontal METAL3
+<CMD> uiSetTool select
+<CMD> deselectAll
+<CMD> selectWire 37.8700 801.2650 39.8700 801.4250 1 {i_A[266]}
+<CMD> editChangeLayer
+<CMD> setLayerPreference allM2Cont -isVisible 1
+<CMD> setLayerPreference allM2 -isVisible 1
+<CMD> setLayerPreference allM3Cont -isVisible 1
+<CMD> setLayerPreference allM3 -isVisible 1
+<CMD> undo
+<CMD> undo
+<CMD> undo
+<CMD> setLayerPreference allM4 -isVisible 1
+<CMD> setLayerPreference allM4Cont -isVisible 1
+<CMD> uiSetTool cutWire
+<CMD> set layerNameNoAbbreviation 0
+<CMD> set layerNameNoAbbreviation 1
+<CMD> editCutWire -only_visible_wires -line { 2.782 737.521 3.226 737.521 }
+Cut-line is auto-snapped from (2.782000 737.521000 3.226000 737.521000) to (2.780000 737.520000 3.225000 737.520000).
+<CMD> set layerNameNoAbbreviation 0
+<CMD> set layerNameNoAbbreviation 1
+<CMD> editCutWire -only_visible_wires -line { 2.801 736.3515 3.195 736.3515 }
+Cut-line is auto-snapped from (2.801000 736.351500 3.195000 736.351500) to (2.800000 736.350000 3.195000 736.350000).
+<CMD> setEdit -layer_vertical METAL4
+<CMD> uiSetTool select
+<CMD> deselectAll
+<CMD> selectWire 2.8900 736.0550 3.0900 737.4850 2 {i_A[266]}
+<CMD> editChangeLayer
+<CMD> setLayerPreference allM5Cont -isVisible 1
+<CMD> setLayerPreference allM5 -isVisible 1
+<CMD> deselectAll
+<CMD> setLayerPreference allM0 -isVisible 1
+<CMD> undo
+<CMD> undo
+<CMD> undo
+<CMD> uiSetTool cutWire
+<CMD> set layerNameNoAbbreviation 0
+<CMD> set layerNameNoAbbreviation 1
+<CMD> editCutWire -only_visible_wires -line { 2.8555 737.5405 3.1955 737.5405 }
+Cut-line is auto-snapped from (2.855500 737.540500 3.195500 737.540500) to (2.855000 737.540000 3.195000 737.540000).
+<CMD> set layerNameNoAbbreviation 0
+<CMD> set layerNameNoAbbreviation 1
+<CMD> editCutWire -only_visible_wires -line { 2.86 736.4835 3.232 736.4835 }
+Cut-line is auto-snapped from (2.860000 736.483500 3.232000 736.483500) to (2.860000 736.485000 3.230000 736.485000).
+<CMD> uiSetTool select
+<CMD> deselectAll
+<CMD> selectWire 2.8900 736.4650 3.0900 737.4850 2 {i_A[266]}
+<CMD> editChangeLayer
+<CMD> verifyProcessAntenna -reportfile core.antenna.rpt -error 1000
+
+******* START VERIFY ANTENNA ********
+Report File: core.antenna.rpt
+LEF Macro File: core.antenna.lef
+5000 nets processed: 0 violations
+10000 nets processed: 0 violations
+15000 nets processed: 0 violations
+20000 nets processed: 0 violations
+25000 nets processed: 0 violations
+30000 nets processed: 0 violations
+35000 nets processed: 0 violations
+40000 nets processed: 0 violations
+45000 nets processed: 0 violations
+50000 nets processed: 0 violations
+55000 nets processed: 0 violations
+60000 nets processed: 0 violations
+65000 nets processed: 0 violations
+70000 nets processed: 0 violations
+75000 nets processed: 0 violations
+80000 nets processed: 0 violations
+85000 nets processed: 0 violations
+90000 nets processed: 0 violations
+95000 nets processed: 0 violations
+100000 nets processed: 0 violations
+105000 nets processed: 0 violations
+110000 nets processed: 0 violations
+115000 nets processed: 0 violations
+120000 nets processed: 0 violations
+125000 nets processed: 0 violations
+130000 nets processed: 0 violations
+135000 nets processed: 0 violations
+140000 nets processed: 0 violations
+145000 nets processed: 0 violations
+150000 nets processed: 0 violations
+155000 nets processed: 0 violations
+160000 nets processed: 0 violations
+165000 nets processed: 0 violations
+170000 nets processed: 0 violations
+175000 nets processed: 0 violations
+180000 nets processed: 0 violations
+185000 nets processed: 0 violations
+190000 nets processed: 0 violations
+195000 nets processed: 0 violations
+200000 nets processed: 0 violations
+205000 nets processed: 0 violations
+210000 nets processed: 0 violations
+215000 nets processed: 0 violations
+220000 nets processed: 0 violations
+225000 nets processed: 0 violations
+230000 nets processed: 0 violations
+235000 nets processed: 0 violations
+240000 nets processed: 0 violations
+245000 nets processed: 0 violations
+250000 nets processed: 0 violations
+255000 nets processed: 0 violations
+260000 nets processed: 0 violations
+265000 nets processed: 0 violations
+270000 nets processed: 0 violations
+275000 nets processed: 0 violations
+280000 nets processed: 0 violations
+285000 nets processed: 0 violations
+290000 nets processed: 0 violations
+295000 nets processed: 0 violations
+300000 nets processed: 0 violations
+305000 nets processed: 0 violations
+310000 nets processed: 0 violations
+315000 nets processed: 0 violations
+320000 nets processed: 0 violations
+325000 nets processed: 0 violations
+330000 nets processed: 0 violations
+335000 nets processed: 0 violations
+340000 nets processed: 0 violations
+345000 nets processed: 0 violations
+350000 nets processed: 0 violations
+355000 nets processed: 0 violations
+360000 nets processed: 0 violations
+365000 nets processed: 0 violations
+370000 nets processed: 0 violations
+375000 nets processed: 0 violations
+380000 nets processed: 0 violations
+385000 nets processed: 0 violations
+390000 nets processed: 0 violations
+395000 nets processed: 0 violations
+400000 nets processed: 0 violations
+405000 nets processed: 0 violations
+410000 nets processed: 0 violations
+415000 nets processed: 0 violations
+420000 nets processed: 0 violations
+425000 nets processed: 0 violations
+430000 nets processed: 0 violations
+435000 nets processed: 0 violations
+440000 nets processed: 0 violations
+445000 nets processed: 0 violations
+450000 nets processed: 0 violations
+455000 nets processed: 0 violations
+460000 nets processed: 0 violations
+465000 nets processed: 0 violations
+470000 nets processed: 0 violations
+475000 nets processed: 0 violations
+480000 nets processed: 0 violations
+485000 nets processed: 0 violations
+490000 nets processed: 0 violations
+495000 nets processed: 0 violations
+500000 nets processed: 0 violations
+505000 nets processed: 0 violations
+510000 nets processed: 0 violations
+515000 nets processed: 0 violations
+520000 nets processed: 0 violations
+525000 nets processed: 0 violations
+530000 nets processed: 0 violations
+535000 nets processed: 0 violations
+540000 nets processed: 0 violations
+545000 nets processed: 0 violations
+550000 nets processed: 0 violations
+555000 nets processed: 0 violations
+560000 nets processed: 0 violations
+565000 nets processed: 0 violations
+570000 nets processed: 0 violations
+575000 nets processed: 0 violations
+580000 nets processed: 0 violations
+585000 nets processed: 0 violations
+590000 nets processed: 0 violations
+595000 nets processed: 0 violations
+600000 nets processed: 0 violations
+605000 nets processed: 0 violations
+610000 nets processed: 0 violations
+615000 nets processed: 0 violations
+620000 nets processed: 0 violations
+625000 nets processed: 0 violations
+630000 nets processed: 0 violations
+635000 nets processed: 0 violations
+640000 nets processed: 0 violations
+645000 nets processed: 0 violations
+650000 nets processed: 0 violations
+655000 nets processed: 0 violations
+660000 nets processed: 0 violations
+665000 nets processed: 0 violations
+Verification Complete: 0 Violations
+******* DONE VERIFY ANTENNA ********
+(CPU Time: 0:01:28  MEM: 0.000M)
+
+<CMD> saveDesign DBS/final
+#% Begin save design ... (date=02/22 19:04:36, mem=2778.8M)
+% Begin Save netlist data ... (date=02/22 19:04:50, mem=2780.2M)
+Writing Binary DB to DBS/final.dat.tmp/core.v.bin in single-threaded mode...
+% End Save netlist data ... (date=02/22 19:04:53, total cpu=0:00:02.4, real=0:00:03.0, peak res=2797.5M, current mem=2797.3M)
+% Begin Save AAE data ... (date=02/22 19:04:53, mem=2797.3M)
+Saving AAE Data ...
+% End Save AAE data ... (date=02/22 19:04:53, total cpu=0:00:00.6, real=0:00:01.0, peak res=2797.3M, current mem=2797.3M)
+% Begin Save clock tree data ... (date=02/22 19:05:09, mem=2885.0M)
+% End Save clock tree data ... (date=02/22 19:05:09, total cpu=0:00:00.1, real=0:00:00.0, peak res=2885.0M, current mem=2885.0M)
+Saving preference file DBS/final.dat.tmp/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+% Begin Save floorplan data ... (date=02/22 19:05:12, mem=2890.2M)
+Saving floorplan file ...
+% End Save floorplan data ... (date=02/22 19:05:19, total cpu=0:00:07.3, real=0:00:07.0, peak res=2890.6M, current mem=2890.6M)
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=02/22 19:05:19, mem=2890.7M)
+** Saving stdCellPlacement_binary (version# 1) ...
+% End Save placement data ... (date=02/22 19:05:21, total cpu=0:00:01.1, real=0:00:01.0, peak res=2893.9M, current mem=2893.9M)
+% Begin Save routing data ... (date=02/22 19:05:21, mem=2893.3M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:16.4 real=0:00:41.0 mem=3130.8M) ***
+% End Save routing data ... (date=02/22 19:06:02, total cpu=0:00:16.5, real=0:00:41.0, peak res=2894.4M, current mem=2894.4M)
+Saving property file DBS/final.dat.tmp/core.prop
+*** Completed saveProperty (cpu=0:00:02.9 real=0:00:03.0 mem=3130.8M) ***
+% Begin Save power constraints data ... (date=02/22 19:06:05, mem=2894.6M)
+% End Save power constraints data ... (date=02/22 19:06:05, total cpu=0:00:00.1, real=0:00:00.0, peak res=2894.6M, current mem=2894.6M)
+RC_Corner
+RC_Corner
+RC_Corner
+Generated self-contained design final.dat.tmp
+#% End save design ... (date=02/22 19:06:06, total cpu=0:01:03, real=0:01:30, peak res=2894.8M, current mem=2894.8M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
+<CMD_INTERNAL> violationBrowserClose
+
+*** Memory Usage v#1 (Current mem = 3152.004M, initial mem = 179.633M) ***
+*** Message Summary: 1725 warning(s), 8 error(s)
+
+--- Ending "Innovus" (totcpu=0:07:29, real=0:23:13, mem=3152.0M) ---

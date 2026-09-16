@@ -1,0 +1,2193 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2017 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v17.11-s080_1, built Fri Aug 4 11:13:11 PDT 2017
+Options:	-no_gui -files 12_run_after_fix_antenna_error.tcl 
+Date:		Sun Feb 22 19:06:40 2026
+Host:		cad39 (x86_64 w/Linux 3.10.0-1160.88.1.el7.x86_64) (6cores*24cpus*Intel(R) Xeon(R) CPU E5-2620 v2 @ 2.10GHz 15360KB)
+OS:		CentOS Linux release 7.9.2009 (Core)
+
+License:
+		invs	Innovus Implementation System	17.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (257 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+Sourcing file "12_run_after_fix_antenna_error.tcl" ...
+<CMD> restoreDesign DBS/final.dat core
+#% Begin load design ... (date=02/22 19:07:02, mem=369.2M)
+Set Default Input Pin Transition as 0.1 ps.
+**WARN: (GLOBAL-100):	Global 'timing_enable_default_delay_arc' has become obsolete. It will be removed in the next release.
+% Begin Load MMMC data ... (date=02/22 19:07:03, mem=370.1M)
+% End Load MMMC data ... (date=02/22 19:07:03, total cpu=0:00:00.0, real=0:00:00.0, peak res=370.3M, current mem=370.3M)
+RC_Corner
+
+Loading LEF file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/lef/tsmc13fsg_8lm_cic.lef ...
+Set DBUPerIGU to M2 pitch 920.
+
+Loading LEF file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/lef/tpz013g3_8lm_cic.lef ...
+WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/lef/tpz013g3_8lm_cic.lef at line 20304.
+
+Loading LEF file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/lef/RF2SH64x16.vclef ...
+WARNING (LEFPARS-2007): NAMESCASESENSITIVE statement is obsolete in version 5.6 and later.
+The LEF parser will ignore this statement.
+To avoid this warning in the future, remove this statement from the LEF file with version 5.6 or later. See file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/lef/RF2SH64x16.vclef at line 12.
+WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/lef/RF2SH64x16.vclef at line 1855.
+
+Loading LEF file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/lef/antenna_8.lef ...
+**WARN: (IMPLF-119):	LAYER 'METAL1' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+Type 'man IMPLF-119' for more detail.
+**WARN: (IMPLF-119):	LAYER 'METAL2' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+Type 'man IMPLF-119' for more detail.
+**WARN: (IMPLF-119):	LAYER 'METAL3' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+Type 'man IMPLF-119' for more detail.
+**WARN: (IMPLF-119):	LAYER 'METAL4' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+Type 'man IMPLF-119' for more detail.
+**WARN: (IMPLF-119):	LAYER 'METAL5' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+Type 'man IMPLF-119' for more detail.
+**WARN: (IMPLF-119):	LAYER 'METAL6' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+Type 'man IMPLF-119' for more detail.
+**WARN: (IMPLF-119):	LAYER 'METAL7' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+Type 'man IMPLF-119' for more detail.
+**WARN: (IMPLF-119):	LAYER 'METAL8' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+Type 'man IMPLF-119' for more detail.
+**WARN: (IMPLF-119):	LAYER 'VIA12' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+Type 'man IMPLF-119' for more detail.
+**WARN: (IMPLF-119):	LAYER 'VIA23' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+Type 'man IMPLF-119' for more detail.
+**WARN: (IMPLF-119):	LAYER 'VIA34' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+Type 'man IMPLF-119' for more detail.
+**WARN: (IMPLF-119):	LAYER 'VIA45' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+Type 'man IMPLF-119' for more detail.
+**WARN: (IMPLF-119):	LAYER 'VIA56' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+Type 'man IMPLF-119' for more detail.
+**WARN: (IMPLF-119):	LAYER 'VIA67' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+Type 'man IMPLF-119' for more detail.
+**WARN: (IMPLF-119):	LAYER 'VIA78' has been found in the database. Its content except ANTENNA* data will be ignored.
+Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+Type 'man IMPLF-119' for more detail.
+**WARN: (IMPLF-44):	Macro 'PDC0102CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PDC0204CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PDC0408CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PDC1216CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PDS0102CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PDS0204CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PDS0408CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PDS1216CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRC0102CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRC0204CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRC0408CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRC1216CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRS0102CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRS0204CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRS0408CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PRS1216CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PVDD1CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PVSS1CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PVSS3CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (IMPLF-44):	Macro 'PXOE1CDG' has no SIZE statement or a zero SIZE
+statement and it is a class CORE macro so it needs a correct SIZE. There
+is no SITE statement, so a useful SIZE cannot be computed, so this macro
+is not loaded in the Innovus database and cannot be used in the
+netlist.
+**WARN: (EMS-27):	Message (IMPLF-44) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/lef/antenna_8.lef at line 606.
+**WARN: (IMPLF-200):	Pin 'AA[0]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'AA[1]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'AA[2]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'AA[3]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'AA[4]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'AA[5]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'AB[0]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'AB[1]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'AB[2]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'AB[3]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'AB[4]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'AB[5]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'CENA' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'CENB' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'CLKA' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'CLKB' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'DB[0]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'DB[10]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'DB[11]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'DB[12]' in macro 'RF2SH64x16' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (EMS-27):	Message (IMPLF-200) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (IMPLF-201):	Pin 'QA[0]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QA[10]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QA[11]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QA[12]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QA[13]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QA[14]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QA[15]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QA[1]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QA[2]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QA[3]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QA[4]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QA[5]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QA[6]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QA[7]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QA[8]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QA[9]' in macro 'RF2SH64x16' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'PAD' in macro 'PRUW24DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'C' in macro 'PRUW24DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'PAD' in macro 'PRUW16DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'C' in macro 'PRUW16DGZ' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (EMS-27):	Message (IMPLF-201) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+viaInitial starts at Sun Feb 22 19:07:03 2026
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM1 GENERATE.
+Type 'man IMPPP-557' for more detail.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM2 GENERATE.
+Type 'man IMPPP-557' for more detail.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM3 GENERATE.
+Type 'man IMPPP-557' for more detail.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM4 GENERATE.
+Type 'man IMPPP-557' for more detail.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM5 GENERATE.
+Type 'man IMPPP-557' for more detail.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM6 GENERATE.
+Type 'man IMPPP-557' for more detail.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM7 GENERATE.
+Type 'man IMPPP-557' for more detail.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM8 GENERATE.
+Type 'man IMPPP-557' for more detail.
+viaInitial ends at Sun Feb 22 19:07:03 2026
+Loading view definition file from DBS/final.dat/viewDefinition.tcl
+Reading lib_max timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib' ...
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0' of cell 'ACCSHCINX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1' of cell 'ACCSHCINX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0' of cell 'ACCSHCINX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1' of cell 'ACCSHCINX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSIHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSIHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO0N' of cell 'ACCSIHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO1N' of cell 'ACCSIHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ACHCINX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ACHCINX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CON' of cell 'ACHCONX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CON' of cell 'ACHCONX4' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'S' of cell 'ADDFHX1' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ADDFHX1' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'S' of cell 'ADDFHX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+**WARN: (TECHLIB-436):	Attribute 'max_fanout' on 'output/inout' pin 'CO' of cell 'ADDFHX2' is not defined in the library. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+Message <TECHLIB-436> has exceeded the message display limit of '20'. Use 'set_message -no_limit -id list_of_msgIDs' to reset the message limit.
+**WARN: (TECHLIB-302):	No function defined for cell 'HOLDX1'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/slow.lib)
+Read 527 cells in library 'slow' 
+Reading lib_max timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS3DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD2POC'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3wc.lib)
+Read 124 cells in library 'tpz013g3wc' 
+Reading lib_max timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/RF2SH64x16_slow_syn.lib' ...
+Read 1 cells in library 'USERLIB' 
+Reading lib_min timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/fast.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'HOLDX1'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/fast.lib)
+Read 527 cells in library 'fast' 
+Reading lib_min timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS3DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD2POC'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD2DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD1DGZ'. The cell will only be used for analysis. (File /home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/tpz013g3lt.lib)
+Read 124 cells in library 'tpz013g3lt' 
+Reading lib_min timing library '/home/raid7_2/userb10/b0504072/0LU/05_APR/library/lib/RF2SH64x16_fast@0C_syn.lib' ...
+Read 1 cells in library 'USERLIB' 
+*** End library_loading (cpu=0.05min, real=0.05min, mem=27.3M, fe_cpu=0.43min, fe_real=0.43min, fe_mem=482.5M) ***
+% Begin Load netlist data ... (date=02/22 19:07:06, mem=450.1M)
+*** Begin netlist parsing (mem=482.5M) ***
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X4' is defined in LEF but not in the timing library.
+**WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+Pin 'VSS' of cell 'PVSS3DGZ' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VSS' of cell 'PVSS1DGZ' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VDD' of cell 'PVDD1DGZ' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Created 652 new cells from 6 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilogBinary netlist '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/core.v.bin'
+Reading binary database version 1
+
+*** Memory Usage v#1 (Current mem = 649.000M, initial mem = 179.633M) ***
+*** End netlist parsing (cpu=0:00:04.2, real=0:00:04.0, mem=649.0M) ***
+% End Load netlist data ... (date=02/22 19:07:10, total cpu=0:00:04.2, real=0:00:04.0, peak res=565.6M, current mem=565.6M)
+Set top cell to core.
+Hooked 1304 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell core ...
+*** Netlist is unique.
+** info: there are 1376 modules.
+** info: there are 633950 stdCell insts.
+
+*** Memory Usage v#1 (Current mem = 1055.684M, initial mem = 179.633M) ***
+*info: set bottom ioPad orient R0
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Generated pitch 0.41 in METAL7 is different from 0.615 defined in technology file in preferred direction.
+Set Default Net Delay as 1000 ps.
+Set Default Net Load as 0.5 pF. 
+Set Default Input Pin Transition as 0.1 ps.
+Loading preference file DBS/final.dat/gui.pref.tcl ...
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including tQuantus, IQRC and Quantus QRC extraction.
+	Capacitance filtering mode(-capFilterMode option of the setExtractRCMode) is 'relAndCoup' for all engines.
+	The accuracy mode for postRoute effortLevel low extraction will be set to 'standard'.
+	Default value for EffortLevel(-effortLevel option of the setExtractRCMode) in postRoute extraction mode is 'low'.
+Updating process node dependent CCOpt properties for the 130nm process node.
+**WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+Type 'man IMPOPT-3602' for more detail.
+Effort level <high> specified for reg2reg path_group
+**WARN: (IMPOPT-3602):	The specified path group name reg2out is not defined.
+Type 'man IMPOPT-3602' for more detail.
+Effort level <low> specified for reg2out path_group
+**WARN: (IMPOPT-3602):	The specified path group name in2reg is not defined.
+Type 'man IMPOPT-3602' for more detail.
+Effort level <low> specified for in2reg path_group
+**WARN: (IMPOPT-3602):	The specified path group name in2out is not defined.
+Type 'man IMPOPT-3602' for more detail.
+Effort level <low> specified for in2out path_group
+**WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+addRing command will ignore shorts while creating rings.
+addRing command will disallow rings to go over rows.
+addRing command will consider rows while creating rings.
+The ring targets are set to core/block ring wires.
+addStripe will allow jog to connect padcore ring and block ring.
+Stripes will not extend to closest target.
+When breaking rings, the power planner will consider the existence of blocks.
+addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+The entire stripe set will break at the domain if one of the nets is not in the domain.
+Stripes will not be created over regions without power planning wires.
+Offset for stripe breaking is set to 0.
+Stripes will stop at the boundary of the specified area.
+AddStripe segment minimum length set to 1
+The power planner will set stripe antenna targets to none (no trimming allowed).
+Extraction setup Started 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+**WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
+Type 'man IMPEXT-6202' for more detail.
+Reading Capacitance Table File /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/tsmc013.capTbl ...
+Cap table was created using Encounter 04.20-s274_1.
+Process name: t013s8ml_fsg.
+Importing multi-corner RC tables ... 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: av_func_mode_max
+    RC-Corner Name        : RC_Corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/tsmc013.capTbl'
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner Technology file: '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/RC_Corner/icecaps_8lm.tch'
+ 
+ Analysis View: av_func_mode_min
+    RC-Corner Name        : RC_Corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/tsmc013.capTbl'
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner Technology file: '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/RC_Corner/icecaps_8lm.tch'
+*Info: initialize multi-corner CTS.
+Reading timing constraints file '/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/mmmc/modes/func_mode/func_mode.sdc' ...
+Current (total cpu=0:00:38.2, real=0:00:36.0, peak res=1108.7M, current mem=1108.7M)
+core
+INFO (CTE): Constraints read successfully.
+Ending "Constraint file reading stats" (total cpu=0:00:04.8, real=0:00:05.0, peak res=1136.1M, current mem=1136.1M)
+Current (total cpu=0:00:43.0, real=0:00:41.0, peak res=1136.1M, current mem=1136.1M)
+Total number of combinational cells: 363
+Total number of sequential cells: 154
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 BUFX3 CLKBUFX2 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: RFRDX2 RFRDX1 RFRDX4 CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 22
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+**WARN: (IMPSYC-2):	Timing information is not defined for cell ANTENNA; Check the timing library (.lib) file and make sure the timing information exists for the cell and you can run the checkTimingLibrary command to verify if the timing library has complete information after the design is loaded.
+Type 'man IMPSYC-2' for more detail.
+% Begin Load floorplan data ... (date=02/22 19:07:21, mem=1138.7M)
+Reading floorplan file - DBS/final.dat/core.fp.gz (mem = 1233.9M).
+% Begin Load floorplan data ... (date=02/22 19:07:21, mem=1138.8M)
+*info: reset 669911 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 6966240 6956060)
+Generated pitch 0.41 in METAL7 is different from 0.615 defined in technology file in preferred direction.
+ ... processed partition successfully.
+Reading binary special route file DBS/final.dat/core.fp.spr.gz (Created by Innovus v17.11-s080_1 on Sun Feb 22 19:05:13 2026, version: 1)
+There are 937 nets with weight being set
+There are 937 nets with bottomPreferredRoutingLayer being set
+There are 937 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+% End Load floorplan data ... (date=02/22 19:07:23, total cpu=0:00:01.9, real=0:00:02.0, peak res=1224.0M, current mem=1224.0M)
+% End Load floorplan data ... (date=02/22 19:07:23, total cpu=0:00:01.9, real=0:00:02.0, peak res=1224.0M, current mem=1224.0M)
+% Begin Load SymbolTable ... (date=02/22 19:07:23, mem=1224.0M)
+% End Load SymbolTable ... (date=02/22 19:07:26, total cpu=0:00:05.4, real=0:00:03.0, peak res=1291.7M, current mem=1291.7M)
+% Begin Load placement data ... (date=02/22 19:07:26, mem=1291.2M)
+Reading placement file - DBS/final.dat/core.place.gz.
+*** Checked 4 GNC rules.
+*** applyConnectGlobalNets disabled.
+** Reading stdCellPlacement_binary (Created by Innovus v17.11-s080_1 on Sun Feb 22 19:05:20 2026, version# 1) ...
+*** Checked 4 GNC rules.
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:06.9 real=0:00:07.0 mem=1623.2M) ***
+Total net length = 2.946e+07 (1.344e+07 1.602e+07) (ext = 4.372e+06)
+% End Load placement data ... (date=02/22 19:07:33, total cpu=0:00:07.0, real=0:00:07.0, peak res=1533.5M, current mem=1533.5M)
+*** Checked 4 GNC rules.
+*** Applying global-net connections...
+*** Applied 4 GNC rules (cpu = 0:00:00.6)
+% Begin Load routing data ... (date=02/22 19:07:34, mem=1552.1M)
+Reading routing file - DBS/final.dat/core.route.gz.
+Reading Innovus routing data (Created by Innovus v17.11-s080_1 on Sun Feb 22 19:05:21 2026 Format: 16.2) ...
+Suppress "**WARN ..." messages.
+Un-suppress "**WARN ..." messages.
+*** Total 667960 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:22.2 real=0:00:13.0 mem=2501.1M) ***
+% End Load routing data ... (date=02/22 19:07:47, total cpu=0:00:22.3, real=0:00:13.0, peak res=2407.1M, current mem=2407.1M)
+Reading property file DBS/final.dat/core.prop
+Extracting macro/IO cell pins and blockage ...... 
+Pin and blockage extraction finished
+*** Completed restoreProperty (cpu=0:00:04.2 real=0:00:05.0 mem=2501.1M) ***
+Set Default Input Pin Transition as 0.1 ps.
+**WARN: (GLOBAL-100):	Global 'timing_enable_default_delay_arc' has become obsolete. It will be removed in the next release.
+Initializing multi-corner capacitance tables ... 
+Initializing multi-corner resistance tables ...
+% Begin Load power constraints ... (date=02/22 19:07:59, mem=2407.3M)
+'set_default_switching_activity' finished successfully.
+% End Load power constraints ... (date=02/22 19:07:59, total cpu=0:00:00.1, real=0:00:00.0, peak res=2407.3M, current mem=2375.5M)
+Loading path group file DBS/final.dat/mmmc/pathgroup.sdc ...
+Current (total cpu=0:01:33, real=0:01:19, peak res=2407.3M, current mem=2375.5M)
+INFO (CTE): Constraints read successfully.
+Ending "Constraint file reading stats" (total cpu=0:00:02.1, real=0:00:02.0, peak res=2464.3M, current mem=2464.3M)
+Current (total cpu=0:01:35, real=0:01:21, peak res=2464.3M, current mem=2447.4M)
+Start generating vias ...
+#Skip building auto via since it is not turned on.
+Via generation completed.
+% Begin load AAE data ... (date=02/22 19:08:02, mem=2466.7M)
+AAE DB initialization (MEM=2693.32 CPU=0:00:00.5 REAL=0:00:01.0) 
+% End load AAE data ... (date=02/22 19:08:03, total cpu=0:00:00.7, real=0:00:01.0, peak res=2548.5M, current mem=2548.5M)
+Restoring CCOpt config...
+  Extracting original clock gating for i_clk...
+    clock_tree i_clk contains 83412 sinks and 0 clock gates.
+    Extraction for i_clk complete.
+  Extracting original clock gating for i_clk done.
+Restoring CCOpt config done.
+Total number of combinational cells: 363
+Total number of sequential cells: 154
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 BUFX3 CLKBUFX2 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters: RFRDX2 RFRDX1 RFRDX4
+Total number of unusable inverters: 3
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+#% End load design ... (date=02/22 19:08:10, total cpu=0:01:21, real=0:01:08, peak res=2683.2M, current mem=2683.2M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-44            21  Macro '%s' has no SIZE statement or a ze...
+WARNING   IMPLF-200          355  Pin '%s' in macro '%s' has no ANTENNAGAT...
+WARNING   IMPLF-201          225  Pin '%s' in macro '%s' has no ANTENNADIF...
+WARNING   IMPLF-119           15  LAYER '%s' has been found in the databas...
+WARNING   IMPFP-3961           2  The techSite '%s' has no related standar...
+WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+WARNING   IMPSYC-2             1  Timing information is not defined for ce...
+WARNING   IMPVL-159         1056  Pin '%s' of cell '%s' is defined in LEF ...
+WARNING   IMPPP-557            8  A single-layer VIARULE GENERATE for turn...
+WARNING   IMPOPT-3602          4  The specified path group name %s is not ...
+WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+WARNING   GLOBAL-100           2  Global '%s' has become obsolete. It will...
+WARNING   TECHLIB-302         14  No function defined for cell '%s'. The c...
+WARNING   TECHLIB-436         20  Attribute '%s' on '%s' pin '%s' of cell ...
+*** Message Summary: 1725 warning(s), 0 error(s)
+
+<CMD> clearDrc
+<CMD> setAnalysisMode -cppr both -clockGatingCheck true -timeBorrowing true -useOutputPinCap true -sequentialConstProp false -timingSelfLoopsNoSkew false -enableMultipleDriveNet true -clkSrcPath true -warn true -usefulSkew true -analysisType onChipVariation -log true
+<CMD> redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+<CMD> timeDesign -postRoute -pathReports -drvReports -slackReports -numPaths 50 -prefix core_postRoute -outDir timingReports
+ Reset EOS DB
+Ignoring AAE DB Resetting ...
+Extraction called for design 'core' of instances=1374824 and nets=669911 using extraction engine 'postRoute' at effort level 'low' .
+PostRoute (effortLevel low) RC Extraction called for design core.
+RC Extraction called in multi-corner(1) mode.
+Process corner(s) are loaded.
+ Corner: RC_Corner
+extractDetailRC Option : -outfile /tmp/innovus_temp_10887_cad39_b0504072_xUuwBU/core_10887_hPH0YC.rcdb.d  -extended
+RC Mode: PostRoute -effortLevel low [Extended CapTable, RC Table Resistances]
+      RC Corner Indexes            0   
+Capacitance Scaling Factor   : 1.00000 
+Coupling Cap. Scaling Factor : 1.00000 
+Resistance Scaling Factor    : 1.00000 
+Clock Cap. Scaling Factor    : 1.00000 
+Clock Res. Scaling Factor    : 1.00000 
+Shrink Factor                : 1.00000
+Initializing multi-corner capacitance tables ... 
+Initializing multi-corner resistance tables ...
+Checking LVS Completed (CPU Time= 0:00:03.7  MEM= 2782.0M)
+Extracted 10% (CPU Time= 0:00:26.7  MEM= 3092.3M)
+Extracted 20% (CPU Time= 0:00:44.2  MEM= 3161.3M)
+Extracted 30% (CPU Time= 0:01:03  MEM= 3220.3M)
+Extracted 40% (CPU Time= 0:01:22  MEM= 3276.3M)
+Extracted 50% (CPU Time= 0:01:40  MEM= 3317.3M)
+Extracted 60% (CPU Time= 0:01:58  MEM= 3353.3M)
+Extracted 70% (CPU Time= 0:02:19  MEM= 3386.3M)
+Extracted 80% (CPU Time= 0:02:37  MEM= 3411.3M)
+Extracted 90% (CPU Time= 0:02:57  MEM= 3434.3M)
+Extracted 100% (CPU Time= 0:03:21  MEM= 3475.3M)
+Number of Extracted Resistors     : 11821201
+Number of Extracted Ground Cap.   : 11907149
+Number of Extracted Coupling Cap. : 23638040
+Filtering XCap in 'relativeAndCoupling' mode using values coupling_c_threshold=0.4fF, relative_c_threshold=1, and total_c_threshold=0fF.
+ Corner: RC_Corner
+Checking LVS Completed (CPU Time= 0:00:04.9  MEM= 3483.3M)
+PostRoute (effortLevel low) RC Extraction DONE (CPU Time: 0:03:54  Real Time: 0:03:43  MEM: 3483.285M)
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: core
+# Design Mode: 130nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Calculate early delays in OCV mode...
+Calculate late delays in OCV mode...
+Start delay calculation (fullDC) (1 T). (MEM=3483.29)
+Initializing multi-corner capacitance tables ... 
+Initializing multi-corner resistance tables ...
+AAE_INFO: Number of noise libraries( CDBs ) loaded = 2
+AAE_INFO: Cdb files are: 
+ 	/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/slow.cdB
+	/home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/fast.cdB
+ 
+**WARN: (IMPESI-3083):	CDB cell ANTENNA does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/slow.cdB.
+**WARN: (IMPESI-3083):	CDB cell FILL1 does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/slow.cdB.
+**WARN: (IMPESI-3083):	CDB cell FILL16 does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/slow.cdB.
+**WARN: (IMPESI-3083):	CDB cell FILL2 does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/slow.cdB.
+**WARN: (IMPESI-3083):	CDB cell FILL32 does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/slow.cdB.
+**WARN: (IMPESI-3083):	CDB cell FILL4 does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/slow.cdB.
+**WARN: (IMPESI-3083):	CDB cell FILL64 does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/slow.cdB.
+**WARN: (IMPESI-3083):	CDB cell FILL8 does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/slow.cdB.
+**WARN: (IMPESI-3083):	CDB cell ANTENNA does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/fast.cdB.
+**WARN: (IMPESI-3083):	CDB cell FILL1 does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/fast.cdB.
+**WARN: (IMPESI-3083):	CDB cell FILL16 does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/fast.cdB.
+**WARN: (IMPESI-3083):	CDB cell FILL2 does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/fast.cdB.
+**WARN: (IMPESI-3083):	CDB cell FILL32 does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/fast.cdB.
+**WARN: (IMPESI-3083):	CDB cell FILL4 does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/fast.cdB.
+**WARN: (IMPESI-3083):	CDB cell FILL64 does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/fast.cdB.
+**WARN: (IMPESI-3083):	CDB cell FILL8 does not have a corresponding model in any timing library file. Skipping the characterized noise model from cdb file /home/raid7_2/userb10/b0504072/0LU/05_APR/DBS/final.dat/libs/mmmc/fast.cdB.
+AAE_INFO: 1 threads acquired from CTE.
+Total number of fetched objects 667960
+AAE_INFO-618: Total number of nets in the design is 669911,  100.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=4603.89 CPU=0:05:25 REAL=0:05:25)
+End delay calculation (fullDC). (MEM=4506.52 CPU=0:05:56 REAL=0:05:57)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 4506.5M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:08.0, REAL = 0:00:08.0, MEM = 4506.5M)
+Starting SI iteration 2
+Calculate early delays in OCV mode...
+Calculate late delays in OCV mode...
+Start delay calculation (fullDC) (1 T). (MEM=4498.55)
+Glitch Analysis: View av_func_mode_max -- Total Number of Nets Skipped = 167. 
+Glitch Analysis: View av_func_mode_max -- Total Number of Nets Analyzed = 667960. 
+Total number of fetched objects 667960
+AAE_INFO-618: Total number of nets in the design is 669911,  0.3 percent of the nets selected for SI analysis
+End delay calculation. (MEM=4466.55 CPU=0:00:11.1 REAL=0:00:10.0)
+End delay calculation (fullDC). (MEM=4466.55 CPU=0:00:13.6 REAL=0:00:13.0)
+
+------------------------------------------------------------
+          timeDesign Summary                             
+------------------------------------------------------------
+
+Setup views included:
+ av_func_mode_max 
+
++--------------------+---------+---------+---------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | in2reg  | reg2out | in2out  | default |
++--------------------+---------+---------+---------+---------+---------+---------+
+|           WNS (ns):|  0.076  |  0.910  |  1.147  |  0.076  |   N/A   |  0.000  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |  0.000  |   N/A   |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |    0    |   N/A   |    0    |
+|          All Paths:|  91750  |  78650  |  22810  |  8338   |   N/A   |    0    |
++--------------------+---------+---------+---------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |      0 (0)       |   0.000    |      0 (0)       |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 69.783%
+       (100.000% with Fillers)
+Total number of glitch violations: 0
+------------------------------------------------------------
+Reported timing to dir timingReports
+Total CPU time: 853.59 sec
+Total Real time: 844.0 sec
+Total Memory Usage: 4406.425781 Mbytes
+Reset AAE Options
+<CMD> setAnalysisMode -cppr both -clockGatingCheck true -timeBorrowing true -useOutputPinCap true -sequentialConstProp false -timingSelfLoopsNoSkew false -enableMultipleDriveNet true -clkSrcPath true -warn true -usefulSkew true -analysisType onChipVariation -log true
+<CMD> redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+<CMD> timeDesign -postRoute -hold -pathReports -slackReports -numPaths 50 -prefix core_postRoute -outDir timingReports
+ Reset EOS DB
+Ignoring AAE DB Resetting ...
+Extraction called for design 'core' of instances=1374824 and nets=669911 using extraction engine 'postRoute' at effort level 'low' .
+PostRoute (effortLevel low) RC Extraction called for design core.
+RC Extraction called in multi-corner(1) mode.
+Process corner(s) are loaded.
+ Corner: RC_Corner
+extractDetailRC Option : -outfile /tmp/innovus_temp_10887_cad39_b0504072_xUuwBU/core_10887_hPH0YC.rcdb.d -maxResLength 200  -extended
+RC Mode: PostRoute -effortLevel low [Extended CapTable, RC Table Resistances]
+      RC Corner Indexes            0   
+Capacitance Scaling Factor   : 1.00000 
+Coupling Cap. Scaling Factor : 1.00000 
+Resistance Scaling Factor    : 1.00000 
+Clock Cap. Scaling Factor    : 1.00000 
+Clock Res. Scaling Factor    : 1.00000 
+Shrink Factor                : 1.00000
+Initializing multi-corner capacitance tables ... 
+Initializing multi-corner resistance tables ...
+Checking LVS Completed (CPU Time= 0:00:04.2  MEM= 4179.1M)
+Extracted 10% (CPU Time= 0:00:30.5  MEM= 4299.6M)
+Extracted 20% (CPU Time= 0:00:50.2  MEM= 4299.6M)
+Extracted 30% (CPU Time= 0:01:08  MEM= 4299.6M)
+Extracted 40% (CPU Time= 0:01:28  MEM= 4303.6M)
+Extracted 50% (CPU Time= 0:01:47  MEM= 4303.6M)
+Extracted 60% (CPU Time= 0:02:06  MEM= 4303.6M)
+Extracted 70% (CPU Time= 0:02:28  MEM= 4303.6M)
+Extracted 80% (CPU Time= 0:02:47  MEM= 4303.6M)
+Extracted 90% (CPU Time= 0:03:08  MEM= 4303.6M)
+Extracted 100% (CPU Time= 0:03:31  MEM= 4303.6M)
+Number of Extracted Resistors     : 11821201
+Number of Extracted Ground Cap.   : 11907149
+Number of Extracted Coupling Cap. : 23638040
+Filtering XCap in 'relativeAndCoupling' mode using values coupling_c_threshold=0.4fF, relative_c_threshold=1, and total_c_threshold=0fF.
+ Corner: RC_Corner
+Checking LVS Completed (CPU Time= 0:00:04.3  MEM= 4311.6M)
+PostRoute (effortLevel low) RC Extraction DONE (CPU Time: 0:04:03  Real Time: 0:03:53  MEM: 4311.598M)
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: core
+# Design Mode: 130nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Calculate late delays in OCV mode...
+Calculate early delays in OCV mode...
+Start delay calculation (fullDC) (1 T). (MEM=3784.28)
+*** Calculating scaling factor for lib_min libraries using the default operating condition of each library.
+Initializing multi-corner capacitance tables ... 
+Initializing multi-corner resistance tables ...
+AAE_INFO: 1 threads acquired from CTE.
+Total number of fetched objects 667960
+AAE_INFO-618: Total number of nets in the design is 669911,  100.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=4518.59 CPU=0:05:32 REAL=0:05:31)
+End delay calculation (fullDC). (MEM=4518.59 CPU=0:06:04 REAL=0:06:03)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 4518.6M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:07.6, REAL = 0:00:08.0, MEM = 4518.6M)
+Starting SI iteration 2
+AAE_INFO: 1 threads acquired from CTE.
+Calculate late delays in OCV mode...
+Calculate early delays in OCV mode...
+Start delay calculation (fullDC) (1 T). (MEM=4510.62)
+Glitch Analysis: View av_func_mode_min -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View av_func_mode_min -- Total Number of Nets Analyzed = 8548. 
+Total number of fetched objects 667960
+AAE_INFO-618: Total number of nets in the design is 669911,  0.1 percent of the nets selected for SI analysis
+End delay calculation. (MEM=4516.78 CPU=0:00:13.7 REAL=0:00:13.0)
+End delay calculation (fullDC). (MEM=4516.78 CPU=0:00:15.8 REAL=0:00:15.0)
+*** Done Building Timing Graph (cpu=0:09:02 real=0:09:00 totSessionCpu=0:29:21 mem=4516.8M)
+
+------------------------------------------------------------
+          timeDesign Summary                             
+------------------------------------------------------------
+
+Hold  views included:
+ av_func_mode_min 
+
++--------------------+---------+---------+---------+---------+---------+---------+
+|     Hold mode      |   all   | reg2reg | in2reg  | reg2out | in2out  | default |
++--------------------+---------+---------+---------+---------+---------+---------+
+|           WNS (ns):|  0.133  |  0.133  |  2.338  |  3.204  |   N/A   |  0.000  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |  0.000  |   N/A   |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |    0    |   N/A   |    0    |
+|          All Paths:|  91750  |  78650  |  22810  |  8338   |   N/A   |    0    |
++--------------------+---------+---------+---------+---------+---------+---------+
+
+Density: 69.783%
+       (100.000% with Fillers)
+------------------------------------------------------------
+Reported timing to dir timingReports
+Total CPU time: 823.3 sec
+Total Real time: 812.0 sec
+Total Memory Usage: 4279.222656 Mbytes
+Reset AAE Options
+<CMD> addFiller -cell FILL1 FILL2 FILL4 FILL8 FILL16 FILL32 FILL64 -prefix FILLER
+**WARN: (IMPSP-5217):	addFiller command is running on a postRoute database. It is recommended to be followed by ecoRoute -target command to make the DRC clean.
+Type 'man IMPSP-5217' for more detail.
+*INFO: Adding fillers to top-module.
+*INFO:   Added 0 filler inst of any cell-type.
+<CMD> verify_drc
+ *** Starting Verify DRC (MEM: 5356.2) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+  VERIFY DRC ...... Using new threading
+  VERIFY DRC ...... Sub-Area: {0.000 0.000 195.840 195.840} 1 of 324
+  VERIFY DRC ...... Sub-Area : 1 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 0.000 391.680 195.840} 2 of 324
+  VERIFY DRC ...... Sub-Area : 2 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 0.000 587.520 195.840} 3 of 324
+  VERIFY DRC ...... Sub-Area : 3 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 0.000 783.360 195.840} 4 of 324
+  VERIFY DRC ...... Sub-Area : 4 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 0.000 979.200 195.840} 5 of 324
+  VERIFY DRC ...... Sub-Area : 5 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 0.000 1175.040 195.840} 6 of 324
+  VERIFY DRC ...... Sub-Area : 6 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 0.000 1370.880 195.840} 7 of 324
+  VERIFY DRC ...... Sub-Area : 7 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 0.000 1566.720 195.840} 8 of 324
+  VERIFY DRC ...... Sub-Area : 8 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 0.000 1762.560 195.840} 9 of 324
+  VERIFY DRC ...... Sub-Area : 9 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 0.000 1958.400 195.840} 10 of 324
+  VERIFY DRC ...... Sub-Area : 10 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 0.000 2154.240 195.840} 11 of 324
+  VERIFY DRC ...... Sub-Area : 11 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 0.000 2350.080 195.840} 12 of 324
+  VERIFY DRC ...... Sub-Area : 12 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 0.000 2545.920 195.840} 13 of 324
+  VERIFY DRC ...... Sub-Area : 13 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 0.000 2741.760 195.840} 14 of 324
+  VERIFY DRC ...... Sub-Area : 14 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 0.000 2937.600 195.840} 15 of 324
+  VERIFY DRC ...... Sub-Area : 15 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 0.000 3133.440 195.840} 16 of 324
+  VERIFY DRC ...... Sub-Area : 16 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 0.000 3329.280 195.840} 17 of 324
+  VERIFY DRC ...... Sub-Area : 17 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 0.000 3483.120 195.840} 18 of 324
+  VERIFY DRC ...... Sub-Area : 18 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 195.840 195.840 391.680} 19 of 324
+  VERIFY DRC ...... Sub-Area : 19 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 195.840 391.680 391.680} 20 of 324
+  VERIFY DRC ...... Sub-Area : 20 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 195.840 587.520 391.680} 21 of 324
+  VERIFY DRC ...... Sub-Area : 21 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 195.840 783.360 391.680} 22 of 324
+  VERIFY DRC ...... Sub-Area : 22 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 195.840 979.200 391.680} 23 of 324
+  VERIFY DRC ...... Sub-Area : 23 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 195.840 1175.040 391.680} 24 of 324
+  VERIFY DRC ...... Sub-Area : 24 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 195.840 1370.880 391.680} 25 of 324
+  VERIFY DRC ...... Sub-Area : 25 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 195.840 1566.720 391.680} 26 of 324
+  VERIFY DRC ...... Sub-Area : 26 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 195.840 1762.560 391.680} 27 of 324
+  VERIFY DRC ...... Sub-Area : 27 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 195.840 1958.400 391.680} 28 of 324
+  VERIFY DRC ...... Sub-Area : 28 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 195.840 2154.240 391.680} 29 of 324
+  VERIFY DRC ...... Sub-Area : 29 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 195.840 2350.080 391.680} 30 of 324
+  VERIFY DRC ...... Sub-Area : 30 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 195.840 2545.920 391.680} 31 of 324
+  VERIFY DRC ...... Sub-Area : 31 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 195.840 2741.760 391.680} 32 of 324
+  VERIFY DRC ...... Sub-Area : 32 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 195.840 2937.600 391.680} 33 of 324
+  VERIFY DRC ...... Sub-Area : 33 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 195.840 3133.440 391.680} 34 of 324
+  VERIFY DRC ...... Sub-Area : 34 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 195.840 3329.280 391.680} 35 of 324
+  VERIFY DRC ...... Sub-Area : 35 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 195.840 3483.120 391.680} 36 of 324
+  VERIFY DRC ...... Sub-Area : 36 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 391.680 195.840 587.520} 37 of 324
+  VERIFY DRC ...... Sub-Area : 37 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 391.680 391.680 587.520} 38 of 324
+  VERIFY DRC ...... Sub-Area : 38 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 391.680 587.520 587.520} 39 of 324
+  VERIFY DRC ...... Sub-Area : 39 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 391.680 783.360 587.520} 40 of 324
+  VERIFY DRC ...... Sub-Area : 40 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 391.680 979.200 587.520} 41 of 324
+  VERIFY DRC ...... Sub-Area : 41 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 391.680 1175.040 587.520} 42 of 324
+  VERIFY DRC ...... Sub-Area : 42 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 391.680 1370.880 587.520} 43 of 324
+  VERIFY DRC ...... Sub-Area : 43 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 391.680 1566.720 587.520} 44 of 324
+  VERIFY DRC ...... Sub-Area : 44 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 391.680 1762.560 587.520} 45 of 324
+  VERIFY DRC ...... Sub-Area : 45 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 391.680 1958.400 587.520} 46 of 324
+  VERIFY DRC ...... Sub-Area : 46 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 391.680 2154.240 587.520} 47 of 324
+  VERIFY DRC ...... Sub-Area : 47 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 391.680 2350.080 587.520} 48 of 324
+  VERIFY DRC ...... Sub-Area : 48 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 391.680 2545.920 587.520} 49 of 324
+  VERIFY DRC ...... Sub-Area : 49 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 391.680 2741.760 587.520} 50 of 324
+  VERIFY DRC ...... Sub-Area : 50 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 391.680 2937.600 587.520} 51 of 324
+  VERIFY DRC ...... Sub-Area : 51 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 391.680 3133.440 587.520} 52 of 324
+  VERIFY DRC ...... Sub-Area : 52 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 391.680 3329.280 587.520} 53 of 324
+  VERIFY DRC ...... Sub-Area : 53 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 391.680 3483.120 587.520} 54 of 324
+  VERIFY DRC ...... Sub-Area : 54 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 587.520 195.840 783.360} 55 of 324
+  VERIFY DRC ...... Sub-Area : 55 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 587.520 391.680 783.360} 56 of 324
+  VERIFY DRC ...... Sub-Area : 56 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 587.520 587.520 783.360} 57 of 324
+  VERIFY DRC ...... Sub-Area : 57 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 587.520 783.360 783.360} 58 of 324
+  VERIFY DRC ...... Sub-Area : 58 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 587.520 979.200 783.360} 59 of 324
+  VERIFY DRC ...... Sub-Area : 59 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 587.520 1175.040 783.360} 60 of 324
+  VERIFY DRC ...... Sub-Area : 60 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 587.520 1370.880 783.360} 61 of 324
+  VERIFY DRC ...... Sub-Area : 61 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 587.520 1566.720 783.360} 62 of 324
+  VERIFY DRC ...... Sub-Area : 62 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 587.520 1762.560 783.360} 63 of 324
+  VERIFY DRC ...... Sub-Area : 63 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 587.520 1958.400 783.360} 64 of 324
+  VERIFY DRC ...... Sub-Area : 64 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 587.520 2154.240 783.360} 65 of 324
+  VERIFY DRC ...... Sub-Area : 65 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 587.520 2350.080 783.360} 66 of 324
+  VERIFY DRC ...... Sub-Area : 66 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 587.520 2545.920 783.360} 67 of 324
+  VERIFY DRC ...... Sub-Area : 67 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 587.520 2741.760 783.360} 68 of 324
+  VERIFY DRC ...... Sub-Area : 68 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 587.520 2937.600 783.360} 69 of 324
+  VERIFY DRC ...... Sub-Area : 69 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 587.520 3133.440 783.360} 70 of 324
+  VERIFY DRC ...... Sub-Area : 70 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 587.520 3329.280 783.360} 71 of 324
+  VERIFY DRC ...... Sub-Area : 71 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 587.520 3483.120 783.360} 72 of 324
+  VERIFY DRC ...... Sub-Area : 72 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 783.360 195.840 979.200} 73 of 324
+  VERIFY DRC ...... Sub-Area : 73 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 783.360 391.680 979.200} 74 of 324
+  VERIFY DRC ...... Sub-Area : 74 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 783.360 587.520 979.200} 75 of 324
+  VERIFY DRC ...... Sub-Area : 75 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 783.360 783.360 979.200} 76 of 324
+  VERIFY DRC ...... Sub-Area : 76 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 783.360 979.200 979.200} 77 of 324
+  VERIFY DRC ...... Sub-Area : 77 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 783.360 1175.040 979.200} 78 of 324
+  VERIFY DRC ...... Sub-Area : 78 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 783.360 1370.880 979.200} 79 of 324
+  VERIFY DRC ...... Sub-Area : 79 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 783.360 1566.720 979.200} 80 of 324
+  VERIFY DRC ...... Sub-Area : 80 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 783.360 1762.560 979.200} 81 of 324
+  VERIFY DRC ...... Sub-Area : 81 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 783.360 1958.400 979.200} 82 of 324
+  VERIFY DRC ...... Sub-Area : 82 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 783.360 2154.240 979.200} 83 of 324
+  VERIFY DRC ...... Sub-Area : 83 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 783.360 2350.080 979.200} 84 of 324
+  VERIFY DRC ...... Sub-Area : 84 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 783.360 2545.920 979.200} 85 of 324
+  VERIFY DRC ...... Sub-Area : 85 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 783.360 2741.760 979.200} 86 of 324
+  VERIFY DRC ...... Sub-Area : 86 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 783.360 2937.600 979.200} 87 of 324
+  VERIFY DRC ...... Sub-Area : 87 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 783.360 3133.440 979.200} 88 of 324
+  VERIFY DRC ...... Sub-Area : 88 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 783.360 3329.280 979.200} 89 of 324
+  VERIFY DRC ...... Sub-Area : 89 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 783.360 3483.120 979.200} 90 of 324
+  VERIFY DRC ...... Sub-Area : 90 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 979.200 195.840 1175.040} 91 of 324
+  VERIFY DRC ...... Sub-Area : 91 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 979.200 391.680 1175.040} 92 of 324
+  VERIFY DRC ...... Sub-Area : 92 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 979.200 587.520 1175.040} 93 of 324
+  VERIFY DRC ...... Sub-Area : 93 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 979.200 783.360 1175.040} 94 of 324
+  VERIFY DRC ...... Sub-Area : 94 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 979.200 979.200 1175.040} 95 of 324
+  VERIFY DRC ...... Sub-Area : 95 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 979.200 1175.040 1175.040} 96 of 324
+  VERIFY DRC ...... Sub-Area : 96 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 979.200 1370.880 1175.040} 97 of 324
+  VERIFY DRC ...... Sub-Area : 97 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 979.200 1566.720 1175.040} 98 of 324
+  VERIFY DRC ...... Sub-Area : 98 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 979.200 1762.560 1175.040} 99 of 324
+  VERIFY DRC ...... Sub-Area : 99 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 979.200 1958.400 1175.040} 100 of 324
+  VERIFY DRC ...... Sub-Area : 100 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 979.200 2154.240 1175.040} 101 of 324
+  VERIFY DRC ...... Sub-Area : 101 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 979.200 2350.080 1175.040} 102 of 324
+  VERIFY DRC ...... Sub-Area : 102 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 979.200 2545.920 1175.040} 103 of 324
+  VERIFY DRC ...... Sub-Area : 103 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 979.200 2741.760 1175.040} 104 of 324
+  VERIFY DRC ...... Sub-Area : 104 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 979.200 2937.600 1175.040} 105 of 324
+  VERIFY DRC ...... Sub-Area : 105 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 979.200 3133.440 1175.040} 106 of 324
+  VERIFY DRC ...... Sub-Area : 106 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 979.200 3329.280 1175.040} 107 of 324
+  VERIFY DRC ...... Sub-Area : 107 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 979.200 3483.120 1175.040} 108 of 324
+  VERIFY DRC ...... Sub-Area : 108 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 1175.040 195.840 1370.880} 109 of 324
+  VERIFY DRC ...... Sub-Area : 109 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 1175.040 391.680 1370.880} 110 of 324
+  VERIFY DRC ...... Sub-Area : 110 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 1175.040 587.520 1370.880} 111 of 324
+  VERIFY DRC ...... Sub-Area : 111 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 1175.040 783.360 1370.880} 112 of 324
+  VERIFY DRC ...... Sub-Area : 112 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 1175.040 979.200 1370.880} 113 of 324
+  VERIFY DRC ...... Sub-Area : 113 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 1175.040 1175.040 1370.880} 114 of 324
+  VERIFY DRC ...... Sub-Area : 114 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 1175.040 1370.880 1370.880} 115 of 324
+  VERIFY DRC ...... Sub-Area : 115 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 1175.040 1566.720 1370.880} 116 of 324
+  VERIFY DRC ...... Sub-Area : 116 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 1175.040 1762.560 1370.880} 117 of 324
+  VERIFY DRC ...... Sub-Area : 117 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 1175.040 1958.400 1370.880} 118 of 324
+  VERIFY DRC ...... Sub-Area : 118 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 1175.040 2154.240 1370.880} 119 of 324
+  VERIFY DRC ...... Sub-Area : 119 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 1175.040 2350.080 1370.880} 120 of 324
+  VERIFY DRC ...... Sub-Area : 120 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 1175.040 2545.920 1370.880} 121 of 324
+  VERIFY DRC ...... Sub-Area : 121 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 1175.040 2741.760 1370.880} 122 of 324
+  VERIFY DRC ...... Sub-Area : 122 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 1175.040 2937.600 1370.880} 123 of 324
+  VERIFY DRC ...... Sub-Area : 123 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 1175.040 3133.440 1370.880} 124 of 324
+  VERIFY DRC ...... Sub-Area : 124 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 1175.040 3329.280 1370.880} 125 of 324
+  VERIFY DRC ...... Sub-Area : 125 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 1175.040 3483.120 1370.880} 126 of 324
+  VERIFY DRC ...... Sub-Area : 126 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 1370.880 195.840 1566.720} 127 of 324
+  VERIFY DRC ...... Sub-Area : 127 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 1370.880 391.680 1566.720} 128 of 324
+  VERIFY DRC ...... Sub-Area : 128 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 1370.880 587.520 1566.720} 129 of 324
+  VERIFY DRC ...... Sub-Area : 129 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 1370.880 783.360 1566.720} 130 of 324
+  VERIFY DRC ...... Sub-Area : 130 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 1370.880 979.200 1566.720} 131 of 324
+  VERIFY DRC ...... Sub-Area : 131 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 1370.880 1175.040 1566.720} 132 of 324
+  VERIFY DRC ...... Sub-Area : 132 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 1370.880 1370.880 1566.720} 133 of 324
+  VERIFY DRC ...... Sub-Area : 133 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 1370.880 1566.720 1566.720} 134 of 324
+  VERIFY DRC ...... Sub-Area : 134 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 1370.880 1762.560 1566.720} 135 of 324
+  VERIFY DRC ...... Sub-Area : 135 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 1370.880 1958.400 1566.720} 136 of 324
+  VERIFY DRC ...... Sub-Area : 136 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 1370.880 2154.240 1566.720} 137 of 324
+  VERIFY DRC ...... Sub-Area : 137 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 1370.880 2350.080 1566.720} 138 of 324
+  VERIFY DRC ...... Sub-Area : 138 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 1370.880 2545.920 1566.720} 139 of 324
+  VERIFY DRC ...... Sub-Area : 139 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 1370.880 2741.760 1566.720} 140 of 324
+  VERIFY DRC ...... Sub-Area : 140 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 1370.880 2937.600 1566.720} 141 of 324
+  VERIFY DRC ...... Sub-Area : 141 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 1370.880 3133.440 1566.720} 142 of 324
+  VERIFY DRC ...... Sub-Area : 142 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 1370.880 3329.280 1566.720} 143 of 324
+  VERIFY DRC ...... Sub-Area : 143 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 1370.880 3483.120 1566.720} 144 of 324
+  VERIFY DRC ...... Sub-Area : 144 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 1566.720 195.840 1762.560} 145 of 324
+  VERIFY DRC ...... Sub-Area : 145 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 1566.720 391.680 1762.560} 146 of 324
+  VERIFY DRC ...... Sub-Area : 146 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 1566.720 587.520 1762.560} 147 of 324
+  VERIFY DRC ...... Sub-Area : 147 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 1566.720 783.360 1762.560} 148 of 324
+  VERIFY DRC ...... Sub-Area : 148 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 1566.720 979.200 1762.560} 149 of 324
+  VERIFY DRC ...... Sub-Area : 149 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 1566.720 1175.040 1762.560} 150 of 324
+  VERIFY DRC ...... Sub-Area : 150 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 1566.720 1370.880 1762.560} 151 of 324
+  VERIFY DRC ...... Sub-Area : 151 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 1566.720 1566.720 1762.560} 152 of 324
+  VERIFY DRC ...... Sub-Area : 152 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 1566.720 1762.560 1762.560} 153 of 324
+  VERIFY DRC ...... Sub-Area : 153 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 1566.720 1958.400 1762.560} 154 of 324
+  VERIFY DRC ...... Sub-Area : 154 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 1566.720 2154.240 1762.560} 155 of 324
+  VERIFY DRC ...... Sub-Area : 155 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 1566.720 2350.080 1762.560} 156 of 324
+  VERIFY DRC ...... Sub-Area : 156 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 1566.720 2545.920 1762.560} 157 of 324
+  VERIFY DRC ...... Sub-Area : 157 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 1566.720 2741.760 1762.560} 158 of 324
+  VERIFY DRC ...... Sub-Area : 158 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 1566.720 2937.600 1762.560} 159 of 324
+  VERIFY DRC ...... Sub-Area : 159 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 1566.720 3133.440 1762.560} 160 of 324
+  VERIFY DRC ...... Sub-Area : 160 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 1566.720 3329.280 1762.560} 161 of 324
+  VERIFY DRC ...... Sub-Area : 161 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 1566.720 3483.120 1762.560} 162 of 324
+  VERIFY DRC ...... Sub-Area : 162 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 1762.560 195.840 1958.400} 163 of 324
+  VERIFY DRC ...... Sub-Area : 163 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 1762.560 391.680 1958.400} 164 of 324
+  VERIFY DRC ...... Sub-Area : 164 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 1762.560 587.520 1958.400} 165 of 324
+  VERIFY DRC ...... Sub-Area : 165 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 1762.560 783.360 1958.400} 166 of 324
+  VERIFY DRC ...... Sub-Area : 166 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 1762.560 979.200 1958.400} 167 of 324
+  VERIFY DRC ...... Sub-Area : 167 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 1762.560 1175.040 1958.400} 168 of 324
+  VERIFY DRC ...... Sub-Area : 168 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 1762.560 1370.880 1958.400} 169 of 324
+  VERIFY DRC ...... Sub-Area : 169 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 1762.560 1566.720 1958.400} 170 of 324
+  VERIFY DRC ...... Sub-Area : 170 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 1762.560 1762.560 1958.400} 171 of 324
+  VERIFY DRC ...... Sub-Area : 171 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 1762.560 1958.400 1958.400} 172 of 324
+  VERIFY DRC ...... Sub-Area : 172 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 1762.560 2154.240 1958.400} 173 of 324
+  VERIFY DRC ...... Sub-Area : 173 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 1762.560 2350.080 1958.400} 174 of 324
+  VERIFY DRC ...... Sub-Area : 174 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 1762.560 2545.920 1958.400} 175 of 324
+  VERIFY DRC ...... Sub-Area : 175 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 1762.560 2741.760 1958.400} 176 of 324
+  VERIFY DRC ...... Sub-Area : 176 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 1762.560 2937.600 1958.400} 177 of 324
+  VERIFY DRC ...... Sub-Area : 177 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 1762.560 3133.440 1958.400} 178 of 324
+  VERIFY DRC ...... Sub-Area : 178 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 1762.560 3329.280 1958.400} 179 of 324
+  VERIFY DRC ...... Sub-Area : 179 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 1762.560 3483.120 1958.400} 180 of 324
+  VERIFY DRC ...... Sub-Area : 180 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 1958.400 195.840 2154.240} 181 of 324
+  VERIFY DRC ...... Sub-Area : 181 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 1958.400 391.680 2154.240} 182 of 324
+  VERIFY DRC ...... Sub-Area : 182 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 1958.400 587.520 2154.240} 183 of 324
+  VERIFY DRC ...... Sub-Area : 183 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 1958.400 783.360 2154.240} 184 of 324
+  VERIFY DRC ...... Sub-Area : 184 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 1958.400 979.200 2154.240} 185 of 324
+  VERIFY DRC ...... Sub-Area : 185 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 1958.400 1175.040 2154.240} 186 of 324
+  VERIFY DRC ...... Sub-Area : 186 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 1958.400 1370.880 2154.240} 187 of 324
+  VERIFY DRC ...... Sub-Area : 187 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 1958.400 1566.720 2154.240} 188 of 324
+  VERIFY DRC ...... Sub-Area : 188 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 1958.400 1762.560 2154.240} 189 of 324
+  VERIFY DRC ...... Sub-Area : 189 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 1958.400 1958.400 2154.240} 190 of 324
+  VERIFY DRC ...... Sub-Area : 190 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 1958.400 2154.240 2154.240} 191 of 324
+  VERIFY DRC ...... Sub-Area : 191 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 1958.400 2350.080 2154.240} 192 of 324
+  VERIFY DRC ...... Sub-Area : 192 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 1958.400 2545.920 2154.240} 193 of 324
+  VERIFY DRC ...... Sub-Area : 193 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 1958.400 2741.760 2154.240} 194 of 324
+  VERIFY DRC ...... Sub-Area : 194 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 1958.400 2937.600 2154.240} 195 of 324
+  VERIFY DRC ...... Sub-Area : 195 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 1958.400 3133.440 2154.240} 196 of 324
+  VERIFY DRC ...... Sub-Area : 196 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 1958.400 3329.280 2154.240} 197 of 324
+  VERIFY DRC ...... Sub-Area : 197 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 1958.400 3483.120 2154.240} 198 of 324
+  VERIFY DRC ...... Sub-Area : 198 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 2154.240 195.840 2350.080} 199 of 324
+  VERIFY DRC ...... Sub-Area : 199 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 2154.240 391.680 2350.080} 200 of 324
+  VERIFY DRC ...... Sub-Area : 200 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 2154.240 587.520 2350.080} 201 of 324
+  VERIFY DRC ...... Sub-Area : 201 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 2154.240 783.360 2350.080} 202 of 324
+  VERIFY DRC ...... Sub-Area : 202 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 2154.240 979.200 2350.080} 203 of 324
+  VERIFY DRC ...... Sub-Area : 203 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 2154.240 1175.040 2350.080} 204 of 324
+  VERIFY DRC ...... Sub-Area : 204 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 2154.240 1370.880 2350.080} 205 of 324
+  VERIFY DRC ...... Sub-Area : 205 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 2154.240 1566.720 2350.080} 206 of 324
+  VERIFY DRC ...... Sub-Area : 206 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 2154.240 1762.560 2350.080} 207 of 324
+  VERIFY DRC ...... Sub-Area : 207 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 2154.240 1958.400 2350.080} 208 of 324
+  VERIFY DRC ...... Sub-Area : 208 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 2154.240 2154.240 2350.080} 209 of 324
+  VERIFY DRC ...... Sub-Area : 209 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 2154.240 2350.080 2350.080} 210 of 324
+  VERIFY DRC ...... Sub-Area : 210 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 2154.240 2545.920 2350.080} 211 of 324
+  VERIFY DRC ...... Sub-Area : 211 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 2154.240 2741.760 2350.080} 212 of 324
+  VERIFY DRC ...... Sub-Area : 212 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 2154.240 2937.600 2350.080} 213 of 324
+  VERIFY DRC ...... Sub-Area : 213 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 2154.240 3133.440 2350.080} 214 of 324
+  VERIFY DRC ...... Sub-Area : 214 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 2154.240 3329.280 2350.080} 215 of 324
+  VERIFY DRC ...... Sub-Area : 215 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 2154.240 3483.120 2350.080} 216 of 324
+  VERIFY DRC ...... Sub-Area : 216 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 2350.080 195.840 2545.920} 217 of 324
+  VERIFY DRC ...... Sub-Area : 217 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 2350.080 391.680 2545.920} 218 of 324
+  VERIFY DRC ...... Sub-Area : 218 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 2350.080 587.520 2545.920} 219 of 324
+  VERIFY DRC ...... Sub-Area : 219 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 2350.080 783.360 2545.920} 220 of 324
+  VERIFY DRC ...... Sub-Area : 220 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 2350.080 979.200 2545.920} 221 of 324
+  VERIFY DRC ...... Sub-Area : 221 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 2350.080 1175.040 2545.920} 222 of 324
+  VERIFY DRC ...... Sub-Area : 222 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 2350.080 1370.880 2545.920} 223 of 324
+  VERIFY DRC ...... Sub-Area : 223 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 2350.080 1566.720 2545.920} 224 of 324
+  VERIFY DRC ...... Sub-Area : 224 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 2350.080 1762.560 2545.920} 225 of 324
+  VERIFY DRC ...... Sub-Area : 225 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 2350.080 1958.400 2545.920} 226 of 324
+  VERIFY DRC ...... Sub-Area : 226 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 2350.080 2154.240 2545.920} 227 of 324
+  VERIFY DRC ...... Sub-Area : 227 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 2350.080 2350.080 2545.920} 228 of 324
+  VERIFY DRC ...... Sub-Area : 228 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 2350.080 2545.920 2545.920} 229 of 324
+  VERIFY DRC ...... Sub-Area : 229 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 2350.080 2741.760 2545.920} 230 of 324
+  VERIFY DRC ...... Sub-Area : 230 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 2350.080 2937.600 2545.920} 231 of 324
+  VERIFY DRC ...... Sub-Area : 231 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 2350.080 3133.440 2545.920} 232 of 324
+  VERIFY DRC ...... Sub-Area : 232 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 2350.080 3329.280 2545.920} 233 of 324
+  VERIFY DRC ...... Sub-Area : 233 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 2350.080 3483.120 2545.920} 234 of 324
+  VERIFY DRC ...... Sub-Area : 234 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 2545.920 195.840 2741.760} 235 of 324
+  VERIFY DRC ...... Sub-Area : 235 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 2545.920 391.680 2741.760} 236 of 324
+  VERIFY DRC ...... Sub-Area : 236 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 2545.920 587.520 2741.760} 237 of 324
+  VERIFY DRC ...... Sub-Area : 237 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 2545.920 783.360 2741.760} 238 of 324
+  VERIFY DRC ...... Sub-Area : 238 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 2545.920 979.200 2741.760} 239 of 324
+  VERIFY DRC ...... Sub-Area : 239 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 2545.920 1175.040 2741.760} 240 of 324
+  VERIFY DRC ...... Sub-Area : 240 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 2545.920 1370.880 2741.760} 241 of 324
+  VERIFY DRC ...... Sub-Area : 241 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 2545.920 1566.720 2741.760} 242 of 324
+  VERIFY DRC ...... Sub-Area : 242 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 2545.920 1762.560 2741.760} 243 of 324
+  VERIFY DRC ...... Sub-Area : 243 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 2545.920 1958.400 2741.760} 244 of 324
+  VERIFY DRC ...... Sub-Area : 244 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 2545.920 2154.240 2741.760} 245 of 324
+  VERIFY DRC ...... Sub-Area : 245 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 2545.920 2350.080 2741.760} 246 of 324
+  VERIFY DRC ...... Sub-Area : 246 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 2545.920 2545.920 2741.760} 247 of 324
+  VERIFY DRC ...... Sub-Area : 247 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 2545.920 2741.760 2741.760} 248 of 324
+  VERIFY DRC ...... Sub-Area : 248 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 2545.920 2937.600 2741.760} 249 of 324
+  VERIFY DRC ...... Sub-Area : 249 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 2545.920 3133.440 2741.760} 250 of 324
+  VERIFY DRC ...... Sub-Area : 250 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 2545.920 3329.280 2741.760} 251 of 324
+  VERIFY DRC ...... Sub-Area : 251 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 2545.920 3483.120 2741.760} 252 of 324
+  VERIFY DRC ...... Sub-Area : 252 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 2741.760 195.840 2937.600} 253 of 324
+  VERIFY DRC ...... Sub-Area : 253 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 2741.760 391.680 2937.600} 254 of 324
+  VERIFY DRC ...... Sub-Area : 254 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 2741.760 587.520 2937.600} 255 of 324
+  VERIFY DRC ...... Sub-Area : 255 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 2741.760 783.360 2937.600} 256 of 324
+  VERIFY DRC ...... Sub-Area : 256 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 2741.760 979.200 2937.600} 257 of 324
+  VERIFY DRC ...... Sub-Area : 257 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 2741.760 1175.040 2937.600} 258 of 324
+  VERIFY DRC ...... Sub-Area : 258 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 2741.760 1370.880 2937.600} 259 of 324
+  VERIFY DRC ...... Sub-Area : 259 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 2741.760 1566.720 2937.600} 260 of 324
+  VERIFY DRC ...... Sub-Area : 260 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 2741.760 1762.560 2937.600} 261 of 324
+  VERIFY DRC ...... Sub-Area : 261 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 2741.760 1958.400 2937.600} 262 of 324
+  VERIFY DRC ...... Sub-Area : 262 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 2741.760 2154.240 2937.600} 263 of 324
+  VERIFY DRC ...... Sub-Area : 263 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 2741.760 2350.080 2937.600} 264 of 324
+  VERIFY DRC ...... Sub-Area : 264 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 2741.760 2545.920 2937.600} 265 of 324
+  VERIFY DRC ...... Sub-Area : 265 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 2741.760 2741.760 2937.600} 266 of 324
+  VERIFY DRC ...... Sub-Area : 266 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 2741.760 2937.600 2937.600} 267 of 324
+  VERIFY DRC ...... Sub-Area : 267 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 2741.760 3133.440 2937.600} 268 of 324
+  VERIFY DRC ...... Sub-Area : 268 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 2741.760 3329.280 2937.600} 269 of 324
+  VERIFY DRC ...... Sub-Area : 269 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 2741.760 3483.120 2937.600} 270 of 324
+  VERIFY DRC ...... Sub-Area : 270 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 2937.600 195.840 3133.440} 271 of 324
+  VERIFY DRC ...... Sub-Area : 271 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 2937.600 391.680 3133.440} 272 of 324
+  VERIFY DRC ...... Sub-Area : 272 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 2937.600 587.520 3133.440} 273 of 324
+  VERIFY DRC ...... Sub-Area : 273 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 2937.600 783.360 3133.440} 274 of 324
+  VERIFY DRC ...... Sub-Area : 274 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 2937.600 979.200 3133.440} 275 of 324
+  VERIFY DRC ...... Sub-Area : 275 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 2937.600 1175.040 3133.440} 276 of 324
+  VERIFY DRC ...... Sub-Area : 276 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 2937.600 1370.880 3133.440} 277 of 324
+  VERIFY DRC ...... Sub-Area : 277 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 2937.600 1566.720 3133.440} 278 of 324
+  VERIFY DRC ...... Sub-Area : 278 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 2937.600 1762.560 3133.440} 279 of 324
+  VERIFY DRC ...... Sub-Area : 279 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 2937.600 1958.400 3133.440} 280 of 324
+  VERIFY DRC ...... Sub-Area : 280 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 2937.600 2154.240 3133.440} 281 of 324
+  VERIFY DRC ...... Sub-Area : 281 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 2937.600 2350.080 3133.440} 282 of 324
+  VERIFY DRC ...... Sub-Area : 282 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 2937.600 2545.920 3133.440} 283 of 324
+  VERIFY DRC ...... Sub-Area : 283 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 2937.600 2741.760 3133.440} 284 of 324
+  VERIFY DRC ...... Sub-Area : 284 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 2937.600 2937.600 3133.440} 285 of 324
+  VERIFY DRC ...... Sub-Area : 285 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 2937.600 3133.440 3133.440} 286 of 324
+  VERIFY DRC ...... Sub-Area : 286 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 2937.600 3329.280 3133.440} 287 of 324
+  VERIFY DRC ...... Sub-Area : 287 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 2937.600 3483.120 3133.440} 288 of 324
+  VERIFY DRC ...... Sub-Area : 288 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 3133.440 195.840 3329.280} 289 of 324
+  VERIFY DRC ...... Sub-Area : 289 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 3133.440 391.680 3329.280} 290 of 324
+  VERIFY DRC ...... Sub-Area : 290 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 3133.440 587.520 3329.280} 291 of 324
+  VERIFY DRC ...... Sub-Area : 291 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 3133.440 783.360 3329.280} 292 of 324
+  VERIFY DRC ...... Sub-Area : 292 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 3133.440 979.200 3329.280} 293 of 324
+  VERIFY DRC ...... Sub-Area : 293 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 3133.440 1175.040 3329.280} 294 of 324
+  VERIFY DRC ...... Sub-Area : 294 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 3133.440 1370.880 3329.280} 295 of 324
+  VERIFY DRC ...... Sub-Area : 295 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 3133.440 1566.720 3329.280} 296 of 324
+  VERIFY DRC ...... Sub-Area : 296 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 3133.440 1762.560 3329.280} 297 of 324
+  VERIFY DRC ...... Sub-Area : 297 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 3133.440 1958.400 3329.280} 298 of 324
+  VERIFY DRC ...... Sub-Area : 298 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 3133.440 2154.240 3329.280} 299 of 324
+  VERIFY DRC ...... Sub-Area : 299 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 3133.440 2350.080 3329.280} 300 of 324
+  VERIFY DRC ...... Sub-Area : 300 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 3133.440 2545.920 3329.280} 301 of 324
+  VERIFY DRC ...... Sub-Area : 301 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 3133.440 2741.760 3329.280} 302 of 324
+  VERIFY DRC ...... Sub-Area : 302 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 3133.440 2937.600 3329.280} 303 of 324
+  VERIFY DRC ...... Sub-Area : 303 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 3133.440 3133.440 3329.280} 304 of 324
+  VERIFY DRC ...... Sub-Area : 304 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 3133.440 3329.280 3329.280} 305 of 324
+  VERIFY DRC ...... Sub-Area : 305 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 3133.440 3483.120 3329.280} 306 of 324
+  VERIFY DRC ...... Sub-Area : 306 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {0.000 3329.280 195.840 3478.030} 307 of 324
+  VERIFY DRC ...... Sub-Area : 307 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {195.840 3329.280 391.680 3478.030} 308 of 324
+  VERIFY DRC ...... Sub-Area : 308 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {391.680 3329.280 587.520 3478.030} 309 of 324
+  VERIFY DRC ...... Sub-Area : 309 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {587.520 3329.280 783.360 3478.030} 310 of 324
+  VERIFY DRC ...... Sub-Area : 310 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {783.360 3329.280 979.200 3478.030} 311 of 324
+  VERIFY DRC ...... Sub-Area : 311 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {979.200 3329.280 1175.040 3478.030} 312 of 324
+  VERIFY DRC ...... Sub-Area : 312 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1175.040 3329.280 1370.880 3478.030} 313 of 324
+  VERIFY DRC ...... Sub-Area : 313 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1370.880 3329.280 1566.720 3478.030} 314 of 324
+  VERIFY DRC ...... Sub-Area : 314 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1566.720 3329.280 1762.560 3478.030} 315 of 324
+  VERIFY DRC ...... Sub-Area : 315 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1762.560 3329.280 1958.400 3478.030} 316 of 324
+  VERIFY DRC ...... Sub-Area : 316 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {1958.400 3329.280 2154.240 3478.030} 317 of 324
+  VERIFY DRC ...... Sub-Area : 317 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2154.240 3329.280 2350.080 3478.030} 318 of 324
+  VERIFY DRC ...... Sub-Area : 318 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2350.080 3329.280 2545.920 3478.030} 319 of 324
+  VERIFY DRC ...... Sub-Area : 319 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2545.920 3329.280 2741.760 3478.030} 320 of 324
+  VERIFY DRC ...... Sub-Area : 320 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2741.760 3329.280 2937.600 3478.030} 321 of 324
+  VERIFY DRC ...... Sub-Area : 321 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {2937.600 3329.280 3133.440 3478.030} 322 of 324
+  VERIFY DRC ...... Sub-Area : 322 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3133.440 3329.280 3329.280 3478.030} 323 of 324
+  VERIFY DRC ...... Sub-Area : 323 complete 0 Viols.
+  VERIFY DRC ...... Sub-Area: {3329.280 3329.280 3483.120 3478.030} 324 of 324
+  VERIFY DRC ...... Sub-Area : 324 complete 0 Viols.
+
+  Verification Complete : 0 Viols.
+
+ *** End Verify DRC (CPU: 0:04:20  ELAPSED TIME: 262.00  MEM: 0.0M) ***
+
+<CMD> verifyConnectivity -type all -error 1000 -warning 50
+VERIFY_CONNECTIVITY use new engine.
+
+******** Start: VERIFY CONNECTIVITY ********
+Start Time: Sun Feb 22 19:40:42 2026
+
+Design Name: core
+Database Units: 2000
+Design Boundary: (0.0000, 0.0000) (3483.1200, 3478.0300)
+Error Limit = 1000; Warning Limit = 50
+Check all nets
+**** 19:40:44 **** Processed 5000 nets.
+**** 19:40:45 **** Processed 10000 nets.
+**** 19:40:46 **** Processed 15000 nets.
+**** 19:40:49 **** Processed 20000 nets.
+**** 19:40:50 **** Processed 25000 nets.
+**** 19:40:50 **** Processed 30000 nets.
+**** 19:40:51 **** Processed 35000 nets.
+**** 19:40:52 **** Processed 40000 nets.
+**** 19:40:52 **** Processed 45000 nets.
+**** 19:40:53 **** Processed 50000 nets.
+**** 19:40:53 **** Processed 55000 nets.
+**** 19:40:54 **** Processed 60000 nets.
+**** 19:40:54 **** Processed 65000 nets.
+**** 19:40:55 **** Processed 70000 nets.
+**** 19:40:55 **** Processed 75000 nets.
+**** 19:40:55 **** Processed 80000 nets.
+**** 19:40:56 **** Processed 85000 nets.
+**** 19:40:56 **** Processed 90000 nets.
+**** 19:40:57 **** Processed 95000 nets.
+**** 19:40:57 **** Processed 100000 nets.
+**** 19:40:58 **** Processed 105000 nets.
+**** 19:40:58 **** Processed 110000 nets.
+**** 19:40:58 **** Processed 115000 nets.
+**** 19:40:59 **** Processed 120000 nets.
+**** 19:40:59 **** Processed 125000 nets.
+**** 19:41:00 **** Processed 130000 nets.
+**** 19:41:00 **** Processed 135000 nets.
+**** 19:41:01 **** Processed 140000 nets.
+**** 19:41:01 **** Processed 145000 nets.
+**** 19:41:02 **** Processed 150000 nets.
+**** 19:41:02 **** Processed 155000 nets.
+**** 19:41:02 **** Processed 160000 nets.
+**** 19:41:03 **** Processed 165000 nets.
+**** 19:41:03 **** Processed 170000 nets.
+**** 19:41:03 **** Processed 175000 nets.
+**** 19:41:04 **** Processed 180000 nets.
+**** 19:41:04 **** Processed 185000 nets.
+**** 19:41:05 **** Processed 190000 nets.
+**** 19:41:05 **** Processed 195000 nets.
+**** 19:41:06 **** Processed 200000 nets.
+**** 19:41:06 **** Processed 205000 nets.
+**** 19:41:07 **** Processed 210000 nets.
+**** 19:41:07 **** Processed 215000 nets.
+**** 19:41:08 **** Processed 220000 nets.
+**** 19:41:08 **** Processed 225000 nets.
+**** 19:41:08 **** Processed 230000 nets.
+**** 19:41:09 **** Processed 235000 nets.
+**** 19:41:09 **** Processed 240000 nets.
+**** 19:41:09 **** Processed 245000 nets.
+**** 19:41:09 **** Processed 250000 nets.
+**** 19:41:10 **** Processed 255000 nets.
+**** 19:41:10 **** Processed 260000 nets.
+**** 19:41:11 **** Processed 265000 nets.
+**** 19:41:11 **** Processed 270000 nets.
+**** 19:41:11 **** Processed 275000 nets.
+**** 19:41:12 **** Processed 280000 nets.
+**** 19:41:12 **** Processed 285000 nets.
+**** 19:41:13 **** Processed 290000 nets.
+**** 19:41:13 **** Processed 295000 nets.
+**** 19:41:13 **** Processed 300000 nets.
+**** 19:41:14 **** Processed 305000 nets.
+**** 19:41:14 **** Processed 310000 nets.
+**** 19:41:14 **** Processed 315000 nets.
+**** 19:41:15 **** Processed 320000 nets.
+**** 19:41:15 **** Processed 325000 nets.
+**** 19:41:16 **** Processed 330000 nets.
+**** 19:41:16 **** Processed 335000 nets.
+**** 19:41:16 **** Processed 340000 nets.
+**** 19:41:17 **** Processed 345000 nets.
+**** 19:41:18 **** Processed 350000 nets.
+**** 19:41:18 **** Processed 355000 nets.
+**** 19:41:18 **** Processed 360000 nets.
+**** 19:41:19 **** Processed 365000 nets.
+**** 19:41:19 **** Processed 370000 nets.
+**** 19:41:20 **** Processed 375000 nets.
+**** 19:41:21 **** Processed 380000 nets.
+**** 19:41:21 **** Processed 385000 nets.
+**** 19:41:22 **** Processed 390000 nets.
+**** 19:41:22 **** Processed 395000 nets.
+**** 19:41:22 **** Processed 400000 nets.
+**** 19:41:23 **** Processed 405000 nets.
+**** 19:41:23 **** Processed 410000 nets.
+**** 19:41:24 **** Processed 415000 nets.
+**** 19:41:24 **** Processed 420000 nets.
+**** 19:41:25 **** Processed 425000 nets.
+**** 19:41:25 **** Processed 430000 nets.
+**** 19:41:26 **** Processed 435000 nets.
+**** 19:41:28 **** Processed 440000 nets.
+**** 19:41:28 **** Processed 445000 nets.
+**** 19:41:29 **** Processed 450000 nets.
+**** 19:41:29 **** Processed 455000 nets.
+**** 19:41:29 **** Processed 460000 nets.
+**** 19:41:30 **** Processed 465000 nets.
+**** 19:41:30 **** Processed 470000 nets.
+**** 19:41:30 **** Processed 475000 nets.
+**** 19:41:34 **** Processed 480000 nets.
+**** 19:41:34 **** Processed 485000 nets.
+**** 19:41:34 **** Processed 490000 nets.
+**** 19:41:35 **** Processed 495000 nets.
+**** 19:41:35 **** Processed 500000 nets.
+**** 19:41:35 **** Processed 505000 nets.
+**** 19:41:35 **** Processed 510000 nets.
+**** 19:41:36 **** Processed 515000 nets.
+**** 19:41:36 **** Processed 520000 nets.
+**** 19:41:36 **** Processed 525000 nets.
+**** 19:41:37 **** Processed 530000 nets.
+**** 19:41:37 **** Processed 535000 nets.
+**** 19:41:37 **** Processed 540000 nets.
+**** 19:41:38 **** Processed 545000 nets.
+**** 19:41:38 **** Processed 550000 nets.
+**** 19:41:39 **** Processed 555000 nets.
+**** 19:41:40 **** Processed 560000 nets.
+**** 19:41:40 **** Processed 565000 nets.
+**** 19:41:41 **** Processed 570000 nets.
+**** 19:41:41 **** Processed 575000 nets.
+**** 19:41:41 **** Processed 580000 nets.
+**** 19:41:42 **** Processed 585000 nets.
+**** 19:41:42 **** Processed 590000 nets.
+**** 19:41:43 **** Processed 595000 nets.
+**** 19:41:43 **** Processed 600000 nets.
+**** 19:41:44 **** Processed 605000 nets.
+**** 19:41:44 **** Processed 610000 nets.
+**** 19:41:45 **** Processed 615000 nets.
+**** 19:41:45 **** Processed 620000 nets.
+**** 19:41:45 **** Processed 625000 nets.
+**** 19:41:46 **** Processed 630000 nets.
+**** 19:41:46 **** Processed 635000 nets.
+**** 19:41:47 **** Processed 640000 nets.
+**** 19:41:48 **** Processed 645000 nets.
+**** 19:41:48 **** Processed 650000 nets.
+**** 19:41:49 **** Processed 655000 nets.
+**** 19:41:49 **** Processed 660000 nets.
+**** 19:41:50 **** Processed 665000 nets.
+
+Begin Summary 
+  Found no problems or warnings.
+End Summary
+
+End Time: Sun Feb 22 19:42:21 2026
+Time Elapsed: 0:01:39
+
+******** End: VERIFY CONNECTIVITY ********
+  Verification Complete : 0 Viols.  0 Wrngs.
+  (CPU Time: 0:01:38  MEM: 940.805M)
+
+<CMD> verifyProcessAntenna -reportfile core.antenna.rpt -error 1000
+
+******* START VERIFY ANTENNA ********
+Report File: core.antenna.rpt
+LEF Macro File: core.antenna.lef
+5000 nets processed: 0 violations
+10000 nets processed: 0 violations
+15000 nets processed: 0 violations
+20000 nets processed: 0 violations
+25000 nets processed: 0 violations
+30000 nets processed: 0 violations
+35000 nets processed: 0 violations
+40000 nets processed: 0 violations
+45000 nets processed: 0 violations
+50000 nets processed: 0 violations
+55000 nets processed: 0 violations
+60000 nets processed: 0 violations
+65000 nets processed: 0 violations
+70000 nets processed: 0 violations
+75000 nets processed: 0 violations
+80000 nets processed: 0 violations
+85000 nets processed: 0 violations
+90000 nets processed: 0 violations
+95000 nets processed: 0 violations
+100000 nets processed: 0 violations
+105000 nets processed: 0 violations
+110000 nets processed: 0 violations
+115000 nets processed: 0 violations
+120000 nets processed: 0 violations
+125000 nets processed: 0 violations
+130000 nets processed: 0 violations
+135000 nets processed: 0 violations
+140000 nets processed: 0 violations
+145000 nets processed: 0 violations
+150000 nets processed: 0 violations
+155000 nets processed: 0 violations
+160000 nets processed: 0 violations
+165000 nets processed: 0 violations
+170000 nets processed: 0 violations
+175000 nets processed: 0 violations
+180000 nets processed: 0 violations
+185000 nets processed: 0 violations
+190000 nets processed: 0 violations
+195000 nets processed: 0 violations
+200000 nets processed: 0 violations
+205000 nets processed: 0 violations
+210000 nets processed: 0 violations
+215000 nets processed: 0 violations
+220000 nets processed: 0 violations
+225000 nets processed: 0 violations
+230000 nets processed: 0 violations
+235000 nets processed: 0 violations
+240000 nets processed: 0 violations
+245000 nets processed: 0 violations
+250000 nets processed: 0 violations
+255000 nets processed: 0 violations
+260000 nets processed: 0 violations
+265000 nets processed: 0 violations
+270000 nets processed: 0 violations
+275000 nets processed: 0 violations
+280000 nets processed: 0 violations
+285000 nets processed: 0 violations
+290000 nets processed: 0 violations
+295000 nets processed: 0 violations
+300000 nets processed: 0 violations
+305000 nets processed: 0 violations
+310000 nets processed: 0 violations
+315000 nets processed: 0 violations
+320000 nets processed: 0 violations
+325000 nets processed: 0 violations
+330000 nets processed: 0 violations
+335000 nets processed: 0 violations
+340000 nets processed: 0 violations
+345000 nets processed: 0 violations
+350000 nets processed: 0 violations
+355000 nets processed: 0 violations
+360000 nets processed: 0 violations
+365000 nets processed: 0 violations
+370000 nets processed: 0 violations
+375000 nets processed: 0 violations
+380000 nets processed: 0 violations
+385000 nets processed: 0 violations
+390000 nets processed: 0 violations
+395000 nets processed: 0 violations
+400000 nets processed: 0 violations
+405000 nets processed: 0 violations
+410000 nets processed: 0 violations
+415000 nets processed: 0 violations
+420000 nets processed: 0 violations
+425000 nets processed: 0 violations
+430000 nets processed: 0 violations
+435000 nets processed: 0 violations
+440000 nets processed: 0 violations
+445000 nets processed: 0 violations
+450000 nets processed: 0 violations
+455000 nets processed: 0 violations
+460000 nets processed: 0 violations
+465000 nets processed: 0 violations
+470000 nets processed: 0 violations
+475000 nets processed: 0 violations
+480000 nets processed: 0 violations
+485000 nets processed: 0 violations
+490000 nets processed: 0 violations
+495000 nets processed: 0 violations
+500000 nets processed: 0 violations
+505000 nets processed: 0 violations
+510000 nets processed: 0 violations
+515000 nets processed: 0 violations
+520000 nets processed: 0 violations
+525000 nets processed: 0 violations
+530000 nets processed: 0 violations
+535000 nets processed: 0 violations
+540000 nets processed: 0 violations
+545000 nets processed: 0 violations
+550000 nets processed: 0 violations
+555000 nets processed: 0 violations
+560000 nets processed: 0 violations
+565000 nets processed: 0 violations
+570000 nets processed: 0 violations
+575000 nets processed: 0 violations
+580000 nets processed: 0 violations
+585000 nets processed: 0 violations
+590000 nets processed: 0 violations
+595000 nets processed: 0 violations
+600000 nets processed: 0 violations
+605000 nets processed: 0 violations
+610000 nets processed: 0 violations
+615000 nets processed: 0 violations
+620000 nets processed: 0 violations
+625000 nets processed: 0 violations
+630000 nets processed: 0 violations
+635000 nets processed: 0 violations
+640000 nets processed: 0 violations
+645000 nets processed: 0 violations
+650000 nets processed: 0 violations
+655000 nets processed: 0 violations
+660000 nets processed: 0 violations
+665000 nets processed: 0 violations
+Verification Complete: 0 Violations
+******* DONE VERIFY ANTENNA ********
+(CPU Time: 0:01:21  MEM: 0.000M)
+
+<CMD> saveNetlist Netlist/core_apr.v
+Writing Netlist "Netlist/core_apr.v" ...
+<CMD> saveDesign DBS/final core
+The in-memory database contained RC information but was not saved. To save 
+the RC information, use saveDesign's -rc option. Note: Saving RC information can be quite large, 
+so it should only be saved when it is really desired.
+#% Begin save design ... (date=02/22 19:43:47, mem=6256.8M)
+% Begin Save netlist data ... (date=02/22 19:43:59, mem=6257.6M)
+Writing Binary DB to DBS/final.dat.tmp/core.v.bin in single-threaded mode...
+% End Save netlist data ... (date=02/22 19:44:02, total cpu=0:00:02.4, real=0:00:03.0, peak res=6257.6M, current mem=6257.6M)
+% Begin Save AAE data ... (date=02/22 19:44:02, mem=6257.6M)
+Saving AAE Data ...
+% End Save AAE data ... (date=02/22 19:44:03, total cpu=0:00:00.7, real=0:00:01.0, peak res=6257.6M, current mem=6257.6M)
+% Begin Save clock tree data ... (date=02/22 19:44:23, mem=6259.3M)
+% End Save clock tree data ... (date=02/22 19:44:23, total cpu=0:00:00.2, real=0:00:00.0, peak res=6259.3M, current mem=6259.3M)
+Saving preference file DBS/final.dat.tmp/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+% Begin Save floorplan data ... (date=02/22 19:44:26, mem=6259.4M)
+Saving floorplan file ...
+% End Save floorplan data ... (date=02/22 19:44:34, total cpu=0:00:07.4, real=0:00:07.0, peak res=6259.6M, current mem=6259.6M)
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=02/22 19:44:34, mem=6259.7M)
+** Saving stdCellPlacement_binary (version# 1) ...
+% End Save placement data ... (date=02/22 19:44:36, total cpu=0:00:01.2, real=0:00:02.0, peak res=6259.7M, current mem=6259.7M)
+% Begin Save routing data ... (date=02/22 19:44:36, mem=6259.7M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:16.4 real=0:00:41.0 mem=6065.5M) ***
+% End Save routing data ... (date=02/22 19:45:17, total cpu=0:00:16.6, real=0:00:41.0, peak res=6259.7M, current mem=6259.7M)
+Saving property file DBS/final.dat.tmp/core.prop
+*** Completed saveProperty (cpu=0:00:03.3 real=0:00:04.0 mem=6065.5M) ***
+% Begin Save power constraints data ... (date=02/22 19:45:21, mem=6259.9M)
+% End Save power constraints data ... (date=02/22 19:45:21, total cpu=0:00:00.2, real=0:00:00.0, peak res=6260.0M, current mem=6260.0M)
+RC_Corner
+RC_Corner
+RC_Corner
+Generated self-contained design final.dat.tmp
+#% End save design ... (date=02/22 19:45:24, total cpu=0:01:10, real=0:01:37, peak res=6260.0M, current mem=4929.2M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
+<CMD> setAnalysisMode -analysisType bcwc
+<CMD> write_sdf  -max_view av_func_mode_max -min_view av_func_mode_min -edges noedge -splitsetuphold -remashold -splitrecrem -min_period_edges none Netlist/core_apr.sdf
+**WARN: (SDF-808):	The software is currently operating in a high performance mode which optimizes the handling of multiple timing arcs between input and output pin pairs. With the current settings, the SDF file generated will contain the same delay information for all of these arcs. To have the SDF recalculated with explicit pin pair data, you should use the option '-recompute_parallel_arcs'. This setting is recommended for generating SDF for functional  simulation applications.
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: core
+# Design Mode: 130nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=5677.8)
+*** Calculating scaling factor for lib_max libraries using the default operating condition of each library.
+AAE_INFO: 1 threads acquired from CTE.
+Total number of fetched objects 667960
+AAE_INFO-618: Total number of nets in the design is 669911,  99.7 percent of the nets selected for SI analysis
+Total number of fetched objects 667960
+AAE_INFO-618: Total number of nets in the design is 669911,  99.7 percent of the nets selected for SI analysis
+End delay calculation. (MEM=5900.75 CPU=0:07:35 REAL=0:07:35)
+End delay calculation (fullDC). (MEM=5900.75 CPU=0:08:22 REAL=0:08:22)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 5900.8M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:10.2, REAL = 0:00:10.0, MEM = 5900.8M)
+Starting SI iteration 2
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=5900.75)
+**WARN: (IMPESI-3140):	Bumpy transitions may exist in the design which may lead to inaccurate delay computation. To report/analyze the nets having bumpy transition, please enable delay report and use command 'report_noise -bumpy_waveform' after timing analysis. Delay report is enabled by setting 'set_si_mode -enable_delay_report true' before timing analysis.
+Total number of fetched objects 667960
+AAE_INFO-618: Total number of nets in the design is 669911,  0.5 percent of the nets selected for SI analysis
+Glitch Analysis: View av_func_mode_min -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View av_func_mode_min -- Total Number of Nets Analyzed = 667960. 
+Total number of fetched objects 667960
+AAE_INFO-618: Total number of nets in the design is 669911,  0.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=5868.75 CPU=0:00:23.3 REAL=0:00:22.0)
+End delay calculation (fullDC). (MEM=5868.75 CPU=0:00:25.5 REAL=0:00:24.0)
+<CMD> report_area -depth 5 > ./Report/area_hierarchy.rpt
+<CMD> report_timing -max_path 5   > ./Report/timing_report.rpt
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: core
+# Design Mode: 130nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Calculate delays in BcWc mode...
+Start delay calculation (fullDC) (1 T). (MEM=5811.42)
+Total number of fetched objects 667960
+AAE_INFO-618: Total number of nets in the design is 669911,  99.7 percent of the nets selected for SI analysis
+End delay calculation. (MEM=5884.73 CPU=0:03:44 REAL=0:03:44)
+End delay calculation (fullDC). (MEM=5884.73 CPU=0:04:12 REAL=0:04:12)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 5884.7M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:08.1, REAL = 0:00:08.0, MEM = 5884.7M)
+Starting SI iteration 2
+AAE_INFO: 1 threads acquired from CTE.
+Calculate delays in BcWc mode...
+Start delay calculation (fullDC) (1 T). (MEM=5884.73)
+Total number of fetched objects 667960
+AAE_INFO-618: Total number of nets in the design is 669911,  0.5 percent of the nets selected for SI analysis
+End delay calculation. (MEM=5852.73 CPU=0:00:13.3 REAL=0:00:13.0)
+End delay calculation (fullDC). (MEM=5852.73 CPU=0:00:15.5 REAL=0:00:15.0)
+<CMD> report_area -depth 5
+<CMD> report_timing -max_path 5   
+Path 1: VIOLATED Setup Check with Pin u_ppu/u_scale/mult_x_14_i_clk_r_REG20278_
+S8/CK 
+Endpoint:   u_ppu/u_scale/mult_x_14_i_clk_r_REG20278_S8/D (^) checked with  
+leading edge of 'i_clk'
+Beginpoint: u_ppu/u_scale/i_clk_r_REG74654_S2/Q           (v) triggered by  
+leading edge of 'i_clk'
+Path Groups: {reg2reg}
+Analysis View: av_func_mode_max
+Other End Arrival Time         -0.121
+- Setup                         0.098
++ Phase Shift                   6.250
++ CPPR Adjustment               0.000
+= Required Time                 6.032
+- Arrival Time                  6.213
+= Slack Time                   -0.181
+     Clock Rise Edge                 0.000
+     + Clock Network Latency (Prop)  -0.079
+     = Beginpoint Arrival Time       -0.079
+     +----------------------------------------------------------------------------------------------------+ 
+     |                  Instance                   |     Arc      |   Cell   | Delay | Arrival | Required | 
+     |                                             |              |          |       |  Time   |   Time   | 
+     |---------------------------------------------+--------------+----------+-------+---------+----------| 
+     | u_ppu/u_scale/i_clk_r_REG74654_S2           | CK ^         |          |       |  -0.079 |   -0.260 | 
+     | u_ppu/u_scale/i_clk_r_REG74654_S2           | CK ^ -> Q v  | DFFHQX8  | 0.280 |   0.202 |    0.020 | 
+     | u_ppu/u_scale/FE_OFC16240_n29487            | A v -> Y ^   | CLKINVX4 | 0.079 |   0.281 |    0.100 | 
+     | u_ppu/u_scale/U6631                         | B ^ -> Y v   | NOR2X4   | 0.060 |   0.341 |    0.160 | 
+     | u_ppu/u_scale/U1512                         | B v -> Y ^   | NAND2X4  | 0.088 |   0.429 |    0.247 | 
+     | u_ppu/u_scale/U11648                        | A ^ -> Y ^   | OR2X8    | 0.231 |   0.660 |    0.479 | 
+     | u_ppu/u_scale/FE_OCPC18815_n1506            | A ^ -> Y ^   | BUFX20   | 0.179 |   0.839 |    0.657 | 
+     | u_ppu/u_scale/FE_OFC13253_n1506             | A ^ -> Y v   | INVX20   | 0.138 |   0.976 |    0.795 | 
+     | u_ppu/u_scale/U13828                        | B0 v -> Y v  | AO22X1   | 0.377 |   1.353 |    1.172 | 
+     | u_ppu/u_scale/U13830                        | C v -> Y ^   | NOR4X1   | 1.197 |   2.550 |    2.368 | 
+     | u_ppu/u_scale/FE_OFC8851_n4275              | A ^ -> Y ^   | CLKBUFX3 | 0.394 |   2.944 |    2.762 | 
+     | u_ppu/u_scale/U13847                        | A ^ -> Y v   | NAND4X2  | 0.289 |   3.233 |    3.052 | 
+     | u_ppu/u_scale/FE_OFC9770_mult_x_14_n37      | A v -> Y v   | BUFX12   | 0.326 |   3.559 |    3.378 | 
+     | u_ppu/u_scale/U14148                        | A v -> Y ^   | XNOR2X2  | 0.318 |   3.877 |    3.696 | 
+     | u_ppu/u_scale/U20205                        | B ^ -> Y v   | NAND2X1  | 0.111 |   3.988 |    3.807 | 
+     | u_ppu/u_scale/FE_OFC15900_n16590            | A v -> Y v   | BUFX4    | 0.213 |   4.201 |    4.020 | 
+     | u_ppu/u_scale/U3702                         | B1 v -> Y ^  | OAI22XL  | 0.371 |   4.572 |    4.391 | 
+     | u_ppu/u_scale/U5168                         | A ^ -> S v   | ADDFX2   | 0.508 |   5.080 |    4.899 | 
+     | u_ppu/u_scale/U20326                        | B v -> S v   | ADDFX2   | 0.470 |   5.550 |    5.368 | 
+     | u_ppu/u_scale/U8976                         | CI v -> CO v | ADDFHX2  | 0.247 |   5.796 |    5.615 | 
+     | u_ppu/u_scale/U2974                         | A v -> S v   | ADDFHX4  | 0.311 |   6.108 |    5.926 | 
+     | u_ppu/u_scale/U8993                         | B v -> Y ^   | NOR2X1   | 0.105 |   6.213 |    6.032 | 
+     | u_ppu/u_scale/mult_x_14_i_clk_r_REG20278_S8 | D ^          | DFFQXL   | 0.000 |   6.213 |    6.032 | 
+     +----------------------------------------------------------------------------------------------------+ 
+Path 2: VIOLATED Setup Check with Pin u_ppu/u_scale/mult_x_14_i_clk_r_REG20276_
+S8/CK 
+Endpoint:   u_ppu/u_scale/mult_x_14_i_clk_r_REG20276_S8/D (v) checked with  
+leading edge of 'i_clk'
+Beginpoint: u_ppu/u_scale/i_clk_r_REG74654_S2/Q           (v) triggered by  
+leading edge of 'i_clk'
+Path Groups: {reg2reg}
+Analysis View: av_func_mode_max
+Other End Arrival Time         -0.121
+- Setup                         0.181
++ Phase Shift                   6.250
++ CPPR Adjustment               0.000
+= Required Time                 5.948
+- Arrival Time                  6.120
+= Slack Time                   -0.172
+     Clock Rise Edge                 0.000
+     + Clock Network Latency (Prop)  -0.079
+     = Beginpoint Arrival Time       -0.079
+     +----------------------------------------------------------------------------------------------------+ 
+     |                  Instance                   |     Arc      |   Cell   | Delay | Arrival | Required | 
+     |                                             |              |          |       |  Time   |   Time   | 
+     |---------------------------------------------+--------------+----------+-------+---------+----------| 
+     | u_ppu/u_scale/i_clk_r_REG74654_S2           | CK ^         |          |       |  -0.079 |   -0.251 | 
+     | u_ppu/u_scale/i_clk_r_REG74654_S2           | CK ^ -> Q v  | DFFHQX8  | 0.280 |   0.202 |    0.029 | 
+     | u_ppu/u_scale/FE_OFC16240_n29487            | A v -> Y ^   | CLKINVX4 | 0.079 |   0.281 |    0.109 | 
+     | u_ppu/u_scale/U6631                         | B ^ -> Y v   | NOR2X4   | 0.060 |   0.341 |    0.169 | 
+     | u_ppu/u_scale/U1512                         | B v -> Y ^   | NAND2X4  | 0.088 |   0.429 |    0.256 | 
+     | u_ppu/u_scale/U11648                        | A ^ -> Y ^   | OR2X8    | 0.231 |   0.660 |    0.488 | 
+     | u_ppu/u_scale/FE_OCPC18815_n1506            | A ^ -> Y ^   | BUFX20   | 0.179 |   0.839 |    0.666 | 
+     | u_ppu/u_scale/FE_OFC13253_n1506             | A ^ -> Y v   | INVX20   | 0.138 |   0.976 |    0.804 | 
+     | u_ppu/u_scale/U13828                        | B0 v -> Y v  | AO22X1   | 0.377 |   1.353 |    1.181 | 
+     | u_ppu/u_scale/U13830                        | C v -> Y ^   | NOR4X1   | 1.197 |   2.550 |    2.377 | 
+     | u_ppu/u_scale/FE_OFC8851_n4275              | A ^ -> Y ^   | CLKBUFX3 | 0.394 |   2.944 |    2.771 | 
+     | u_ppu/u_scale/U13847                        | A ^ -> Y v   | NAND4X2  | 0.289 |   3.233 |    3.061 | 
+     | u_ppu/u_scale/FE_OFC9770_mult_x_14_n37      | A v -> Y v   | BUFX12   | 0.326 |   3.559 |    3.387 | 
+     | u_ppu/u_scale/U14148                        | A v -> Y ^   | XNOR2X2  | 0.318 |   3.877 |    3.705 | 
+     | u_ppu/u_scale/U20205                        | B ^ -> Y v   | NAND2X1  | 0.111 |   3.988 |    3.816 | 
+     | u_ppu/u_scale/FE_OFC15900_n16590            | A v -> Y v   | BUFX4    | 0.213 |   4.201 |    4.029 | 
+     | u_ppu/u_scale/U3702                         | B1 v -> Y ^  | OAI22XL  | 0.371 |   4.572 |    4.400 | 
+     | u_ppu/u_scale/U5168                         | A ^ -> S v   | ADDFX2   | 0.508 |   5.080 |    4.908 | 
+     | u_ppu/u_scale/U20326                        | B v -> S v   | ADDFX2   | 0.470 |   5.550 |    5.377 | 
+     | u_ppu/u_scale/U8976                         | CI v -> CO v | ADDFHX2  | 0.247 |   5.796 |    5.624 | 
+     | u_ppu/u_scale/U2974                         | A v -> S ^   | ADDFHX4  | 0.275 |   6.071 |    5.899 | 
+     | u_ppu/u_scale/U8187                         | B ^ -> Y v   | NAND2X1  | 0.049 |   6.120 |    5.948 | 
+     | u_ppu/u_scale/mult_x_14_i_clk_r_REG20276_S8 | D v          | DFFQXL   | 0.000 |   6.120 |    5.948 | 
+     +----------------------------------------------------------------------------------------------------+ 
+Path 3: VIOLATED Setup Check with Pin u_ppu/u_scale/mult_x_14_i_clk_r_REG20275_
+S8/CK 
+Endpoint:   u_ppu/u_scale/mult_x_14_i_clk_r_REG20275_S8/D (^) checked with  
+leading edge of 'i_clk'
+Beginpoint: u_ppu/u_scale/i_clk_r_REG74654_S2/Q           (v) triggered by  
+leading edge of 'i_clk'
+Path Groups: {reg2reg}
+Analysis View: av_func_mode_max
+Other End Arrival Time         -0.120
+- Setup                         0.109
++ Phase Shift                   6.250
++ CPPR Adjustment               0.000
+= Required Time                 6.021
+- Arrival Time                  6.188
+= Slack Time                   -0.168
+     Clock Rise Edge                 0.000
+     + Clock Network Latency (Prop)  -0.079
+     = Beginpoint Arrival Time       -0.079
+     +----------------------------------------------------------------------------------------------------+ 
+     |                  Instance                   |     Arc      |   Cell   | Delay | Arrival | Required | 
+     |                                             |              |          |       |  Time   |   Time   | 
+     |---------------------------------------------+--------------+----------+-------+---------+----------| 
+     | u_ppu/u_scale/i_clk_r_REG74654_S2           | CK ^         |          |       |  -0.079 |   -0.246 | 
+     | u_ppu/u_scale/i_clk_r_REG74654_S2           | CK ^ -> Q v  | DFFHQX8  | 0.280 |   0.202 |    0.034 | 
+     | u_ppu/u_scale/FE_OFC16240_n29487            | A v -> Y ^   | CLKINVX4 | 0.079 |   0.281 |    0.114 | 
+     | u_ppu/u_scale/U6631                         | B ^ -> Y v   | NOR2X4   | 0.060 |   0.341 |    0.173 | 
+     | u_ppu/u_scale/U1512                         | B v -> Y ^   | NAND2X4  | 0.088 |   0.429 |    0.261 | 
+     | u_ppu/u_scale/U11648                        | A ^ -> Y ^   | OR2X8    | 0.231 |   0.660 |    0.492 | 
+     | u_ppu/u_scale/FE_OCPC18815_n1506            | A ^ -> Y ^   | BUFX20   | 0.179 |   0.839 |    0.671 | 
+     | u_ppu/u_scale/FE_OFC13253_n1506             | A ^ -> Y v   | INVX20   | 0.138 |   0.976 |    0.809 | 
+     | u_ppu/u_scale/U13828                        | B0 v -> Y v  | AO22X1   | 0.377 |   1.353 |    1.185 | 
+     | u_ppu/u_scale/U13830                        | C v -> Y ^   | NOR4X1   | 1.197 |   2.550 |    2.382 | 
+     | u_ppu/u_scale/FE_OFC8851_n4275              | A ^ -> Y ^   | CLKBUFX3 | 0.394 |   2.944 |    2.776 | 
+     | u_ppu/u_scale/U13847                        | A ^ -> Y v   | NAND4X2  | 0.289 |   3.233 |    3.065 | 
+     | u_ppu/u_scale/FE_OFC9770_mult_x_14_n37      | A v -> Y v   | BUFX12   | 0.326 |   3.559 |    3.392 | 
+     | u_ppu/u_scale/U14148                        | A v -> Y ^   | XNOR2X2  | 0.318 |   3.877 |    3.709 | 
+     | u_ppu/u_scale/U20205                        | B ^ -> Y v   | NAND2X1  | 0.111 |   3.988 |    3.821 | 
+     | u_ppu/u_scale/FE_OFC15900_n16590            | A v -> Y v   | BUFX4    | 0.213 |   4.201 |    4.034 | 
+     | u_ppu/u_scale/U3702                         | B1 v -> Y ^  | OAI22XL  | 0.371 |   4.572 |    4.405 | 
+     | u_ppu/u_scale/U5168                         | A ^ -> S v   | ADDFX2   | 0.508 |   5.080 |    4.912 | 
+     | u_ppu/u_scale/U20326                        | B v -> S v   | ADDFX2   | 0.470 |   5.550 |    5.382 | 
+     | u_ppu/u_scale/U8976                         | CI v -> CO v | ADDFHX2  | 0.247 |   5.796 |    5.629 | 
+     | u_ppu/u_scale/U2974                         | A v -> CO v  | ADDFHX4  | 0.306 |   6.103 |    5.935 | 
+     | u_ppu/u_scale/U7141                         | B v -> Y ^   | NOR2X1   | 0.085 |   6.188 |    6.021 | 
+     | u_ppu/u_scale/mult_x_14_i_clk_r_REG20275_S8 | D ^          | DFFQX1   | 0.000 |   6.188 |    6.021 | 
+     +----------------------------------------------------------------------------------------------------+ 
+Path 4: VIOLATED Setup Check with Pin u_ppu/u_scale/mult_x_14_i_clk_r_REG20441_
+S8/CK 
+Endpoint:   u_ppu/u_scale/mult_x_14_i_clk_r_REG20441_S8/D (^) checked with  
+leading edge of 'i_clk'
+Beginpoint: u_ppu/u_scale/i_clk_r_REG74654_S2/Q           (v) triggered by  
+leading edge of 'i_clk'
+Path Groups: {reg2reg}
+Analysis View: av_func_mode_max
+Other End Arrival Time         -0.108
+- Setup                         0.098
++ Phase Shift                   6.250
++ CPPR Adjustment               0.000
+= Required Time                 6.044
+- Arrival Time                  6.205
+= Slack Time                   -0.160
+     Clock Rise Edge                 0.000
+     + Clock Network Latency (Prop)  -0.079
+     = Beginpoint Arrival Time       -0.079
+     +---------------------------------------------------------------------------------------------------+ 
+     |                  Instance                   |     Arc     |   Cell   | Delay | Arrival | Required | 
+     |                                             |             |          |       |  Time   |   Time   | 
+     |---------------------------------------------+-------------+----------+-------+---------+----------| 
+     | u_ppu/u_scale/i_clk_r_REG74654_S2           | CK ^        |          |       |  -0.079 |   -0.239 | 
+     | u_ppu/u_scale/i_clk_r_REG74654_S2           | CK ^ -> Q v | DFFHQX8  | 0.280 |   0.202 |    0.042 | 
+     | u_ppu/u_scale/FE_OFC16240_n29487            | A v -> Y ^  | CLKINVX4 | 0.079 |   0.281 |    0.121 | 
+     | u_ppu/u_scale/U6631                         | B ^ -> Y v  | NOR2X4   | 0.060 |   0.341 |    0.181 | 
+     | u_ppu/u_scale/U1512                         | B v -> Y ^  | NAND2X4  | 0.088 |   0.429 |    0.268 | 
+     | u_ppu/u_scale/U11648                        | A ^ -> Y ^  | OR2X8    | 0.231 |   0.660 |    0.500 | 
+     | u_ppu/u_scale/FE_OCPC18815_n1506            | A ^ -> Y ^  | BUFX20   | 0.179 |   0.839 |    0.679 | 
+     | u_ppu/u_scale/FE_OFC13253_n1506             | A ^ -> Y v  | INVX20   | 0.138 |   0.976 |    0.816 | 
+     | u_ppu/u_scale/U13828                        | B0 v -> Y v | AO22X1   | 0.377 |   1.353 |    1.193 | 
+     | u_ppu/u_scale/U13830                        | C v -> Y ^  | NOR4X1   | 1.197 |   2.550 |    2.390 | 
+     | u_ppu/u_scale/FE_OFC8851_n4275              | A ^ -> Y ^  | CLKBUFX3 | 0.394 |   2.944 |    2.784 | 
+     | u_ppu/u_scale/U13847                        | A ^ -> Y v  | NAND4X2  | 0.289 |   3.233 |    3.073 | 
+     | u_ppu/u_scale/FE_OFC9770_mult_x_14_n37      | A v -> Y v  | BUFX12   | 0.326 |   3.559 |    3.399 | 
+     | u_ppu/u_scale/U14148                        | A v -> Y v  | XNOR2X2  | 0.311 |   3.871 |    3.710 | 
+     | u_ppu/u_scale/FE_OFC15351_n16337            | A v -> Y v  | BUFX4    | 0.233 |   4.103 |    3.943 | 
+     | u_ppu/u_scale/U9378                         | B v -> Y ^  | NOR2BX2  | 0.173 |   4.277 |    4.117 | 
+     | u_ppu/u_scale/U1836                         | B ^ -> S v  | ADDFX2   | 0.510 |   4.787 |    4.627 | 
+     | u_ppu/u_scale/U4503                         | A v -> CO v | ADDFHX2  | 0.372 |   5.158 |    4.998 | 
+     | u_ppu/u_scale/U8450                         | CI v -> S ^ | ADDFHX2  | 0.249 |   5.408 |    5.248 | 
+     | u_ppu/u_scale/U11244                        | CI ^ -> S v | ADDFHX2  | 0.286 |   5.693 |    5.533 | 
+     | u_ppu/u_scale/U9724                         | A v -> Y ^  | NOR2X4   | 0.112 |   5.806 |    5.646 | 
+     | u_ppu/u_scale/U2732                         | B ^ -> Y v  | NOR2X2   | 0.085 |   5.891 |    5.731 | 
+     | u_ppu/u_scale/U7647                         | AN v -> Y v | NOR2BX1  | 0.185 |   6.076 |    5.916 | 
+     | u_ppu/u_scale/U1659                         | A1 v -> Y ^ | AOI21X1  | 0.128 |   6.205 |    6.044 | 
+     | u_ppu/u_scale/mult_x_14_i_clk_r_REG20441_S8 | D ^         | DFFQXL   | 0.000 |   6.205 |    6.044 | 
+     +---------------------------------------------------------------------------------------------------+ 
+Path 5: VIOLATED Setup Check with Pin u_ppu/u_scale/mult_x_14_i_clk_r_REG20422_
+S8/CK 
+Endpoint:   u_ppu/u_scale/mult_x_14_i_clk_r_REG20422_S8/D (v) checked with  
+leading edge of 'i_clk'
+Beginpoint: u_ppu/u_scale/i_clk_r_REG74654_S2/Q           (v) triggered by  
+leading edge of 'i_clk'
+Path Groups: {reg2reg}
+Analysis View: av_func_mode_max
+Other End Arrival Time         -0.107
+- Setup                         0.138
++ Phase Shift                   6.250
++ CPPR Adjustment               0.000
+= Required Time                 6.005
+- Arrival Time                  6.155
+= Slack Time                   -0.150
+     Clock Rise Edge                 0.000
+     + Clock Network Latency (Prop)  -0.079
+     = Beginpoint Arrival Time       -0.079
+     +----------------------------------------------------------------------------------------------------+ 
+     |                  Instance                   |     Arc     |   Cell    | Delay | Arrival | Required | 
+     |                                             |             |           |       |  Time   |   Time   | 
+     |---------------------------------------------+-------------+-----------+-------+---------+----------| 
+     | u_ppu/u_scale/i_clk_r_REG74654_S2           | CK ^        |           |       |  -0.079 |   -0.229 | 
+     | u_ppu/u_scale/i_clk_r_REG74654_S2           | CK ^ -> Q v | DFFHQX8   | 0.280 |   0.202 |    0.052 | 
+     | u_ppu/u_scale/FE_OFC16240_n29487            | A v -> Y ^  | CLKINVX4  | 0.079 |   0.281 |    0.131 | 
+     | u_ppu/u_scale/U6631                         | B ^ -> Y v  | NOR2X4    | 0.060 |   0.341 |    0.191 | 
+     | u_ppu/u_scale/U1512                         | B v -> Y ^  | NAND2X4   | 0.088 |   0.429 |    0.278 | 
+     | u_ppu/u_scale/U11648                        | A ^ -> Y ^  | OR2X8     | 0.231 |   0.660 |    0.510 | 
+     | u_ppu/u_scale/FE_OCPC18815_n1506            | A ^ -> Y ^  | BUFX20    | 0.179 |   0.839 |    0.689 | 
+     | u_ppu/u_scale/FE_OFC13253_n1506             | A ^ -> Y v  | INVX20    | 0.138 |   0.976 |    0.826 | 
+     | u_ppu/u_scale/U13828                        | B0 v -> Y v | AO22X1    | 0.377 |   1.353 |    1.203 | 
+     | u_ppu/u_scale/U13830                        | C v -> Y ^  | NOR4X1    | 1.197 |   2.550 |    2.400 | 
+     | u_ppu/u_scale/FE_OFC8851_n4275              | A ^ -> Y ^  | CLKBUFX3  | 0.394 |   2.944 |    2.794 | 
+     | u_ppu/u_scale/U13847                        | A ^ -> Y v  | NAND4X2   | 0.289 |   3.233 |    3.083 | 
+     | u_ppu/u_scale/FE_OFC9770_mult_x_14_n37      | A v -> Y v  | BUFX12    | 0.326 |   3.559 |    3.409 | 
+     | u_ppu/u_scale/U14148                        | A v -> Y v  | XNOR2X2   | 0.311 |   3.871 |    3.720 | 
+     | u_ppu/u_scale/FE_OFC15351_n16337            | A v -> Y v  | BUFX4     | 0.233 |   4.103 |    3.953 | 
+     | u_ppu/u_scale/U9378                         | B v -> Y ^  | NOR2BX2   | 0.173 |   4.277 |    4.127 | 
+     | u_ppu/u_scale/U1836                         | B ^ -> S v  | ADDFX2    | 0.510 |   4.787 |    4.637 | 
+     | u_ppu/u_scale/U4503                         | A v -> CO v | ADDFHX2   | 0.372 |   5.158 |    5.008 | 
+     | u_ppu/u_scale/U8450                         | CI v -> S ^ | ADDFHX2   | 0.249 |   5.408 |    5.258 | 
+     | u_ppu/u_scale/U11244                        | CI ^ -> S v | ADDFHX2   | 0.286 |   5.693 |    5.543 | 
+     | u_ppu/u_scale/U9724                         | A v -> Y ^  | NOR2X4    | 0.112 |   5.806 |    5.656 | 
+     | u_ppu/u_scale/U10880                        | A0 ^ -> Y v | OAI21X4   | 0.084 |   5.890 |    5.740 | 
+     | u_ppu/u_scale/U50                           | A v -> Y ^  | NAND2X2   | 0.069 |   5.960 |    5.809 | 
+     | u_ppu/u_scale/U10879                        | A ^ -> Y v  | NAND2X2   | 0.069 |   6.028 |    5.878 | 
+     | u_ppu/u_scale/U10878                        | A v -> Y ^  | NOR2X4    | 0.077 |   6.105 |    5.955 | 
+     | u_ppu/u_scale/U3505                         | B0 ^ -> Y v | OAI2BB1X4 | 0.050 |   6.155 |    6.005 | 
+     | u_ppu/u_scale/mult_x_14_i_clk_r_REG20422_S8 | D v         | DFFHQX2   | 0.000 |   6.155 |    6.005 | 
+     +----------------------------------------------------------------------------------------------------+ 
+
+<CMD> summaryReport -noHtml -outfile ./Report/summaryReport.rpt
+Start to collect the design information.
+Build netlist information for Cell core.
+Finished collecting the design information.
+Generating standard cells used in the design report.
+Analyze library ... 
+Analyze netlist ... 
+Generate no-driven nets information report.
+Analyze timing ... 
+Analyze floorplan/placement ... 
+Analysis Routing ...
+Report saved in file ./Report/summaryReport.rpt.
+**WARN: (IMPAFPU-9006):	Command 'analyzeFloorplan' is obsolete. Please use commands 'placeDesign + trialRoute + create_ps_per_micron_model + timeDesign -proto + load_timing_debug_report -proto' to analyze congestion and timing for the floorplan.
+<CMD> get_proto_model -type_match {flex_module flex_instgroup blackbox} -committed -name -tcl
+<CMD> unplaceAllInsts
+<CMD> editDelete -type signal
+Start to collect the design information.
+Build netlist information for Cell core.
+Finished collecting the design information.
+Average module density = 1.000.
+Density for the design = 1.000.
+       = stdcell_area 6494376 sites (11023554 um^2) / alloc_area 6494376 sites (11023554 um^2).
+Pin Density = 0.3486.
+            = total # of pins 2263910 / total area 6494376.
+************************* Analyze Floorplan **************************
+    Die Area(um^2)            : 12114395.85
+    Core Area(um^2)           : 11023553.82
+    Chip Density (Counting Std Cells and MACROs and IOs): 90.995%
+    Core Density (Counting Std Cells and MACROs): 100.000%
+    Average utilization       : 100.000%
+    Number of instance(s)     : 1374824
+    Number of Macro(s)        : 0
+    Number of IO Pin(s)       : 12858
+    Number of Power Domain(s) : 0
+************************* Estimation Results *************************
+**********************************************************************
+
+*** Memory Usage v#1 (Current mem = 5675.617M, initial mem = 179.633M) ***
+*** Message Summary: 1745 warning(s), 0 error(s)
+
+--- Ending "Innovus" (totcpu=1:00:22, real=1:00:16, mem=5675.6M) ---
