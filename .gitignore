@@ -1,0 +1,46 @@
+# Generated, tool-specific, and proprietary implementation data
+__pycache__/
+*.py[cod]
+*.o
+*.a
+*.so
+*.db
+*.sdb
+*.ddc
+*.alib
+*.fsdb
+*.kdb
+*.gds
+*.lef
+*.lib
+*.cdB
+*.cdb
+*.tf
+*.capTbl
+*.spi
+*.vclef
+*.nls
+*.geo
+*.pwr
+*.tch
+*.cli
+*.21d
+**/simv.daidir/
+**/csrc/
+**/DBS/
+**/library/
+
+# Large generated timing/netlist artifacts are retained at the source locations
+# and are listed in source_inventory/excluded_artifacts.md.
+*.sdf
+0LU.tar
+*.zip
+
+# Local-only references and cloud-document shortcut metadata
+docs/references/papers/*.pdf
+docs/references/papers/**/*.pdf
+presentations/*.gslides
+
+# Local staging folders created during curation
+_dl_acc_transfer_*/
+05_APR_support_broken_20260916
