@@ -19,7 +19,7 @@
 | 2026-02-12 | pain synthesis report | 47006 ports、709464 nets、641463 cells；total cell area 8,817,777.414777 um^2 | 02_SYN/Report/core_syn.area |
 | 2026-02-22 | pain APR / physical checks | routed；standard-cell/core area 11,023,553.8224 um^2、chip 12,114,395.8536 um^2；DRC/connectivity/antenna reports clean | 05_APR/analyzeFP.rpt、summaryReport.rpt、core.*.rpt |
 | 2026-02-22 | post-route timing summaries | setup/hold summary 顯示 WNS 正值、TNS 0、violating paths 0 | 05_APR/timingReports/core_postRoute*.summary.gz |
-| 2026-02-22 | detailed APR timing | 仍有 5 條 setup paths，slack -0.181 到 -0.150 ns | 05_APR/Report/timing_report.rpt |
+| 2026-02-22 | report_timing（bcwc，write_sdf 之後） | 5 條 path -0.181 到 -0.150 ns；非 sign-off 設定，sign-off 以上一列 OCV summary 為準（2026-12-15 註記） | 05_APR/Report/timing_report.rpt |
 | 2026-02-24 | power analysis | core total power report 0.3896 W（internal 0.3164 W、switching 0.0665 W、leakage 0.0066 W） | 999_ANALYSIS/Power_analysis.py、999_ANALYSIS/power_report/ |
 | 2026-09-16 | repository curation | 合併兩來源；以 pain current flow 為主，補入本機分析/報告/簡報/截圖，產生 CSV/圖表與 provenance | docs/SOURCE_MAP.md、source_inventory/ |
 

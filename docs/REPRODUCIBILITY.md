@@ -42,7 +42,7 @@ git lfs pull
 - post-layout logs：06_POST/run_06_int4.log、run_06_int4_vsq.log、run_06_int8.log。
 - APR physical checks：05_APR/core.geom.rpt、core.conn.rpt、core.antenna.rpt。
 - APR timing summaries：05_APR/timingReports/core_postRoute.summary.gz 與 core_postRoute_hold.summary.gz。
-- detailed timing check：05_APR/Report/timing_report.rpt；目前應預期看到 5 條 setup violation，不能只看 summary。
+- APR timing 結論：上面兩份 postRoute summary，setup/hold 都是 0 violating path。05_APR/Report/timing_report.rpt 是切到 bcwc（為 write_sdf）之後的 report_timing，會顯示 5 條負 slack path，不是 sign-off 設定。
 
 ## Verification discipline
 

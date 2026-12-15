@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15
+
+- 更新 timing sign-off 結論：timeDesign -postRoute（OCV）setup WNS +0.076 ns、hold WNS +0.133 ns、0 violating paths，APR 無 violation。
+- 說明 Report/timing_report.rpt 的 5 條負 slack 來自 write_sdf 前切換的 bcwc 分析設定，非 sign-off。
+- 補上 antenna violation 與手動 jump layer 修正說明。
+
 ## Unreleased / curated baseline — 2026-09-16
 
 - 建立可交接的 repository 結構與 Git 版本控制。

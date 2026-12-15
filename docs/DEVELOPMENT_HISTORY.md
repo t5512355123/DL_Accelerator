@@ -30,7 +30,7 @@ w14 將 Softmax 與 Quantization 轉成 pipeline mode，接著進入 synthesis�
 
 目前 pain 版本的 synthesis constraint 是 6.25 ns（160 MHz），並產生 core_syn.v 與 synthesis reports。APR 先完成 floorplan、placement、CTS、route 與 antenna fix；core.geom.rpt、core.conn.rpt、core.antenna.rpt 都沒有列出違規。
 
-post-layout testbench 已留下三種模式的 log，證明 ACC、scale、bias、ReLU、truncate 與 quantize 節點可比對；softmax 則呈現小於 0.5% 的 log error rate，但不是零誤差。APR timing 仍有兩組證據不一致，因此本整理版將 physical completion 與 timing sign-off 分開記錄。
+post-layout testbench 已留下三種模式的 log，證明 ACC、scale、bias、ReLU、truncate 與 quantize 節點可比對；softmax 則呈現小於 0.5% 的 log error rate，但不是零誤差。APR timing sign-off 以 timeDesign -postRoute 的 setup/hold summary 為準，兩者都是 0 violating path；Report/timing_report.rpt 的負 slack 來自 write_sdf 前切換的 bcwc 分析設定，不是 sign-off 結果。Antenna violation 曾多次出現，最後以手動 jump layer（METAL3 → METAL5 → METAL3）修正。
 
 ## 版本與來源演進
 

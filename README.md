@@ -4,7 +4,7 @@
 
 本整理版的「目前版本」以 pain 上 /home/b10504072/01_DL_ACC/ 的執行檔、測試向量、報告與 post-layout log 為準；本機資料則補上分析表格、週報、期末報告、簡報、截圖與歷史版本。來源合併規則與差異說明見 docs/SOURCE_MAP.md。
 
-## 目前完成度（2026-09-16）
+## 目前完成度（2026-12-15 更新）
 
 | 區段 | 目前結論 | 可查證證據 |
 |---|---|---|
@@ -12,9 +12,13 @@
 | Synthesis | 以 6.25 ns constraint 產生 netlist；報告顯示 slack 0.00 | 02_SYN/Report/ |
 | Gate-level | 編譯錯誤 0；仍有 8,389 個 warning，主要與 SDF / $readmem 路徑有關 | 06_POST/run_06_*.log |
 | APR / physical checks | DRC、connectivity、antenna 報告沒有違規 | 05_APR/core.geom.rpt、core.conn.rpt、core.antenna.rpt |
-| APR timing sign-off | 尚未完全關閉：summary 為正 slack，但詳細 timing report 仍列出 5 條 setup violation | 05_APR/timingReports/、05_APR/Report/timing_report.rpt |
+| APR timing sign-off | 通過：post-route setup WNS +0.076 ns、hold WNS +0.133 ns，TNS 0，violating paths 0；DRV 0 | 05_APR/timingReports/core_postRoute*.summary.gz |
 
-因此目前最準確的狀態是：**功能鏈路已完成，實體驗證大致完成，但 APR setup timing 仍需以同一 analysis view 重新確認後才能宣稱 sign-off。**
+因此目前的狀態是：**功能鏈路已完成；APR 在 6.25 ns（160 MHz）下 setup、hold、DRC、connectivity、antenna 都沒有 violation。**
+
+註：Report/timing_report.rpt 是 12_run_after_fix_antenna_error.tcl 在 `setAnalysisMode -analysisType bcwc`（為了 write_sdf）之後才執行的 report_timing，分析設定和 sign-off 用的 timeDesign -postRoute（onChipVariation、CPPR both）不同，不作為 sign-off 依據。詳見 docs/PROJECT_STATUS.md。
+
+Antenna：APR 過程中多次出現 process antenna violation，最後以手動 jump layer 修正（例如 i_A[573]：把一段長 METAL3 剪開，用 via 跳到 METAL5 再跳回 METAL3，讓蝕刻 METAL3 時 gate 只連到短線），修正後 core.antenna.rpt 為 0 violation；操作影片在 05_APR_support/。
 
 三個 post-layout log 的 softmax 數值結果如下：INT4 為 7/4,289、0.1632%；INT4_VSQ 為 12/4,766、0.2518%；INT8 為 23 個錯誤、0.4681%。這些是 log 的原始數字，不把它們改寫成「零誤差」。
 
